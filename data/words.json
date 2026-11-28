@@ -2131,15 +2131,15 @@
     "answer": "steal",
     "prompt": "kraść",
     "sentence": "Someone has ______\nluka\n my wallet.",
-    "updated_at": "2026-11-20T15:11:21.157647",
-    "usage_count": 3
+    "updated_at": "2026-11-28T20:54:28.341452",
+    "usage_count": 5
   },
   "kraść": {
     "answer": "steal",
     "prompt": "kraść",
     "sentence": "Someone has ______\nluka\n my wallet.",
-    "updated_at": "2026-11-20T15:11:21.157647",
-    "usage_count": 3
+    "updated_at": "2026-11-28T20:54:28.341452",
+    "usage_count": 5
   },
   "put on your ______ luka if you're going cycling. | kask": {
     "answer": "helmet",
@@ -3209,15 +3209,15 @@
     "answer": "short",
     "prompt": "krótki",
     "sentence": "She has _____\nluka\n dark hair.",
-    "updated_at": "2026-11-27T18:51:32.034737",
-    "usage_count": 1
+    "updated_at": "2026-11-28T20:52:58.226879",
+    "usage_count": 3
   },
   "krótki": {
     "answer": "short",
     "prompt": "krótki",
     "sentence": "She has _____\nluka\n dark hair.",
-    "updated_at": "2026-11-27T18:51:32.034737",
-    "usage_count": 1
+    "updated_at": "2026-11-28T20:52:58.226879",
+    "usage_count": 3
   },
   "mary is tall and ____ luka . | szczupły": {
     "answer": "slim",
@@ -3237,15 +3237,15 @@
     "answer": "tall",
     "prompt": "wysoki (np. o osobie)",
     "sentence": "Jim was ____\nluka\n and handsome.",
-    "updated_at": "2026-11-27T18:52:46.914180",
-    "usage_count": 1
+    "updated_at": "2026-11-28T20:53:37.238650",
+    "usage_count": 3
   },
   "wysoki (np. o osobie)": {
     "answer": "tall",
     "prompt": "wysoki (np. o osobie)",
     "sentence": "Jim was ____\nluka\n and handsome.",
-    "updated_at": "2026-11-27T18:52:46.914180",
-    "usage_count": 1
+    "updated_at": "2026-11-28T20:53:37.238650",
+    "usage_count": 3
   },
   "where's my _______ luka ? i put it somewhere here. | torebka": {
     "answer": "handbag",

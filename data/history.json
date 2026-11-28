@@ -13313,5 +13313,130 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-28T20:51:44.690918"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "20:30",
+    "words_total": 21,
+    "words_correct": 15,
+    "words_mistakes": 6,
+    "new_words_count": 0,
+    "autocorrect_count": 3,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 218.4,
+    "started_at_warsaw": "2026-11-28 21:51:50 CET",
+    "completed_at_warsaw": "2026-11-28 21:55:28 CET",
+    "finished_at": "2026-11-28T21:55:28.650939+01:00",
+    "words_details": [
+      {
+        "prompt": "czarny",
+        "answer": "black",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zdecydowanie; definitywnie",
+        "answer": "definitely",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szczupły",
+        "answer": "slim",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "film animowany",
+        "answer": "animated film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "film (BrE)",
+        "answer": "film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płaszcz; kurtka",
+        "answer": "coat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "iść do więzienia",
+        "answer": "go to prison",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "torebka",
+        "answer": "handbag",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "długi",
+        "answer": "long",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ekran",
+        "answer": "screen",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nosić; mieć na sobie; ubrać",
+        "answer": "wear",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-28T20:55:28.651123"
   }
 ]
