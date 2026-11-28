@@ -13208,5 +13208,110 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-28T14:44:16.855488"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "19:56",
+    "words_total": 17,
+    "words_correct": 15,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 88.2,
+    "duration_seconds": 207.6,
+    "started_at_warsaw": "2026-11-28 21:48:17 CET",
+    "completed_at_warsaw": "2026-11-28 21:51:44 CET",
+    "finished_at": "2026-11-28T21:51:44.690715+01:00",
+    "words_details": [
+      {
+        "prompt": "koncert",
+        "answer": "concert",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis ziemny",
+        "answer": "tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "_____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "illustrations",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka",
+        "answer": "actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "deska",
+        "answer": "board",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatka, kosz (w koszykówce)",
+        "answer": "net",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przegrać",
+        "answer": "lose",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "melodia",
+        "answer": "tune",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "beach volleyball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grupa",
+        "answer": "group",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dostać niską ocenę",
+        "answer": "get a low mark",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kibic",
+        "answer": "supporter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "illustrations",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-28T20:51:44.690918"
   }
 ]
