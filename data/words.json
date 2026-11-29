@@ -2649,15 +2649,15 @@
     "answer": "boxing ring",
     "prompt": "ring bokserski",
     "sentence": "The contestants were waiting at the ______\nluka\n ____\nluka\n. The fight was about to begin.",
-    "updated_at": "2026-11-24T19:59:54.955668",
-    "usage_count": 3
+    "updated_at": "2026-11-29T21:12:28.736125",
+    "usage_count": 5
   },
   "ring bokserski": {
     "answer": "boxing ring",
     "prompt": "ring bokserski",
     "sentence": "The contestants were waiting at the ______\nluka\n ____\nluka\n. The fight was about to begin.",
-    "updated_at": "2026-11-24T19:59:54.955668",
-    "usage_count": 3
+    "updated_at": "2026-11-29T21:12:28.736125",
+    "usage_count": 5
   },
   "playing ____ luka isn't as easy as it seems. | golf": {
     "answer": "golf",
@@ -2719,15 +2719,15 @@
     "answer": "gymnastics",
     "prompt": "gimnastyka",
     "sentence": "She's keen on __________\nluka\n.",
-    "updated_at": "2026-11-23T17:44:29.502687",
-    "usage_count": 1
+    "updated_at": "2026-11-29T21:13:16.859628",
+    "usage_count": 3
   },
   "gimnastyka": {
     "answer": "gymnastics",
     "prompt": "gimnastyka",
     "sentence": "She's keen on __________\nluka\n.",
-    "updated_at": "2026-11-23T17:44:29.502687",
-    "usage_count": 1
+    "updated_at": "2026-11-29T21:13:16.859628",
+    "usage_count": 3
   },
   "he's a _______ luka champion. | surfing": {
     "answer": "surfing",
@@ -2761,15 +2761,15 @@
     "answer": "cricket",
     "prompt": "krykiet",
     "sentence": "_______\nluka\n used to be a popular game in England.",
-    "updated_at": "2026-11-23T17:45:32.682213",
-    "usage_count": 1
+    "updated_at": "2026-11-29T21:14:31.108505",
+    "usage_count": 3
   },
   "krykiet": {
     "answer": "cricket",
     "prompt": "krykiet",
     "sentence": "_______\nluka\n used to be a popular game in England.",
-    "updated_at": "2026-11-23T17:45:32.682213",
-    "usage_count": 1
+    "updated_at": "2026-11-29T21:14:31.108505",
+    "usage_count": 3
   },
   "they put a _____ luka on the queen's head. | korona": {
     "answer": "crown",
