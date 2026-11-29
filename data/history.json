@@ -13438,5 +13438,170 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-28T20:55:28.651123"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "17:08",
+    "words_total": 29,
+    "words_correct": 15,
+    "words_mistakes": 14,
+    "new_words_count": 2,
+    "autocorrect_count": 6,
+    "accuracy_percent": 51.7,
+    "duration_seconds": 296.7,
+    "started_at_warsaw": "2026-11-29 17:08:00 CET",
+    "completed_at_warsaw": "2026-11-29 17:12:57 CET",
+    "finished_at": "2026-11-29T17:12:57.282109+01:00",
+    "words_details": [
+      {
+        "prompt": "okulary",
+        "answer": "glasses",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "koszula",
+        "answer": "shirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kręcony (o włosach)",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kręcony (o włosach)",
+        "answer": "curly",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "film niemy",
+        "answer": "silent movie",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "superbohater",
+        "answer": "superhero",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "akcja",
+        "answer": "action",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "korona",
+        "answer": "crown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gonić",
+        "answer": "chase",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "upuścić",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "upuścić",
+        "answer": "drop",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nóż",
+        "answer": "knife",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "well-built",
+        "status": "nowe"
+      },
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kręcony (o włosach)",
+        "answer": "curly",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "nowe"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "well-built",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "upuścić",
+        "answer": "drop",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "well-built",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-29T16:12:57.282437"
   }
 ]
