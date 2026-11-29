@@ -13883,5 +13883,65 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-29T21:15:42.300467"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "21:34",
+    "words_total": 8,
+    "words_correct": 6,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 75.0,
+    "duration_seconds": 134.9,
+    "started_at_warsaw": "2026-11-29 22:15:48 CET",
+    "completed_at_warsaw": "2026-11-29 22:18:03 CET",
+    "finished_at": "2026-11-29T22:18:03.166903+01:00",
+    "words_details": [
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "piłka nożna (BrE)",
+        "answer": "football",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "ice hockey",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "illustrations",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "scena (np. z filmu)",
+        "answer": "scene",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "strój sportowca",
+        "answer": "strip",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ścieżka dźwiękowa",
+        "answer": "soundtrack",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-29T21:18:03.167222"
   }
 ]
