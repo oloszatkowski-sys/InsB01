@@ -13603,5 +13603,160 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-29T16:12:57.282437"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:45",
+    "words_total": 27,
+    "words_correct": 15,
+    "words_mistakes": 12,
+    "new_words_count": 0,
+    "autocorrect_count": 6,
+    "accuracy_percent": 55.6,
+    "duration_seconds": 272.7,
+    "started_at_warsaw": "2026-11-29 17:45:00 CET",
+    "completed_at_warsaw": "2026-11-29 17:49:33 CET",
+    "finished_at": "2026-11-29T17:49:33.501486+01:00",
+    "words_details": [
+      {
+        "prompt": "narciarstwo",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "narciarstwo",
+        "answer": "skiing",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "krykiet",
+        "answer": "cricket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kapitan; dowódca",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kapitan; dowódca",
+        "answer": "captain",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kapitan; dowódca",
+        "answer": "captain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "festival",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kajakarstwo",
+        "answer": "canoeing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "artykuł",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "narciarstwo",
+        "answer": "skiing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "artykuł",
+        "answer": "article",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wysportowany",
+        "answer": "athletic",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "festival",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wyprzedaż garażowa",
+        "answer": "garage sale",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "ice hockey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wspinaczka",
+        "answer": "climbing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "_____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "artykuł",
+        "answer": "article",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "rollerblading",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wysyłać (np. pliki na serwer internetowy)",
+        "answer": "upload",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "rollerblading",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-29T16:49:33.501835"
   }
 ]

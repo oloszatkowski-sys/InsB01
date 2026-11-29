@@ -157,15 +157,15 @@
     "answer": "festival",
     "prompt": "festiwal",
     "sentence": "I'm only here for a few days of the ________\nluka\n.",
-    "updated_at": "2026-11-13T20:41:32.561646",
-    "usage_count": 9
+    "updated_at": "2026-11-29T16:46:22.139073",
+    "usage_count": 11
   },
   "festiwal": {
     "answer": "festival",
     "prompt": "festiwal",
     "sentence": "I'm only here for a few days of the ________\nluka\n.",
-    "updated_at": "2026-11-13T20:41:32.561646",
-    "usage_count": 9
+    "updated_at": "2026-11-29T16:46:22.139073",
+    "usage_count": 11
   },
   "the kids couldn't take their eyes off the ______ luka . | ekran": {
     "answer": "screen",
@@ -409,15 +409,15 @@
     "answer": "article",
     "prompt": "artykuł",
     "sentence": "You absolutely must read this _______\nluka\n.",
-    "updated_at": "2026-11-26T18:20:13.839292",
-    "usage_count": 11
+    "updated_at": "2026-11-29T16:47:06.245976",
+    "usage_count": 13
   },
   "artykuł": {
     "answer": "article",
     "prompt": "artykuł",
     "sentence": "You absolutely must read this _______\nluka\n.",
-    "updated_at": "2026-11-26T18:20:13.839292",
-    "usage_count": 11
+    "updated_at": "2026-11-29T16:47:06.245976",
+    "usage_count": 13
   },
   "that ___________ luka is terribly boring. | film dokumentalny; program dokumentalny": {
     "answer": "documentary",
@@ -2173,15 +2173,15 @@
     "answer": "captain",
     "prompt": "kapitan; dowódca",
     "sentence": "The _______\nluka\n said the ship was about to leave port.",
-    "updated_at": "2026-11-27T15:26:55.749976",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:45:55.306749",
+    "usage_count": 5
   },
   "kapitan; dowódca": {
     "answer": "captain",
     "prompt": "kapitan; dowódca",
     "sentence": "The _______\nluka\n said the ship was about to leave port.",
-    "updated_at": "2026-11-27T15:26:55.749976",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:45:55.306749",
+    "usage_count": 5
   },
   "this team was ______ luka by 10 points. | pokonać; pobić": {
     "answer": "beat",
@@ -2467,15 +2467,15 @@
     "answer": "diving",
     "prompt": "nurkowanie; skoki do wody",
     "sentence": "Luke's crazy about ______\nluka\n. It's his favourite sport.",
-    "updated_at": "2026-11-27T15:28:10.965805",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:47:42.770800",
+    "usage_count": 5
   },
   "nurkowanie; skoki do wody": {
     "answer": "diving",
     "prompt": "nurkowanie; skoki do wody",
     "sentence": "Luke's crazy about ______\nluka\n. It's his favourite sport.",
-    "updated_at": "2026-11-27T15:28:10.965805",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:47:42.770800",
+    "usage_count": 5
   },
   "american people are crazy about ________ luka . | bejsbol": {
     "answer": "baseball",
@@ -2957,15 +2957,15 @@
     "answer": "skiing",
     "prompt": "narciarstwo",
     "sentence": "______\nluka\n is the most popular winter sport.",
-    "updated_at": "2026-11-24T20:01:42.150321",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:45:26.452016",
+    "usage_count": 5
   },
   "narciarstwo": {
     "answer": "skiing",
     "prompt": "narciarstwo",
     "sentence": "______\nluka\n is the most popular winter sport.",
-    "updated_at": "2026-11-24T20:01:42.150321",
-    "usage_count": 3
+    "updated_at": "2026-11-29T16:45:26.452016",
+    "usage_count": 5
   },
   "i like ________ luka , but i don't like team sports. | pływanie": {
     "answer": "swimming",
@@ -3055,15 +3055,15 @@
     "answer": "rollerblading",
     "prompt": "jazda na łyżworolkach",
     "sentence": "_____________\nluka\n isn't any more difficult than roller skating.",
-    "updated_at": "2026-11-26T16:19:00.936078",
-    "usage_count": 1
+    "updated_at": "2026-11-29T16:48:55.741719",
+    "usage_count": 3
   },
   "jazda na łyżworolkach": {
     "answer": "rollerblading",
     "prompt": "jazda na łyżworolkach",
     "sentence": "_____________\nluka\n isn't any more difficult than roller skating.",
-    "updated_at": "2026-11-26T16:19:00.936078",
-    "usage_count": 1
+    "updated_at": "2026-11-29T16:48:55.741719",
+    "usage_count": 3
   },
   "i'm too slow to play _____ luka ______ luka . | tenis stołowy": {
     "answer": "table tennis",
