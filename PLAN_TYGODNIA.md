@@ -4,12 +4,12 @@
 
 - 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` (CET)
 - 📅 **Tydzień ISO:** `2026-W49`
-- 📊 **Status tygodnia:** Ukończono **0** z **23** sesji (Pozostało: **23**)
-- 🔄 **Ostatnia aktualizacja:** `2026-11-30 03:45:55 CET`
+- 📊 **Status tygodnia:** Ukończono **1** z **23** sesji (Pozostało: **22**)
+- 🔄 **Ostatnia aktualizacja:** `2026-11-30 16:47:39 CET`
 
 | Dzień tygodnia | Data | Uczeń | Login | Plan (PL) | Status | Rozpoczęto | Ukończono | Wynik |
 |---|---|---|---|---|---|---|---|---|
-| 👉 **Poniedziałek (DZIŚ)** | `2026-11-30` | **Szlucha Jagoda** | `lasa6####` | **16:02** | ⏳ Oczekuje | - | - | - |
+| 👉 **Poniedziałek (DZIŚ)** | `2026-11-30` | **Szlucha Jagoda** | `lasa6####` | **16:02** | ✅ Ukończono | 2026-11-30 16:45:56 CET | 2026-11-30 16:47:38 CET | **2/4** (50.0%) |
 | 👉 **Poniedziałek (DZIŚ)** | `2026-11-30` | **Oliwka Pożeraczka Tostów** | `kl799####` | **18:54** | ⏳ Oczekuje | - | - | - |
 | 👉 **Poniedziałek (DZIŚ)** | `2026-11-30` | **Oleslaw 010** | `asa61####` | **19:39** | ⏳ Oczekuje | - | - | - |
 | 👉 **Poniedziałek (DZIŚ)** | `2026-11-30` | **OliwiercioTheHacker** | `asa61####` | **21:14** | ⏳ Oczekuje | - | - | - |

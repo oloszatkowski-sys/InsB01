@@ -1599,15 +1599,15 @@
     "answer": "position",
     "prompt": "pozycja; położenie",
     "sentence": "The doctor told her to lie in a comfortable ________\nluka\n.",
-    "updated_at": "2026-11-15T20:41:01.822062",
-    "usage_count": 3
+    "updated_at": "2026-11-30T15:46:35.949760",
+    "usage_count": 5
   },
   "pozycja; położenie": {
     "answer": "position",
     "prompt": "pozycja; położenie",
     "sentence": "The doctor told her to lie in a comfortable ________\nluka\n.",
-    "updated_at": "2026-11-15T20:41:01.822062",
-    "usage_count": 3
+    "updated_at": "2026-11-30T15:46:35.949760",
+    "usage_count": 5
   },
   "he's the best player on the pitch. he always ______ luka many _____ luka ! | strzelać gole": {
     "answer": "score goals",
