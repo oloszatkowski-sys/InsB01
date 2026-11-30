@@ -2761,15 +2761,15 @@
     "answer": "cricket",
     "prompt": "krykiet",
     "sentence": "_______\nluka\n used to be a popular game in England.",
-    "updated_at": "2026-11-29T21:14:31.108505",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:40:10.945075",
+    "usage_count": 5
   },
   "krykiet": {
     "answer": "cricket",
     "prompt": "krykiet",
     "sentence": "_______\nluka\n used to be a popular game in England.",
-    "updated_at": "2026-11-29T21:14:31.108505",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:40:10.945075",
+    "usage_count": 5
   },
   "they put a _____ luka on the queen's head. | korona": {
     "answer": "crown",
@@ -3013,29 +3013,29 @@
     "answer": "ice hockey",
     "prompt": "hokej na lodzie",
     "sentence": "Is ___\nluka\n ______\nluka\n a Winter Olympic sport?",
-    "updated_at": "2026-11-29T21:16:35.423340",
-    "usage_count": 5
+    "updated_at": "2026-11-30T18:41:18.782809",
+    "usage_count": 7
   },
   "hokej na lodzie": {
     "answer": "ice hockey",
     "prompt": "hokej na lodzie",
     "sentence": "Is ___\nluka\n ______\nluka\n a Winter Olympic sport?",
-    "updated_at": "2026-11-29T21:16:35.423340",
-    "usage_count": 5
+    "updated_at": "2026-11-30T18:41:18.782809",
+    "usage_count": 7
   },
   "i'm a failure at rollerblading, but i'm actually good at ___________ luka . | jazda na łyżwach": {
     "answer": "ice-skating",
     "prompt": "jazda na łyżwach",
     "sentence": "I'm a failure at rollerblading, but I'm actually good at ___________\nluka\n.",
-    "updated_at": "2026-11-27T19:21:30.498562",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:41:51.533581",
+    "usage_count": 5
   },
   "jazda na łyżwach": {
     "answer": "ice-skating",
     "prompt": "jazda na łyżwach",
     "sentence": "I'm a failure at rollerblading, but I'm actually good at ___________\nluka\n.",
-    "updated_at": "2026-11-27T19:21:30.498562",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:41:51.533581",
+    "usage_count": 5
   },
   "he loves mountain ________ luka . | wspinaczka": {
     "answer": "climbing",
@@ -3069,15 +3069,15 @@
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-11-26T16:20:51.571810",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:42:31.346337",
+    "usage_count": 5
   },
   "tenis stołowy": {
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-11-26T16:20:51.571810",
-    "usage_count": 3
+    "updated_at": "2026-11-30T18:42:31.346337",
+    "usage_count": 5
   },
   "i like _____ luka __________ luka more than other sports. | siatkówka plażowa": {
     "answer": "beach volleyball",

@@ -14123,5 +14123,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-30T17:58:18.589770"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:39",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 252.4,
+    "started_at_warsaw": "2026-11-30 19:39:00 CET",
+    "completed_at_warsaw": "2026-11-30 19:43:13 CET",
+    "finished_at": "2026-11-30T19:43:13.088879+01:00",
+    "words_details": [
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "piłka nożna (BrE)",
+        "answer": "football",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "mistrz",
+        "answer": "champion",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ring bokserski",
+        "answer": "boxing ring",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krykiet",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "krykiet",
+        "answer": "cricket",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gimnastyka",
+        "answer": "gymnastics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boks; pięściarstwo",
+        "answer": "boxing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kąpielówki",
+        "answer": "trunks",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "racket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "ice hockey",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "___________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "krykiet",
+        "answer": "cricket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wspinaczka",
+        "answer": "climbing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "rollerblading",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "ice hockey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-30T18:43:13.089070"
   }
 ]
