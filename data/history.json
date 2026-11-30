@@ -13983,5 +13983,145 @@
     ],
     "green_audit": null,
     "timestamp": "2026-11-30T15:47:37.469506"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "18:54",
+    "words_total": 24,
+    "words_correct": 15,
+    "words_mistakes": 9,
+    "new_words_count": 5,
+    "autocorrect_count": 2,
+    "accuracy_percent": 62.5,
+    "duration_seconds": 257.8,
+    "started_at_warsaw": "2026-11-30 18:54:00 CET",
+    "completed_at_warsaw": "2026-11-30 18:58:18 CET",
+    "finished_at": "2026-11-30T18:58:18.589565+01:00",
+    "words_details": [
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "well-built",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "upuścić",
+        "answer": "drop",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "spodnie",
+        "answer": "trousers",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "skirt",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kręcony (o włosach)",
+        "answer": "curly",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dres",
+        "answer": "tracksuit",
+        "status": "nowe"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "nowe"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "skirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "inspirować; wzbudzać (coś w kimś)",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "inspirować; wzbudzać (coś w kimś)",
+        "answer": "inspire",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "niski",
+        "answer": "short",
+        "status": "nowe"
+      },
+      {
+        "prompt": "niski",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bluza z kapturem",
+        "answer": "hoodie",
+        "status": "nowe"
+      },
+      {
+        "prompt": "dres",
+        "answer": "tracksuit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "biżuteria",
+        "answer": "jewellery",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "faliste",
+        "answer": "wavy",
+        "status": "nowe"
+      },
+      {
+        "prompt": "bluza z kapturem",
+        "answer": "hoodie",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "faliste",
+        "answer": "wavy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "inspirować; wzbudzać (coś w kimś)",
+        "answer": "inspire",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-11-30T17:58:18.589770"
   }
 ]
