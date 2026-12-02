@@ -14603,5 +14603,120 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-02T15:55:14.965461"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "17:50",
+    "words_total": 19,
+    "words_correct": 15,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 78.9,
+    "duration_seconds": 206.2,
+    "started_at_warsaw": "2026-12-02 17:50:01 CET",
+    "completed_at_warsaw": "2026-12-02 17:53:27 CET",
+    "finished_at": "2026-12-02T17:53:27.625879+01:00",
+    "words_details": [
+      {
+        "prompt": "koszulka; podkoszulek",
+        "answer": "T-shirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złodziej sklepowy",
+        "answer": "shoplifter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "włosy",
+        "answer": "hair",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plecak",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "plecak",
+        "answer": "backpack",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "portmonetka; torebka",
+        "answer": "purse",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrania; odzież",
+        "answer": "clothes",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niski",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "główny bohater",
+        "answer": "main character",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "sukienka",
+        "answer": "dress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dres",
+        "answer": "tracksuit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty",
+        "answer": "shoes",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bluza z kapturem",
+        "answer": "hoodie",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "włamać się do",
+        "answer": "break into",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wąsy",
+        "answer": "_________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wąsy",
+        "answer": "moustache",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "inspirować; wzbudzać (coś w kimś)",
+        "answer": "inspire",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plecak",
+        "answer": "backpack",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wąsy",
+        "answer": "moustache",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-02T16:53:27.626222"
   }
 ]

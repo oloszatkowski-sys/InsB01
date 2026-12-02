@@ -2901,29 +2901,29 @@
     "answer": "backpack",
     "prompt": "plecak",
     "sentence": "My ________\nluka\n is really heavy.",
-    "updated_at": "2026-11-24T15:04:24.656679",
-    "usage_count": 3
+    "updated_at": "2026-12-02T16:51:02.035339",
+    "usage_count": 5
   },
   "plecak": {
     "answer": "backpack",
     "prompt": "plecak",
     "sentence": "My ________\nluka\n is really heavy.",
-    "updated_at": "2026-11-24T15:04:24.656679",
-    "usage_count": 3
+    "updated_at": "2026-12-02T16:51:02.035339",
+    "usage_count": 5
   },
   "he had a thin _________ luka and a beard. | wąsy": {
     "answer": "moustache",
     "prompt": "wąsy",
     "sentence": "He had a thin _________\nluka\n and a beard.",
-    "updated_at": "2026-11-24T15:03:36.745358",
-    "usage_count": 1
+    "updated_at": "2026-12-02T16:52:47.006120",
+    "usage_count": 3
   },
   "wąsy": {
     "answer": "moustache",
     "prompt": "wąsy",
     "sentence": "He had a thin _________\nluka\n and a beard.",
-    "updated_at": "2026-11-24T15:03:36.745358",
-    "usage_count": 1
+    "updated_at": "2026-12-02T16:52:47.006120",
+    "usage_count": 3
   },
   "the man had a long black _____ luka and a moustache. | broda; zarost": {
     "answer": "beard",
