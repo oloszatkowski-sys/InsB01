@@ -14488,5 +14488,120 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-01T22:56:23.416681"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "16:51",
+    "words_total": 19,
+    "words_correct": 11,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 57.9,
+    "duration_seconds": 254.1,
+    "started_at_warsaw": "2026-12-02 16:51:00 CET",
+    "completed_at_warsaw": "2026-12-02 16:55:14 CET",
+    "finished_at": "2026-12-02T16:55:14.965096+01:00",
+    "words_details": [
+      {
+        "prompt": "pływanie",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "krykiet",
+        "answer": "cricket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rysunek",
+        "answer": "drawing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ring bokserski",
+        "answer": "boxing ring",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reklama",
+        "answer": "advertisement",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "narciarstwo",
+        "answer": "skiing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pozycja; położenie",
+        "answer": "position",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "_____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "lekkoatletyka",
+        "answer": "athletics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "piosenka",
+        "answer": "song",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kajakarstwo",
+        "answer": "canoeing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gimnastyka",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gimnastyka",
+        "answer": "gymnastics",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "racket",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-02T15:55:14.965461"
   }
 ]

@@ -2719,15 +2719,15 @@
     "answer": "gymnastics",
     "prompt": "gimnastyka",
     "sentence": "She's keen on __________\nluka\n.",
-    "updated_at": "2026-11-29T21:13:16.859628",
-    "usage_count": 3
+    "updated_at": "2026-12-02T15:53:45.242794",
+    "usage_count": 5
   },
   "gimnastyka": {
     "answer": "gymnastics",
     "prompt": "gimnastyka",
     "sentence": "She's keen on __________\nluka\n.",
-    "updated_at": "2026-11-29T21:13:16.859628",
-    "usage_count": 3
+    "updated_at": "2026-12-02T15:53:45.242794",
+    "usage_count": 5
   },
   "he's a _______ luka champion. | surfing": {
     "answer": "surfing",
@@ -2747,15 +2747,15 @@
     "answer": "racket",
     "prompt": "rakieta",
     "sentence": "I'm looking for the tennis ______\nluka\n.",
-    "updated_at": "2026-11-23T17:45:14.271698",
-    "usage_count": 1
+    "updated_at": "2026-12-02T15:54:23.366751",
+    "usage_count": 3
   },
   "rakieta": {
     "answer": "racket",
     "prompt": "rakieta",
     "sentence": "I'm looking for the tennis ______\nluka\n.",
-    "updated_at": "2026-11-23T17:45:14.271698",
-    "usage_count": 1
+    "updated_at": "2026-12-02T15:54:23.366751",
+    "usage_count": 3
   },
   "_______ luka used to be a popular game in england. | krykiet": {
     "answer": "cricket",
@@ -2943,15 +2943,15 @@
     "answer": "skateboarding",
     "prompt": "jazda na deskorolce",
     "sentence": "Tim and his friends are really into _____________\nluka\n.",
-    "updated_at": "2026-11-26T18:19:12.620836",
-    "usage_count": 3
+    "updated_at": "2026-12-02T15:52:58.147599",
+    "usage_count": 5
   },
   "jazda na deskorolce": {
     "answer": "skateboarding",
     "prompt": "jazda na deskorolce",
     "sentence": "Tim and his friends are really into _____________\nluka\n.",
-    "updated_at": "2026-11-26T18:19:12.620836",
-    "usage_count": 3
+    "updated_at": "2026-12-02T15:52:58.147599",
+    "usage_count": 5
   },
   "______ luka is the most popular winter sport. | narciarstwo": {
     "answer": "skiing",
@@ -2971,15 +2971,15 @@
     "answer": "swimming",
     "prompt": "pływanie",
     "sentence": "I like ________\nluka\n, but I don't like team sports.",
-    "updated_at": "2026-11-27T15:28:48.048907",
-    "usage_count": 5
+    "updated_at": "2026-12-02T15:51:33.359821",
+    "usage_count": 7
   },
   "pływanie": {
     "answer": "swimming",
     "prompt": "pływanie",
     "sentence": "I like ________\nluka\n, but I don't like team sports.",
-    "updated_at": "2026-11-27T15:28:48.048907",
-    "usage_count": 5
+    "updated_at": "2026-12-02T15:51:33.359821",
+    "usage_count": 7
   },
   "someone stole all her _________ luka and money. | biżuteria": {
     "answer": "jewellery",
