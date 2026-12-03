@@ -14993,5 +14993,60 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-03T17:08:22.535966"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "19:54",
+    "words_total": 7,
+    "words_correct": 5,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 137.0,
+    "started_at_warsaw": "2026-12-03 19:54:00 CET",
+    "completed_at_warsaw": "2026-12-03 19:56:17 CET",
+    "finished_at": "2026-12-03T19:56:17.597475+01:00",
+    "words_details": [
+      {
+        "prompt": "pływanie",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "racket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka",
+        "answer": "actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rysunek",
+        "answer": "drawing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "główny (pierwszoplanowy) aktor",
+        "answer": "lead actor",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-03T18:56:17.597795"
   }
 ]
