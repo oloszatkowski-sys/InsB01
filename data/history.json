@@ -14843,5 +14843,155 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-03T05:59:59.260887"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "18:04",
+    "words_total": 26,
+    "words_correct": 15,
+    "words_mistakes": 11,
+    "new_words_count": 3,
+    "autocorrect_count": 4,
+    "accuracy_percent": 57.7,
+    "duration_seconds": 261.6,
+    "started_at_warsaw": "2026-12-03 18:04:00 CET",
+    "completed_at_warsaw": "2026-12-03 18:08:22 CET",
+    "finished_at": "2026-12-03T18:08:22.535649+01:00",
+    "words_details": [
+      {
+        "prompt": "portfel",
+        "answer": "wallet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wyskakiwać",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wyskakiwać",
+        "answer": "jump out",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "plecak",
+        "answer": "backpack",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "skirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "broda; zarost",
+        "answer": "beard",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "zbrodniarz; przestępca",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wyskakiwać",
+        "answer": "jump out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zbrodniarz; przestępca",
+        "answer": "criminal",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kurtka",
+        "answer": "jacket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wąsy",
+        "answer": "moustache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "faliste",
+        "answer": "wavy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "świadek",
+        "answer": "witness",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "nowe"
+      },
+      {
+        "prompt": "zbrodniarz; przestępca",
+        "answer": "criminal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "akcesoria",
+        "answer": "accessories",
+        "status": "nowe"
+      },
+      {
+        "prompt": "akcesoria",
+        "answer": "accessories",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "festival",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "nowe"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-03T17:08:22.535966"
   }
 ]
