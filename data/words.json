@@ -1711,15 +1711,15 @@
     "answer": "referee",
     "prompt": "sędzia sportowy",
     "sentence": "The _______\nluka\n held up a red card.",
-    "updated_at": "2026-11-17T21:35:42.148353",
-    "usage_count": 5
+    "updated_at": "2026-12-03T05:57:06.741413",
+    "usage_count": 7
   },
   "sędzia sportowy": {
     "answer": "referee",
     "prompt": "sędzia sportowy",
     "sentence": "The _______\nluka\n held up a red card.",
-    "updated_at": "2026-11-17T21:35:42.148353",
-    "usage_count": 5
+    "updated_at": "2026-12-03T05:57:06.741413",
+    "usage_count": 7
   },
   "you can often ___ luka _____ luka on an obstacle course. | ubrudzić się błotem": {
     "answer": "get muddy",
@@ -3013,15 +3013,15 @@
     "answer": "ice hockey",
     "prompt": "hokej na lodzie",
     "sentence": "Is ___\nluka\n ______\nluka\n a Winter Olympic sport?",
-    "updated_at": "2026-11-30T18:41:18.782809",
-    "usage_count": 7
+    "updated_at": "2026-12-03T05:59:19.360486",
+    "usage_count": 9
   },
   "hokej na lodzie": {
     "answer": "ice hockey",
     "prompt": "hokej na lodzie",
     "sentence": "Is ___\nluka\n ______\nluka\n a Winter Olympic sport?",
-    "updated_at": "2026-11-30T18:41:18.782809",
-    "usage_count": 7
+    "updated_at": "2026-12-03T05:59:19.360486",
+    "usage_count": 9
   },
   "i'm a failure at rollerblading, but i'm actually good at ___________ luka . | jazda na łyżwach": {
     "answer": "ice-skating",
@@ -3069,15 +3069,15 @@
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-11-30T18:42:31.346337",
-    "usage_count": 5
+    "updated_at": "2026-12-03T05:58:58.246950",
+    "usage_count": 7
   },
   "tenis stołowy": {
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-11-30T18:42:31.346337",
-    "usage_count": 5
+    "updated_at": "2026-12-03T05:58:58.246950",
+    "usage_count": 7
   },
   "i like _____ luka __________ luka more than other sports. | siatkówka plażowa": {
     "answer": "beach volleyball",
