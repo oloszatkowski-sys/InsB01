@@ -15138,5 +15138,105 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-04T15:16:32.174907"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:10",
+    "words_total": 16,
+    "words_correct": 10,
+    "words_mistakes": 6,
+    "new_words_count": 0,
+    "autocorrect_count": 3,
+    "accuracy_percent": 62.5,
+    "duration_seconds": 227.5,
+    "started_at_warsaw": "2026-12-04 19:10:00 CET",
+    "completed_at_warsaw": "2026-12-04 19:13:47 CET",
+    "finished_at": "2026-12-04T19:13:47.994280+01:00",
+    "words_details": [
+      {
+        "prompt": "tenis stołowy",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "koncert",
+        "answer": "concert",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wiwatować; robić owację",
+        "answer": "cheer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "hokej na lodzie",
+        "answer": "ice hockey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "sędzia sportowy",
+        "answer": "referee",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zmniejszyć temperaturę na kaloryferze",
+        "answer": "turn the radiator down",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "beach volleyball",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "beach volleyball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "squash",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kolarstwo",
+        "answer": "cycling",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis ziemny",
+        "answer": "tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorstwo; gra aktorska",
+        "answer": "acting",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-04T18:13:47.994614"
   }
 ]

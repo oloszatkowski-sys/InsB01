@@ -3069,43 +3069,43 @@
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-03T05:58:58.246950",
-    "usage_count": 7
+    "updated_at": "2026-12-04T18:10:32.820465",
+    "usage_count": 9
   },
   "tenis stołowy": {
     "answer": "table tennis",
     "prompt": "tenis stołowy",
     "sentence": "I'm too slow to play _____\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-03T05:58:58.246950",
-    "usage_count": 7
+    "updated_at": "2026-12-04T18:10:32.820465",
+    "usage_count": 9
   },
   "i like _____ luka __________ luka more than other sports. | siatkówka plażowa": {
     "answer": "beach volleyball",
     "prompt": "siatkówka plażowa",
     "sentence": "I like _____\nluka\n __________\nluka\n more than other sports.",
-    "updated_at": "2026-11-26T16:19:46.066920",
-    "usage_count": 1
+    "updated_at": "2026-12-04T18:11:47.807687",
+    "usage_count": 3
   },
   "siatkówka plażowa": {
     "answer": "beach volleyball",
     "prompt": "siatkówka plażowa",
     "sentence": "I like _____\nluka\n __________\nluka\n more than other sports.",
-    "updated_at": "2026-11-26T16:19:46.066920",
-    "usage_count": 1
+    "updated_at": "2026-12-04T18:11:47.807687",
+    "usage_count": 3
   },
   "i play ______ luka once a week. | squash (rodzaj sportu)": {
     "answer": "squash",
     "prompt": "squash (rodzaj sportu)",
     "sentence": "I play ______\nluka\n once a week.",
-    "updated_at": "2026-11-26T16:20:16.652012",
-    "usage_count": 1
+    "updated_at": "2026-12-04T18:12:22.393015",
+    "usage_count": 3
   },
   "squash (rodzaj sportu)": {
     "answer": "squash",
     "prompt": "squash (rodzaj sportu)",
     "sentence": "I play ______\nluka\n once a week.",
-    "updated_at": "2026-11-26T16:20:16.652012",
-    "usage_count": 1
+    "updated_at": "2026-12-04T18:12:22.393015",
+    "usage_count": 3
   },
   "you can't do _______ luka if you don't have a bicycle. | kolarstwo": {
     "answer": "cycling",
