@@ -2243,15 +2243,15 @@
     "answer": "athletic",
     "prompt": "wysportowany",
     "sentence": "George is an ________\nluka\n boy.",
-    "updated_at": "2026-11-27T15:27:32.969952",
-    "usage_count": 9
+    "updated_at": "2026-12-04T21:28:05.404825",
+    "usage_count": 11
   },
   "wysportowany": {
     "answer": "athletic",
     "prompt": "wysportowany",
     "sentence": "George is an ________\nluka\n boy.",
-    "updated_at": "2026-11-27T15:27:32.969952",
-    "usage_count": 9
+    "updated_at": "2026-12-04T21:28:05.404825",
+    "usage_count": 11
   },
   "he threw the ____ luka at me, but i couldn't catch it. | piłka": {
     "answer": "ball",
@@ -2481,15 +2481,15 @@
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-11-24T19:12:28.302844",
-    "usage_count": 3
+    "updated_at": "2026-12-04T21:25:06.672652",
+    "usage_count": 5
   },
   "bejsbol": {
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-11-24T19:12:28.302844",
-    "usage_count": 3
+    "updated_at": "2026-12-04T21:25:06.672652",
+    "usage_count": 5
   },
   "have you seen my swimming ______ luka ? | kąpielówki": {
     "answer": "trunks",
@@ -2943,15 +2943,15 @@
     "answer": "skateboarding",
     "prompt": "jazda na deskorolce",
     "sentence": "Tim and his friends are really into _____________\nluka\n.",
-    "updated_at": "2026-12-02T15:52:58.147599",
-    "usage_count": 5
+    "updated_at": "2026-12-04T21:25:51.072785",
+    "usage_count": 7
   },
   "jazda na deskorolce": {
     "answer": "skateboarding",
     "prompt": "jazda na deskorolce",
     "sentence": "Tim and his friends are really into _____________\nluka\n.",
-    "updated_at": "2026-12-02T15:52:58.147599",
-    "usage_count": 5
+    "updated_at": "2026-12-04T21:25:51.072785",
+    "usage_count": 7
   },
   "______ luka is the most popular winter sport. | narciarstwo": {
     "answer": "skiing",
@@ -3293,15 +3293,15 @@
     "answer": "tennis",
     "prompt": "tenis ziemny",
     "sentence": "I love playing ______\nluka\n.",
-    "updated_at": "2026-11-27T19:22:00.200650",
-    "usage_count": 1
+    "updated_at": "2026-12-04T21:26:32.176207",
+    "usage_count": 3
   },
   "tenis ziemny": {
     "answer": "tennis",
     "prompt": "tenis ziemny",
     "sentence": "I love playing ______\nluka\n.",
-    "updated_at": "2026-11-27T19:22:00.200650",
-    "usage_count": 1
+    "updated_at": "2026-12-04T21:26:32.176207",
+    "usage_count": 3
   },
   "mick is tall and __________ luka . | dobrze zbudowany": {
     "answer": "well-built",
