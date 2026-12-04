@@ -15048,5 +15048,95 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-03T18:56:17.597795"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "16:13",
+    "words_total": 14,
+    "words_correct": 10,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 211.4,
+    "started_at_warsaw": "2026-12-04 16:13:00 CET",
+    "completed_at_warsaw": "2026-12-04 16:16:32 CET",
+    "finished_at": "2026-12-04T16:16:32.174645+01:00",
+    "words_details": [
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kolarstwo",
+        "answer": "cycling",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "podnoszenie ciężarów; kulturystyka",
+        "answer": "weightlifting",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "racket",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gracz",
+        "answer": "player",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty (np. korki)",
+        "answer": "boots",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "chybić, spudłować, nie trafić",
+        "answer": "miss",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "strzelać gole",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "strzelać gole",
+        "answer": "score goals",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "golf",
+        "answer": "golf",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "goggles",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-04T15:16:32.174907"
   }
 ]

@@ -1613,15 +1613,15 @@
     "answer": "score goals",
     "prompt": "strzelać gole",
     "sentence": "He's the best player on the pitch. He always ______\nluka\n many _____\nluka\n!",
-    "updated_at": "2026-11-24T19:10:23.284777",
-    "usage_count": 7
+    "updated_at": "2026-12-04T15:15:20.018874",
+    "usage_count": 9
   },
   "strzelać gole": {
     "answer": "score goals",
     "prompt": "strzelać gole",
     "sentence": "He's the best player on the pitch. He always ______\nluka\n many _____\nluka\n!",
-    "updated_at": "2026-11-24T19:10:23.284777",
-    "usage_count": 7
+    "updated_at": "2026-12-04T15:15:20.018874",
+    "usage_count": 9
   },
   "_____ luka the ball, and i'll catch it. | rzucać; wyrzucić": {
     "answer": "throw",
@@ -2747,15 +2747,15 @@
     "answer": "racket",
     "prompt": "rakieta",
     "sentence": "I'm looking for the tennis ______\nluka\n.",
-    "updated_at": "2026-12-02T15:54:23.366751",
-    "usage_count": 3
+    "updated_at": "2026-12-04T15:14:15.275696",
+    "usage_count": 5
   },
   "rakieta": {
     "answer": "racket",
     "prompt": "rakieta",
     "sentence": "I'm looking for the tennis ______\nluka\n.",
-    "updated_at": "2026-12-02T15:54:23.366751",
-    "usage_count": 3
+    "updated_at": "2026-12-04T15:14:15.275696",
+    "usage_count": 5
   },
   "_______ luka used to be a popular game in england. | krykiet": {
     "answer": "cricket",
