@@ -717,15 +717,15 @@
     "answer": "cast",
     "prompt": "obsada",
     "sentence": "The film has an excellent ____\nluka\n of great actors.",
-    "updated_at": "2026-11-12T06:14:05.985568",
-    "usage_count": 3
+    "updated_at": "2026-12-05T21:13:59.777837",
+    "usage_count": 5
   },
   "obsada": {
     "answer": "cast",
     "prompt": "obsada",
     "sentence": "The film has an excellent ____\nluka\n of great actors.",
-    "updated_at": "2026-11-12T06:14:05.985568",
-    "usage_count": 3
+    "updated_at": "2026-12-05T21:13:59.777837",
+    "usage_count": 5
   },
   "patty can't ____ luka at all! | rysować": {
     "answer": "draw",
@@ -1585,15 +1585,15 @@
     "answer": "join",
     "prompt": "łączyć; przyłączać (się); dołączyć",
     "sentence": "Would you like to ____\nluka\n us? We're going to the cinema tonight.",
-    "updated_at": "2026-11-24T19:09:56.114984",
-    "usage_count": 3
+    "updated_at": "2026-12-05T21:13:10.732547",
+    "usage_count": 5
   },
   "łączyć; przyłączać (się); dołączyć": {
     "answer": "join",
     "prompt": "łączyć; przyłączać (się); dołączyć",
     "sentence": "Would you like to ____\nluka\n us? We're going to the cinema tonight.",
-    "updated_at": "2026-11-24T19:09:56.114984",
-    "usage_count": 3
+    "updated_at": "2026-12-05T21:13:10.732547",
+    "usage_count": 5
   },
   "the doctor told her to lie in a comfortable ________ luka . | pozycja; położenie": {
     "answer": "position",
@@ -2243,15 +2243,15 @@
     "answer": "athletic",
     "prompt": "wysportowany",
     "sentence": "George is an ________\nluka\n boy.",
-    "updated_at": "2026-12-04T21:28:05.404825",
-    "usage_count": 11
+    "updated_at": "2026-12-05T21:12:09.448824",
+    "usage_count": 13
   },
   "wysportowany": {
     "answer": "athletic",
     "prompt": "wysportowany",
     "sentence": "George is an ________\nluka\n boy.",
-    "updated_at": "2026-12-04T21:28:05.404825",
-    "usage_count": 11
+    "updated_at": "2026-12-05T21:12:09.448824",
+    "usage_count": 13
   },
   "he threw the ____ luka at me, but i couldn't catch it. | piłka": {
     "answer": "ball",
