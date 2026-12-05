@@ -1991,15 +1991,15 @@
     "answer": "footballer",
     "prompt": "piłkarz",
     "sentence": "You must train really hard to become a __________\nluka\n.",
-    "updated_at": "2026-11-26T18:16:44.474090",
-    "usage_count": 3
+    "updated_at": "2026-12-05T16:27:51.372179",
+    "usage_count": 5
   },
   "piłkarz": {
     "answer": "footballer",
     "prompt": "piłkarz",
     "sentence": "You must train really hard to become a __________\nluka\n.",
-    "updated_at": "2026-11-26T18:16:44.474090",
-    "usage_count": 3
+    "updated_at": "2026-12-05T16:27:51.372179",
+    "usage_count": 5
   },
   "they'll call you a ______ luka if you make graffiti. | wandal": {
     "answer": "vandal",
@@ -2313,15 +2313,15 @@
     "answer": "wetsuit",
     "prompt": "pianka do nurkowania",
     "sentence": "We're going swimming so put on your _______\nluka\n.",
-    "updated_at": "2026-11-28T14:40:30.259828",
-    "usage_count": 3
+    "updated_at": "2026-12-05T16:29:08.200482",
+    "usage_count": 5
   },
   "pianka do nurkowania": {
     "answer": "wetsuit",
     "prompt": "pianka do nurkowania",
     "sentence": "We're going swimming so put on your _______\nluka\n.",
-    "updated_at": "2026-11-28T14:40:30.259828",
-    "usage_count": 3
+    "updated_at": "2026-12-05T16:29:08.200482",
+    "usage_count": 5
   },
   "i don't think _________ luka is my favourite sport. i don't like watching people fight. | zapasy (sport)": {
     "answer": "wrestling",
