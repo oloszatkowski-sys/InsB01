@@ -15788,5 +15788,60 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-05T21:15:05.702635"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:09",
+    "words_total": 7,
+    "words_correct": 5,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 136.4,
+    "started_at_warsaw": "2026-12-05 22:15:12 CET",
+    "completed_at_warsaw": "2026-12-05 22:17:28 CET",
+    "finished_at": "2026-12-05T22:17:28.767668+01:00",
+    "words_details": [
+      {
+        "prompt": "dziennikarz",
+        "answer": "journalist",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "squash",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "beach volleyball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływak",
+        "answer": "swimmer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "golf",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "golf",
+        "answer": "golf",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-05T21:17:28.767874"
   }
 ]
