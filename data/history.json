@@ -15373,5 +15373,180 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-04T21:28:33.122861"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "16:12",
+    "words_total": 31,
+    "words_correct": 15,
+    "words_mistakes": 16,
+    "new_words_count": 4,
+    "autocorrect_count": 6,
+    "accuracy_percent": 48.4,
+    "duration_seconds": 335.4,
+    "started_at_warsaw": "2026-12-05 16:12:01 CET",
+    "completed_at_warsaw": "2026-12-05 16:17:36 CET",
+    "finished_at": "2026-12-05T16:17:36.521156+01:00",
+    "words_details": [
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wyskakiwać",
+        "answer": "jump out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dżinsy",
+        "answer": "jeans",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "akcesoria",
+        "answer": "accessories",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "trainers",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "zbrodniarz; przestępca",
+        "answer": "criminal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "średniego wzrostu",
+        "answer": "medium height",
+        "status": "nowe"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "trainers",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ulubiony",
+        "answer": "favourite",
+        "status": "nowe"
+      },
+      {
+        "prompt": "ulubiony",
+        "answer": "favourite",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "romantyczny film",
+        "answer": "romantic film",
+        "status": "nowe"
+      },
+      {
+        "prompt": "romantyczny film",
+        "answer": "romantic film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "nowe"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "średniego wzrostu",
+        "answer": "medium height",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-05T15:17:36.521401"
   }
 ]

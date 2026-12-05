@@ -2845,15 +2845,15 @@
     "answer": "trainers",
     "prompt": "buty sportowe; adidasy",
     "sentence": "I'm wearing black ________\nluka\n.",
-    "updated_at": "2026-11-25T15:02:17.832892",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:14:40.482904",
+    "usage_count": 5
   },
   "buty sportowe; adidasy": {
     "answer": "trainers",
     "prompt": "buty sportowe; adidasy",
     "sentence": "I'm wearing black ________\nluka\n.",
-    "updated_at": "2026-11-25T15:02:17.832892",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:14:40.482904",
+    "usage_count": 5
   },
   "i'm looking for new _____ luka . | dżinsy": {
     "answer": "jeans",
@@ -2999,15 +2999,15 @@
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-11-25T15:03:39.707745",
-    "usage_count": 1
+    "updated_at": "2026-12-05T15:13:57.773726",
+    "usage_count": 3
   },
   "prosty": {
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-11-25T15:03:39.707745",
-    "usage_count": 1
+    "updated_at": "2026-12-05T15:13:57.773726",
+    "usage_count": 3
   },
   "is ___ luka ______ luka a winter olympic sport? | hokej na lodzie": {
     "answer": "ice hockey",
@@ -3209,15 +3209,15 @@
     "answer": "short",
     "prompt": "krótki",
     "sentence": "She has _____\nluka\n dark hair.",
-    "updated_at": "2026-11-28T20:52:58.226879",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:15:16.741765",
+    "usage_count": 5
   },
   "krótki": {
     "answer": "short",
     "prompt": "krótki",
     "sentence": "She has _____\nluka\n dark hair.",
-    "updated_at": "2026-11-28T20:52:58.226879",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:15:16.741765",
+    "usage_count": 5
   },
   "mary is tall and ____ luka . | szczupły": {
     "answer": "slim",
@@ -3405,15 +3405,15 @@
     "answer": "ponytail",
     "prompt": "kucyk",
     "sentence": "I don't like my hair loose. I prefer a ________\nluka\n.",
-    "updated_at": "2026-12-03T17:07:57.443389",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:12:42.845304",
+    "usage_count": 5
   },
   "kucyk": {
     "answer": "ponytail",
     "prompt": "kucyk",
     "sentence": "I don't like my hair loose. I prefer a ________\nluka\n.",
-    "updated_at": "2026-12-03T17:07:57.443389",
-    "usage_count": 3
+    "updated_at": "2026-12-05T15:12:42.845304",
+    "usage_count": 5
   },
   "these ___________ luka will look better with that dress. | akcesoria": {
     "answer": "accessories",
@@ -3433,14 +3433,70 @@
     "answer": "carry",
     "prompt": "nieść",
     "sentence": "I can _____\nluka\n your backpack if you want.",
-    "updated_at": "2026-12-03T17:07:26.925393",
-    "usage_count": 1
+    "updated_at": "2026-12-05T15:13:22.583829",
+    "usage_count": 3
   },
   "nieść": {
     "answer": "carry",
     "prompt": "nieść",
     "sentence": "I can _____\nluka\n your backpack if you want.",
-    "updated_at": "2026-12-03T17:07:26.925393",
+    "updated_at": "2026-12-05T15:13:22.583829",
+    "usage_count": 3
+  },
+  "i'd say that sara is ______ luka ______ luka . | średniego wzrostu": {
+    "answer": "medium height",
+    "prompt": "średniego wzrostu",
+    "sentence": "I'd say that Sara is ______\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-05T15:15:23.744311",
     "usage_count": 1
+  },
+  "średniego wzrostu": {
+    "answer": "medium height",
+    "prompt": "średniego wzrostu",
+    "sentence": "I'd say that Sara is ______\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-05T15:15:23.744311",
+    "usage_count": 1
+  },
+  "my _________ luka film is 'action team'. | ulubiony": {
+    "answer": "favourite",
+    "prompt": "ulubiony",
+    "sentence": "My _________\nluka\n film is 'Action Team'.",
+    "updated_at": "2026-12-05T15:15:44.729327",
+    "usage_count": 1
+  },
+  "ulubiony": {
+    "answer": "favourite",
+    "prompt": "ulubiony",
+    "sentence": "My _________\nluka\n film is 'Action Team'.",
+    "updated_at": "2026-12-05T15:15:44.729327",
+    "usage_count": 1
+  },
+  "we're going to watch a ________ luka ____ luka on our date. | romantyczny film": {
+    "answer": "romantic film",
+    "prompt": "romantyczny film",
+    "sentence": "We're going to watch a ________\nluka\n ____\nluka\n on our date.",
+    "updated_at": "2026-12-05T15:16:17.599221",
+    "usage_count": 1
+  },
+  "romantyczny film": {
+    "answer": "romantic film",
+    "prompt": "romantyczny film",
+    "sentence": "We're going to watch a ________\nluka\n ____\nluka\n on our date.",
+    "updated_at": "2026-12-05T15:16:17.599221",
+    "usage_count": 1
+  },
+  "it's a ________ luka . a little bit scary. | thriller": {
+    "answer": "thriller",
+    "prompt": "thriller",
+    "sentence": "It's a ________\nluka\n. A little bit scary.",
+    "updated_at": "2026-12-05T15:17:18.608837",
+    "usage_count": 3
+  },
+  "thriller": {
+    "answer": "thriller",
+    "prompt": "thriller",
+    "sentence": "It's a ________\nluka\n. A little bit scary.",
+    "updated_at": "2026-12-05T15:17:18.608837",
+    "usage_count": 3
   }
 }
