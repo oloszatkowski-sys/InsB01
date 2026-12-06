@@ -15843,5 +15843,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-05T21:17:28.767874"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "16:06",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 234.9,
+    "started_at_warsaw": "2026-12-06 16:06:00 CET",
+    "completed_at_warsaw": "2026-12-06 16:09:55 CET",
+    "finished_at": "2026-12-06T16:09:55.626951+01:00",
+    "words_details": [
+      {
+        "prompt": "nosić; mieć na sobie; ubrać",
+        "answer": "wear",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "trainers",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "romantyczny film",
+        "answer": "romantic film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "torebka",
+        "answer": "handbag",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szczupły",
+        "answer": "slim",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "czarny",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "czarny",
+        "answer": "black",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "czarny",
+        "answer": "black",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "długi",
+        "answer": "long",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krótki",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płaszcz; kurtka",
+        "answer": "coat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "średniego wzrostu",
+        "answer": "medium height",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "aktorka",
+        "answer": "actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-06T15:09:55.627267"
   }
 ]

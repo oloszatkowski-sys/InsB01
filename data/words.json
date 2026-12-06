@@ -2999,15 +2999,15 @@
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-12-05T15:13:57.773726",
-    "usage_count": 3
+    "updated_at": "2026-12-06T15:08:06.079316",
+    "usage_count": 5
   },
   "prosty": {
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-12-05T15:13:57.773726",
-    "usage_count": 3
+    "updated_at": "2026-12-06T15:08:06.079316",
+    "usage_count": 5
   },
   "is ___ luka ______ luka a winter olympic sport? | hokej na lodzie": {
     "answer": "ice hockey",
@@ -3139,15 +3139,15 @@
     "answer": "black",
     "prompt": "czarny",
     "sentence": "All his clothes are _____\nluka\n.",
-    "updated_at": "2026-11-27T18:50:00.220487",
-    "usage_count": 1
+    "updated_at": "2026-12-06T15:07:47.103472",
+    "usage_count": 3
   },
   "czarny": {
     "answer": "black",
     "prompt": "czarny",
     "sentence": "All his clothes are _____\nluka\n.",
-    "updated_at": "2026-11-27T18:50:00.220487",
-    "usage_count": 1
+    "updated_at": "2026-12-06T15:07:47.103472",
+    "usage_count": 3
   },
   "put your ____ luka on. | płaszcz; kurtka": {
     "answer": "coat",
@@ -3195,15 +3195,15 @@
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-11-27T18:51:04.749279",
-    "usage_count": 1
+    "updated_at": "2026-12-06T15:07:28.489187",
+    "usage_count": 3
   },
   "czerwony": {
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-11-27T18:51:04.749279",
-    "usage_count": 1
+    "updated_at": "2026-12-06T15:07:28.489187",
+    "usage_count": 3
   },
   "she has _____ luka dark hair. | krótki": {
     "answer": "short",
@@ -3489,14 +3489,14 @@
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-05T15:17:18.608837",
-    "usage_count": 3
+    "updated_at": "2026-12-06T15:09:21.970506",
+    "usage_count": 5
   },
   "thriller": {
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-05T15:17:18.608837",
-    "usage_count": 3
+    "updated_at": "2026-12-06T15:09:21.970506",
+    "usage_count": 5
   }
 }

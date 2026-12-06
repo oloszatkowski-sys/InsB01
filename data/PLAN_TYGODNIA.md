@@ -4,8 +4,8 @@
 
 - 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` (CET)
 - 📅 **Tydzień ISO:** `2026-W49`
-- 📊 **Status tygodnia:** Ukończono **17** z **23** sesji (Pozostało: **6**)
-- 🔄 **Ostatnia aktualizacja:** `2026-12-06 03:27:55 CET`
+- 📊 **Status tygodnia:** Ukończono **18** z **23** sesji (Pozostało: **5**)
+- 🔄 **Ostatnia aktualizacja:** `2026-12-06 16:09:57 CET`
 
 | Dzień tygodnia | Data | Uczeń | Login | Plan (PL) | Status | Rozpoczęto | Ukończono | Wynik |
 |---|---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@
 | Sobota | `2026-12-05` | **Szlucha Jagoda** | `lasa6####` | **17:27** | ✅ Ukończono | 2026-12-05 17:27:00 CET | 2026-12-05 17:30:23 CET | **15/19** (78.9%) |
 | Sobota | `2026-12-05` | **OliwiercioTheHacker** | `asa61####` | **20:25** | ✅ Ukończono | 2026-12-05 22:11:32 CET | 2026-12-05 22:15:07 CET | **15/21** (71.4%) |
 | Sobota | `2026-12-05` | **Oleslaw 010** | `asa61####` | **21:09** | ✅ Ukończono | 2026-12-05 22:15:12 CET | 2026-12-05 22:17:29 CET | **5/7** (71.4%) |
-| 👉 **Niedziela (DZIŚ)** | `2026-12-06` | **Oliwka Pożeraczka Tostów** | `kl799####` | **16:06** | ⏳ Oczekuje | - | - | - |
+| 👉 **Niedziela (DZIŚ)** | `2026-12-06` | **Oliwka Pożeraczka Tostów** | `kl799####` | **16:06** | ✅ Ukończono | 2026-12-06 16:06:00 CET | 2026-12-06 16:09:56 CET | **15/23** (65.2%) |
 | 👉 **Niedziela (DZIŚ)** | `2026-12-06` | **Oleslaw 010** | `asa61####` | **18:02** | ⏳ Oczekuje | - | - | - |
 | 👉 **Niedziela (DZIŚ)** | `2026-12-06` | **Szlucha Jagoda** | `lasa6####` | **20:34** | ⏳ Oczekuje | - | - | - |
 | 👉 **Niedziela (DZIŚ)** | `2026-12-06` | **OliwiercioTheHacker** | `asa61####` | **21:44** | ⏳ Oczekuje | - | - | - |
