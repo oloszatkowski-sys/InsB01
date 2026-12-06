@@ -1907,15 +1907,15 @@
     "answer": "weightlifter",
     "prompt": "ciężarowiec; sztangista",
     "sentence": "A ____________\nluka\n must be strong.",
-    "updated_at": "2026-11-19T21:18:21.349844",
-    "usage_count": 5
+    "updated_at": "2026-12-06T17:03:59.351961",
+    "usage_count": 7
   },
   "ciężarowiec; sztangista": {
     "answer": "weightlifter",
     "prompt": "ciężarowiec; sztangista",
     "sentence": "A ____________\nluka\n must be strong.",
-    "updated_at": "2026-11-19T21:18:21.349844",
-    "usage_count": 5
+    "updated_at": "2026-12-06T17:03:59.351961",
+    "usage_count": 7
   },
   "the _____ luka congratulated his team on the victory. | trener": {
     "answer": "coach",
@@ -3111,15 +3111,15 @@
     "answer": "cycling",
     "prompt": "kolarstwo",
     "sentence": "You can't do _______\nluka\n if you don't have a bicycle.",
-    "updated_at": "2026-11-26T16:20:42.507570",
-    "usage_count": 1
+    "updated_at": "2026-12-06T17:03:10.490050",
+    "usage_count": 3
   },
   "kolarstwo": {
     "answer": "cycling",
     "prompt": "kolarstwo",
     "sentence": "You can't do _______\nluka\n if you don't have a bicycle.",
-    "updated_at": "2026-11-26T16:20:42.507570",
-    "usage_count": 1
+    "updated_at": "2026-12-06T17:03:10.490050",
+    "usage_count": 3
   },
   "what are you going to ____ luka at the party? | nosić; mieć na sobie; ubrać": {
     "answer": "wear",
@@ -3279,15 +3279,15 @@
     "answer": "running",
     "prompt": "bieganie",
     "sentence": "I love morning _______\nluka\n. Exercising makes me feel alive.",
-    "updated_at": "2026-11-27T19:20:17.981592",
-    "usage_count": 1
+    "updated_at": "2026-12-06T17:02:45.138530",
+    "usage_count": 3
   },
   "bieganie": {
     "answer": "running",
     "prompt": "bieganie",
     "sentence": "I love morning _______\nluka\n. Exercising makes me feel alive.",
-    "updated_at": "2026-11-27T19:20:17.981592",
-    "usage_count": 1
+    "updated_at": "2026-12-06T17:02:45.138530",
+    "usage_count": 3
   },
   "i love playing ______ luka . | tenis ziemny": {
     "answer": "tennis",

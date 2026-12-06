@@ -15978,5 +15978,90 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-06T15:09:55.627267"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "18:02",
+    "words_total": 13,
+    "words_correct": 7,
+    "words_mistakes": 6,
+    "new_words_count": 0,
+    "autocorrect_count": 3,
+    "accuracy_percent": 53.8,
+    "duration_seconds": 191.3,
+    "started_at_warsaw": "2026-12-06 18:02:00 CET",
+    "completed_at_warsaw": "2026-12-06 18:05:12 CET",
+    "finished_at": "2026-12-06T18:05:12.176768+01:00",
+    "words_details": [
+      {
+        "prompt": "bokser",
+        "answer": "boxer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "golf",
+        "answer": "golf",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kolarstwo",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kolarstwo",
+        "answer": "cycling",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "piłkarz",
+        "answer": "footballer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kij (do baseballa, krykieta)",
+        "answer": "bat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kolarstwo",
+        "answer": "cycling",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "weightlifter",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "tenis ziemny",
+        "answer": "tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kibic",
+        "answer": "supporter",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-06T17:05:12.177095"
   }
 ]
