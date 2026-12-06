@@ -16208,5 +16208,70 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-06T21:12:28.219453"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:44",
+    "words_total": 9,
+    "words_correct": 9,
+    "words_mistakes": 0,
+    "new_words_count": 0,
+    "autocorrect_count": 0,
+    "accuracy_percent": 100.0,
+    "duration_seconds": 157.8,
+    "started_at_warsaw": "2026-12-06 22:12:34 CET",
+    "completed_at_warsaw": "2026-12-06 22:15:12 CET",
+    "finished_at": "2026-12-06T22:15:12.131339+01:00",
+    "words_details": [
+      {
+        "prompt": "łączyć; przyłączać (się); dołączyć",
+        "answer": "join",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "squash",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zawody; turniej",
+        "answer": "tournament",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kibic",
+        "answer": "supporter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wspinaczka",
+        "answer": "climbing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obsada",
+        "answer": "cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uderzać; stuknąć; dotknąć",
+        "answer": "hit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysportowany",
+        "answer": "athletic",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bokser",
+        "answer": "boxer",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-06T21:15:12.131599"
   }
 ]
