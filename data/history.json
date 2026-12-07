@@ -16513,5 +16513,75 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-07T19:13:52.746792"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:20",
+    "words_total": 10,
+    "words_correct": 6,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 159.0,
+    "started_at_warsaw": "2026-12-07 21:20:00 CET",
+    "completed_at_warsaw": "2026-12-07 21:22:39 CET",
+    "finished_at": "2026-12-07T21:22:39.800317+01:00",
+    "words_details": [
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "_____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "rollerblading",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "pianka do nurkowania",
+        "answer": "wetsuit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pisarz",
+        "answer": "writer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wystawiać (sztukę, przedstawienie)",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wystawiać (sztukę, przedstawienie)",
+        "answer": "put on",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "występ",
+        "answer": "performance",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "łączyć; przyłączać (się); dołączyć",
+        "answer": "join",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-07T20:22:39.800539"
   }
 ]

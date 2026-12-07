@@ -213,15 +213,15 @@
     "answer": "put on",
     "prompt": "wystawiać (sztukę, przedstawienie)",
     "sentence": "My class ___\nluka\n __\nluka\n an amazing play last week.",
-    "updated_at": "2026-11-14T14:49:48.131854",
-    "usage_count": 3
+    "updated_at": "2026-12-07T20:21:29.492435",
+    "usage_count": 5
   },
   "wystawiać (sztukę, przedstawienie)": {
     "answer": "put on",
     "prompt": "wystawiać (sztukę, przedstawienie)",
     "sentence": "My class ___\nluka\n __\nluka\n an amazing play last week.",
-    "updated_at": "2026-11-14T14:49:48.131854",
-    "usage_count": 3
+    "updated_at": "2026-12-07T20:21:29.492435",
+    "usage_count": 5
   },
   "what is that ____ luka about? | piosenka": {
     "answer": "song",
@@ -3055,15 +3055,15 @@
     "answer": "rollerblading",
     "prompt": "jazda na łyżworolkach",
     "sentence": "_____________\nluka\n isn't any more difficult than roller skating.",
-    "updated_at": "2026-11-29T16:48:55.741719",
-    "usage_count": 3
+    "updated_at": "2026-12-07T20:20:52.416629",
+    "usage_count": 5
   },
   "jazda na łyżworolkach": {
     "answer": "rollerblading",
     "prompt": "jazda na łyżworolkach",
     "sentence": "_____________\nluka\n isn't any more difficult than roller skating.",
-    "updated_at": "2026-11-29T16:48:55.741719",
-    "usage_count": 3
+    "updated_at": "2026-12-07T20:20:52.416629",
+    "usage_count": 5
   },
   "i'm too slow to play _____ luka ______ luka . | tenis stołowy": {
     "answer": "table tennis",
