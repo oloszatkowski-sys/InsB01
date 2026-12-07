@@ -787,15 +787,15 @@
     "answer": "director",
     "prompt": "reżyser",
     "sentence": "The ________\nluka\n should cooperate with the film crew.",
-    "updated_at": "2026-11-14T14:47:44.558240",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:13:25.069550",
+    "usage_count": 5
   },
   "reżyser": {
     "answer": "director",
     "prompt": "reżyser",
     "sentence": "The ________\nluka\n should cooperate with the film crew.",
-    "updated_at": "2026-11-14T14:47:44.558240",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:13:25.069550",
+    "usage_count": 5
   },
   "the film was totally lame - except for the __________ luka ! yes, the music was really cool. | ścieżka dźwiękowa": {
     "answer": "soundtrack",
@@ -1529,15 +1529,15 @@
     "answer": "film",
     "prompt": "film (BrE)",
     "sentence": "What time is the ____\nluka\n?",
-    "updated_at": "2026-11-14T20:51:30.120523",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:14:30.138082",
+    "usage_count": 5
   },
   "film (bre)": {
     "answer": "film",
     "prompt": "film (BrE)",
     "sentence": "What time is the ____\nluka\n?",
-    "updated_at": "2026-11-14T20:51:30.120523",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:14:30.138082",
+    "usage_count": 5
   },
   "the ______ luka sat at the table and tim started to shuffle the cards. | gracz": {
     "answer": "player",
@@ -2999,15 +2999,15 @@
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-12-06T15:08:06.079316",
-    "usage_count": 5
+    "updated_at": "2026-12-07T16:10:51.641437",
+    "usage_count": 7
   },
   "prosty": {
     "answer": "straight",
     "prompt": "prosty",
     "sentence": "Nina's got ________\nluka\n blonde hair.",
-    "updated_at": "2026-12-06T15:08:06.079316",
-    "usage_count": 5
+    "updated_at": "2026-12-07T16:10:51.641437",
+    "usage_count": 7
   },
   "is ___ luka ______ luka a winter olympic sport? | hokej na lodzie": {
     "answer": "ice hockey",
@@ -3195,15 +3195,15 @@
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-12-06T15:07:28.489187",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:12:26.054765",
+    "usage_count": 5
   },
   "czerwony": {
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-12-06T15:07:28.489187",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:12:26.054765",
+    "usage_count": 5
   },
   "she has _____ luka dark hair. | krótki": {
     "answer": "short",
@@ -3321,15 +3321,15 @@
     "answer": "brown",
     "prompt": "brązowy",
     "sentence": "This _____\nluka\n sweater is very nice.",
-    "updated_at": "2026-11-29T16:12:07.605174",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:11:48.841803",
+    "usage_count": 5
   },
   "brązowy": {
     "answer": "brown",
     "prompt": "brązowy",
     "sentence": "This _____\nluka\n sweater is very nice.",
-    "updated_at": "2026-11-29T16:12:07.605174",
-    "usage_count": 3
+    "updated_at": "2026-12-07T16:11:48.841803",
+    "usage_count": 5
   },
   "i only wear my _________ luka if i go jogging. | dres": {
     "answer": "tracksuit",
@@ -3489,14 +3489,42 @@
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-06T15:09:21.970506",
-    "usage_count": 5
+    "updated_at": "2026-12-07T16:11:18.456561",
+    "usage_count": 7
   },
   "thriller": {
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-06T15:09:21.970506",
-    "usage_count": 5
+    "updated_at": "2026-12-07T16:11:18.456561",
+    "usage_count": 7
+  },
+  "my mum has to ____ luka ___ luka that i have a boyfriend. | odkryć, dowiedzieć się": {
+    "answer": "find out",
+    "prompt": "odkryć, dowiedzieć się",
+    "sentence": "My mum has to ____\nluka\n ___\nluka\n that I have a boyfriend.",
+    "updated_at": "2026-12-07T16:13:33.502244",
+    "usage_count": 1
+  },
+  "odkryć, dowiedzieć się": {
+    "answer": "find out",
+    "prompt": "odkryć, dowiedzieć się",
+    "sentence": "My mum has to ____\nluka\n ___\nluka\n that I have a boyfriend.",
+    "updated_at": "2026-12-07T16:13:33.502244",
+    "usage_count": 1
+  },
+  "who's the ____ luka _____ luka in that new film? | aktor grający główną rolę": {
+    "answer": "lead actor",
+    "prompt": "aktor grający główną rolę",
+    "sentence": "Who's the ____\nluka\n _____\nluka\n in that new film?",
+    "updated_at": "2026-12-07T16:13:53.164862",
+    "usage_count": 1
+  },
+  "aktor grający główną rolę": {
+    "answer": "lead actor",
+    "prompt": "aktor grający główną rolę",
+    "sentence": "Who's the ____\nluka\n _____\nluka\n in that new film?",
+    "updated_at": "2026-12-07T16:13:53.164862",
+    "usage_count": 1
   }
 }

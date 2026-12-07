@@ -16273,5 +16273,170 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-06T21:15:12.131599"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "17:10",
+    "words_total": 29,
+    "words_correct": 15,
+    "words_mistakes": 14,
+    "new_words_count": 2,
+    "autocorrect_count": 6,
+    "accuracy_percent": 51.7,
+    "duration_seconds": 299.8,
+    "started_at_warsaw": "2026-12-07 17:10:00 CET",
+    "completed_at_warsaw": "2026-12-07 17:15:00 CET",
+    "finished_at": "2026-12-07T17:15:00.759251+01:00",
+    "words_details": [
+      {
+        "prompt": "film fantastycznonaukowy",
+        "answer": "science fiction film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czarny",
+        "answer": "black",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ulubiony",
+        "answer": "favourite",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kreskówka",
+        "answer": "cartoon",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kraść",
+        "answer": "steal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kręcony (o włosach)",
+        "answer": "curly",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "nowe"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktor grający główną rolę",
+        "answer": "lead actor",
+        "status": "nowe"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "film (BrE)",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktor grający główną rolę",
+        "answer": "lead actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "film (BrE)",
+        "answer": "film",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "film (BrE)",
+        "answer": "film",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-07T16:15:00.759531"
   }
 ]
