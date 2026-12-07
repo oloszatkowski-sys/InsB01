@@ -16438,5 +16438,80 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-07T16:15:00.759531"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "20:11",
+    "words_total": 11,
+    "words_correct": 9,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 81.8,
+    "duration_seconds": 171.9,
+    "started_at_warsaw": "2026-12-07 20:11:00 CET",
+    "completed_at_warsaw": "2026-12-07 20:13:52 CET",
+    "finished_at": "2026-12-07T20:13:52.746543+01:00",
+    "words_details": [
+      {
+        "prompt": "gimnastyka",
+        "answer": "gymnastics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ring bokserski",
+        "answer": "boxing ring",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "weightlifter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "trener",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "trener",
+        "answer": "coach",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nurek; skoczek do wody",
+        "answer": "diver",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "oszczędzać wodę",
+        "answer": "save water",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rock",
+        "answer": "rock",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pisarz",
+        "answer": "writer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "popierać; pomagać; kibicować",
+        "answer": "support",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-07T19:13:52.746792"
   }
 ]
