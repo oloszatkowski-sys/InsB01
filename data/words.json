@@ -1781,15 +1781,15 @@
     "answer": "wallet",
     "prompt": "portfel",
     "sentence": "He took a note out of his ______\nluka\n.",
-    "updated_at": "2026-11-16T15:20:41.774472",
-    "usage_count": 1
+    "updated_at": "2026-12-08T17:05:46.334100",
+    "usage_count": 3
   },
   "portfel": {
     "answer": "wallet",
     "prompt": "portfel",
     "sentence": "He took a note out of his ______\nluka\n.",
-    "updated_at": "2026-11-16T15:20:41.774472",
-    "usage_count": 1
+    "updated_at": "2026-12-08T17:05:46.334100",
+    "usage_count": 3
   },
   "a dog ______ luka ___ luka of the box. | wyskakiwać": {
     "answer": "jump out",
@@ -3489,15 +3489,15 @@
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-07T16:11:18.456561",
-    "usage_count": 7
+    "updated_at": "2026-12-08T17:02:49.225189",
+    "usage_count": 9
   },
   "thriller": {
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-07T16:11:18.456561",
-    "usage_count": 7
+    "updated_at": "2026-12-08T17:02:49.225189",
+    "usage_count": 9
   },
   "my mum has to ____ luka ___ luka that i have a boyfriend. | odkryć, dowiedzieć się": {
     "answer": "find out",
@@ -3525,6 +3525,48 @@
     "prompt": "aktor grający główną rolę",
     "sentence": "Who's the ____\nluka\n _____\nluka\n in that new film?",
     "updated_at": "2026-12-07T16:13:53.164862",
+    "usage_count": 1
+  },
+  "she has got the role of the ____ luka _______ luka . | aktorka grająca główną rolę": {
+    "answer": "lead actress",
+    "prompt": "aktorka grająca główną rolę",
+    "sentence": "She has got the role of the ____\nluka\n _______\nluka\n.",
+    "updated_at": "2026-12-08T17:05:28.028774",
+    "usage_count": 3
+  },
+  "aktorka grająca główną rolę": {
+    "answer": "lead actress",
+    "prompt": "aktorka grająca główną rolę",
+    "sentence": "She has got the role of the ____\nluka\n _______\nluka\n.",
+    "updated_at": "2026-12-08T17:05:28.028774",
+    "usage_count": 3
+  },
+  "i'm not the main character, i'm just a __________ luka _____ luka . | aktor drugoplanowy": {
+    "answer": "supporting actor",
+    "prompt": "aktor drugoplanowy",
+    "sentence": "I'm not the main character, I'm just a __________\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-08T17:04:13.073153",
+    "usage_count": 1
+  },
+  "aktor drugoplanowy": {
+    "answer": "supporting actor",
+    "prompt": "aktor drugoplanowy",
+    "sentence": "I'm not the main character, I'm just a __________\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-08T17:04:13.073153",
+    "usage_count": 1
+  },
+  "she is a __________ luka _______ luka in that new tv series. | aktorka drugoplanowa": {
+    "answer": "supporting actress",
+    "prompt": "aktorka drugoplanowa",
+    "sentence": "She is a __________\nluka\n _______\nluka\n in that new TV series.",
+    "updated_at": "2026-12-08T17:04:31.357754",
+    "usage_count": 1
+  },
+  "aktorka drugoplanowa": {
+    "answer": "supporting actress",
+    "prompt": "aktorka drugoplanowa",
+    "sentence": "She is a __________\nluka\n _______\nluka\n in that new TV series.",
+    "updated_at": "2026-12-08T17:04:31.357754",
     "usage_count": 1
   }
 }

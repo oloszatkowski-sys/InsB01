@@ -16708,5 +16708,145 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-08T16:05:56.266284"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "18:02",
+    "words_total": 24,
+    "words_correct": 15,
+    "words_mistakes": 9,
+    "new_words_count": 3,
+    "autocorrect_count": 3,
+    "accuracy_percent": 62.5,
+    "duration_seconds": 250.6,
+    "started_at_warsaw": "2026-12-08 18:02:01 CET",
+    "completed_at_warsaw": "2026-12-08 18:06:11 CET",
+    "finished_at": "2026-12-08T18:06:11.840988+01:00",
+    "words_details": [
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wysoki (np. o osobie)",
+        "answer": "tall",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dobrze zbudowany",
+        "answer": "well-built",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "upuścić",
+        "answer": "drop",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktor grający główną rolę",
+        "answer": "lead actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "lead actress",
+        "status": "nowe"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "nowe"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "nowe"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "korona",
+        "answer": "crown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "portfel",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "lead actress",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "lead actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "portfel",
+        "answer": "wallet",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "portfel",
+        "answer": "wallet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-08T17:06:11.841207"
   }
 ]
