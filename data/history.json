@@ -16943,5 +16943,85 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-08T18:47:42.990509"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "22:06",
+    "words_total": 12,
+    "words_correct": 8,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 66.7,
+    "duration_seconds": 181.0,
+    "started_at_warsaw": "2026-12-08 22:06:01 CET",
+    "completed_at_warsaw": "2026-12-08 22:09:02 CET",
+    "finished_at": "2026-12-08T22:09:02.110167+01:00",
+    "words_details": [
+      {
+        "prompt": "jazda na łyżworolkach",
+        "answer": "rollerblading",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "strój kąpielowy",
+        "answer": "costume",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grupa",
+        "answer": "group",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pokonać; pobić",
+        "answer": "beat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "poeta",
+        "answer": "poet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kanał; kanał telewizyjny",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kanał; kanał telewizyjny",
+        "answer": "channel",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "mistrz",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "mistrz",
+        "answer": "champion",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "drużyna",
+        "answer": "team",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "piłka nożna (BrE)",
+        "answer": "football",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rugby",
+        "answer": "rugby",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-08T21:09:02.110353"
   }
 ]

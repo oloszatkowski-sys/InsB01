@@ -115,15 +115,15 @@
     "answer": "channel",
     "prompt": "kanał; kanał telewizyjny",
     "sentence": "Change the _______\nluka\n, my favourite serial starts in five minutes.",
-    "updated_at": "2026-10-27T16:58:35.913951",
-    "usage_count": 3
+    "updated_at": "2026-12-08T21:07:18.466282",
+    "usage_count": 5
   },
   "kanał; kanał telewizyjny": {
     "answer": "channel",
     "prompt": "kanał; kanał telewizyjny",
     "sentence": "Change the _______\nluka\n, my favourite serial starts in five minutes.",
-    "updated_at": "2026-10-27T16:58:35.913951",
-    "usage_count": 3
+    "updated_at": "2026-12-08T21:07:18.466282",
+    "usage_count": 5
   },
   "we could all bake cakes and sell them at a school ____ luka . | targ, jarmark": {
     "answer": "fair",
@@ -2159,15 +2159,15 @@
     "answer": "champion",
     "prompt": "mistrz",
     "sentence": "She's the world's ________\nluka\n in karate.",
-    "updated_at": "2026-11-22T20:12:59.775538",
-    "usage_count": 3
+    "updated_at": "2026-12-08T21:07:38.880049",
+    "usage_count": 5
   },
   "mistrz": {
     "answer": "champion",
     "prompt": "mistrz",
     "sentence": "She's the world's ________\nluka\n in karate.",
-    "updated_at": "2026-11-22T20:12:59.775538",
-    "usage_count": 3
+    "updated_at": "2026-12-08T21:07:38.880049",
+    "usage_count": 5
   },
   "the _______ luka said the ship was about to leave port. | kapitan; dowódca": {
     "answer": "captain",
