@@ -843,15 +843,15 @@
     "answer": "illustrations",
     "prompt": "ilustracje",
     "sentence": "Can you describe the _____________\nluka\n?",
-    "updated_at": "2026-11-28T20:49:15.222842",
-    "usage_count": 9
+    "updated_at": "2026-12-08T16:03:53.452263",
+    "usage_count": 11
   },
   "ilustracje": {
     "answer": "illustrations",
     "prompt": "ilustracje",
     "sentence": "Can you describe the _____________\nluka\n?",
-    "updated_at": "2026-11-28T20:49:15.222842",
-    "usage_count": 9
+    "updated_at": "2026-12-08T16:03:53.452263",
+    "usage_count": 11
   },
   "i ______ luka apartments for different clients at work. | projektować": {
     "answer": "design",
@@ -1725,15 +1725,15 @@
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-06T21:08:35.145655",
-    "usage_count": 5
+    "updated_at": "2026-12-08T16:03:21.272435",
+    "usage_count": 7
   },
   "ubrudzić się błotem": {
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-06T21:08:35.145655",
-    "usage_count": 5
+    "updated_at": "2026-12-08T16:03:21.272435",
+    "usage_count": 7
   },
   "i'm sure you won't ____ luka the match. you're great! | przegrać": {
     "answer": "lose",
@@ -1753,15 +1753,15 @@
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-11-20T21:04:50.975067",
-    "usage_count": 3
+    "updated_at": "2026-12-08T16:05:23.441415",
+    "usage_count": 5
   },
   "konkurować": {
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-11-20T21:04:50.975067",
-    "usage_count": 3
+    "updated_at": "2026-12-08T16:05:23.441415",
+    "usage_count": 5
   },
   "i've got my tennis __________ luka at the weekend. i must win! | zawody; turniej": {
     "answer": "tournament",
