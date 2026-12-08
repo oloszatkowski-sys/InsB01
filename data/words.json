@@ -59,15 +59,15 @@
     "answer": "advertisement",
     "prompt": "reklama",
     "sentence": "I've seen an interesting _____________\nluka\n on TV recently.",
-    "updated_at": "2026-11-06T17:22:13.634344",
-    "usage_count": 3
+    "updated_at": "2026-12-08T18:46:51.384952",
+    "usage_count": 5
   },
   "reklama": {
     "answer": "advertisement",
     "prompt": "reklama",
     "sentence": "I've seen an interesting _____________\nluka\n on TV recently.",
-    "updated_at": "2026-11-06T17:22:13.634344",
-    "usage_count": 3
+    "updated_at": "2026-12-08T18:46:51.384952",
+    "usage_count": 5
   },
   "john was sitting in the front row of seats at a calvin klein _______ luka ____ luka . | pokaz mody": {
     "answer": "fashion show",
@@ -1025,15 +1025,15 @@
     "answer": "turn the radiator down",
     "prompt": "zmniejszyć temperaturę na kaloryferze",
     "sentence": "____\nluka\n the ________\nluka\n ____\nluka\n, it's so hot in here.",
-    "updated_at": "2026-11-24T17:47:57.715665",
-    "usage_count": 5
+    "updated_at": "2026-12-08T18:46:06.300386",
+    "usage_count": 7
   },
   "zmniejszyć temperaturę na kaloryferze": {
     "answer": "turn the radiator down",
     "prompt": "zmniejszyć temperaturę na kaloryferze",
     "sentence": "____\nluka\n the ________\nluka\n ____\nluka\n, it's so hot in here.",
-    "updated_at": "2026-11-24T17:47:57.715665",
-    "usage_count": 5
+    "updated_at": "2026-12-08T18:46:06.300386",
+    "usage_count": 7
   },
   "son, you ___ luka a ___ luka ____ luka again for your maths test. i think i need to get you a tutor. | dostać niską ocenę": {
     "answer": "get a low mark",
