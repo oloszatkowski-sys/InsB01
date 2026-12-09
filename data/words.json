@@ -955,15 +955,15 @@
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-11-01T18:03:18.528567",
-    "usage_count": 3
+    "updated_at": "2026-12-09T18:08:37.509985",
+    "usage_count": 5
   },
   "wiersz": {
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-11-01T18:03:18.528567",
-    "usage_count": 3
+    "updated_at": "2026-12-09T18:08:37.509985",
+    "usage_count": 5
   },
   "i hate _______ luka e-mails, but i have to. | pisać": {
     "answer": "write",
@@ -2341,15 +2341,15 @@
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-11-20T17:02:33.064763",
-    "usage_count": 3
+    "updated_at": "2026-12-09T18:08:55.493614",
+    "usage_count": 5
   },
   "kij golfowy": {
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-11-20T17:02:33.064763",
-    "usage_count": 3
+    "updated_at": "2026-12-09T18:08:55.493614",
+    "usage_count": 5
   },
   "_____________ luka is not very popular with women. | podnoszenie ciężarów; kulturystyka": {
     "answer": "weightlifting",

@@ -17023,5 +17023,75 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-08T21:09:02.110353"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:07",
+    "words_total": 10,
+    "words_correct": 6,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 164.0,
+    "started_at_warsaw": "2026-12-09 19:07:03 CET",
+    "completed_at_warsaw": "2026-12-09 19:09:47 CET",
+    "finished_at": "2026-12-09T19:09:47.468158+01:00",
+    "words_details": [
+      {
+        "prompt": "wystawiać (sztukę, przedstawienie)",
+        "answer": "put on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pisać",
+        "answer": "write",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "mistrz",
+        "answer": "champion",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "goggles",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kanał; kanał telewizyjny",
+        "answer": "channel",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "festival",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wiersz",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wiersz",
+        "answer": "poem",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-09T18:09:47.468488"
   }
 ]
