@@ -17093,5 +17093,85 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-09T18:09:47.468488"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "19:42",
+    "words_total": 12,
+    "words_correct": 8,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 66.7,
+    "duration_seconds": 188.0,
+    "started_at_warsaw": "2026-12-09 19:42:00 CET",
+    "completed_at_warsaw": "2026-12-09 19:45:08 CET",
+    "finished_at": "2026-12-09T19:45:08.757336+01:00",
+    "words_details": [
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "lead actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złapać",
+        "answer": "catch",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obrabować; okraść",
+        "answer": "rob",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kreskówka",
+        "answer": "cartoon",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gonić",
+        "answer": "chase",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "trainers",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rabuś; złodziej",
+        "answer": "robber",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-09T18:45:08.757677"
   }
 ]

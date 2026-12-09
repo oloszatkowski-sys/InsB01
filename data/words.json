@@ -3489,15 +3489,15 @@
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-08T17:02:49.225189",
-    "usage_count": 9
+    "updated_at": "2026-12-09T18:42:50.318270",
+    "usage_count": 11
   },
   "thriller": {
     "answer": "thriller",
     "prompt": "thriller",
     "sentence": "It's a ________\nluka\n. A little bit scary.",
-    "updated_at": "2026-12-08T17:02:49.225189",
-    "usage_count": 9
+    "updated_at": "2026-12-09T18:42:50.318270",
+    "usage_count": 11
   },
   "my mum has to ____ luka ___ luka that i have a boyfriend. | odkryć, dowiedzieć się": {
     "answer": "find out",
@@ -3545,15 +3545,15 @@
     "answer": "supporting actor",
     "prompt": "aktor drugoplanowy",
     "sentence": "I'm not the main character, I'm just a __________\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-08T17:04:13.073153",
-    "usage_count": 1
+    "updated_at": "2026-12-09T18:42:31.937221",
+    "usage_count": 3
   },
   "aktor drugoplanowy": {
     "answer": "supporting actor",
     "prompt": "aktor drugoplanowy",
     "sentence": "I'm not the main character, I'm just a __________\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-08T17:04:13.073153",
-    "usage_count": 1
+    "updated_at": "2026-12-09T18:42:31.937221",
+    "usage_count": 3
   },
   "she is a __________ luka _______ luka in that new tv series. | aktorka drugoplanowa": {
     "answer": "supporting actress",
