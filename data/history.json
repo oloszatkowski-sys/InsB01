@@ -17433,5 +17433,60 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-10T20:02:43.054790"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "22:25",
+    "words_total": 7,
+    "words_correct": 5,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 132.4,
+    "started_at_warsaw": "2026-12-10 22:25:00 CET",
+    "completed_at_warsaw": "2026-12-10 22:27:13 CET",
+    "finished_at": "2026-12-10T22:27:13.354335+01:00",
+    "words_details": [
+      {
+        "prompt": "film (BrE)",
+        "answer": "film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plecak",
+        "answer": "backpack",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wąsy",
+        "answer": "moustache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katastrofa",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "katastrofa",
+        "answer": "disaster",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-10T21:27:13.354587"
   }
 ]
