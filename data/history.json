@@ -17173,5 +17173,160 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-09T18:45:08.757677"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:17",
+    "words_total": 27,
+    "words_correct": 15,
+    "words_mistakes": 12,
+    "new_words_count": 0,
+    "autocorrect_count": 6,
+    "accuracy_percent": 55.6,
+    "duration_seconds": 295.5,
+    "started_at_warsaw": "2026-12-10 20:53:43 CET",
+    "completed_at_warsaw": "2026-12-10 20:58:38 CET",
+    "finished_at": "2026-12-10T20:58:38.998677+01:00",
+    "words_details": [
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "play",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "goggles",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "piłka",
+        "answer": "ball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reklama",
+        "answer": "_____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "reklama",
+        "answer": "advertisement",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reality show",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "goggles",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reality show",
+        "answer": "reality show",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kask",
+        "answer": "helmet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zmniejszyć temperaturę na kaloryferze",
+        "answer": "turn the radiator down",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "golf",
+        "answer": "golf",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "melodia",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "reklama",
+        "answer": "advertisement",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "melodia",
+        "answer": "tune",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "reality show",
+        "answer": "reality show",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "surfing",
+        "answer": "surfing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bramka",
+        "answer": "goal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uderzać; stuknąć; dotknąć",
+        "answer": "hit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "melodia",
+        "answer": "tune",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-10T19:58:38.998909"
   }
 ]

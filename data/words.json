@@ -59,15 +59,15 @@
     "answer": "advertisement",
     "prompt": "reklama",
     "sentence": "I've seen an interesting _____________\nluka\n on TV recently.",
-    "updated_at": "2026-12-08T18:46:51.384952",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:54:56.772062",
+    "usage_count": 7
   },
   "reklama": {
     "answer": "advertisement",
     "prompt": "reklama",
     "sentence": "I've seen an interesting _____________\nluka\n on TV recently.",
-    "updated_at": "2026-12-08T18:46:51.384952",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:54:56.772062",
+    "usage_count": 7
   },
   "john was sitting in the front row of seats at a calvin klein _______ luka ____ luka . | pokaz mody": {
     "answer": "fashion show",
@@ -297,15 +297,15 @@
     "answer": "reality show",
     "prompt": "reality show",
     "sentence": "This _______\nluka\n ____\nluka\n is silly.",
-    "updated_at": "2026-10-29T16:53:29.390220",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:55:59.402241",
+    "usage_count": 7
   },
   "reality show": {
     "answer": "reality show",
     "prompt": "reality show",
     "sentence": "This _______\nluka\n ____\nluka\n is silly.",
-    "updated_at": "2026-10-29T16:53:29.390220",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:55:59.402241",
+    "usage_count": 7
   },
   "it's that funny _____ luka from my favourite movie. | scena (np. z filmu)": {
     "answer": "scene",
@@ -353,15 +353,15 @@
     "answer": "star",
     "prompt": "grać główną rolę",
     "sentence": "They wanted him to ____\nluka\n in a new television show.",
-    "updated_at": "2026-10-20T16:56:00.965362",
-    "usage_count": 1
+    "updated_at": "2026-12-10T19:57:32.641693",
+    "usage_count": 3
   },
   "grać główną rolę": {
     "answer": "star",
     "prompt": "grać główną rolę",
     "sentence": "They wanted him to ____\nluka\n in a new television show.",
-    "updated_at": "2026-10-20T16:56:00.965362",
-    "usage_count": 1
+    "updated_at": "2026-12-10T19:57:32.641693",
+    "usage_count": 3
   },
   "getting this ____ luka is my dream. | rola": {
     "answer": "role",
@@ -619,15 +619,15 @@
     "answer": "tune",
     "prompt": "melodia",
     "sentence": "She was humming a merry ____\nluka\n.",
-    "updated_at": "2026-11-12T06:13:38.531429",
-    "usage_count": 9
+    "updated_at": "2026-12-10T19:57:01.390521",
+    "usage_count": 11
   },
   "melodia": {
     "answer": "tune",
     "prompt": "melodia",
     "sentence": "She was humming a merry ____\nluka\n.",
-    "updated_at": "2026-11-12T06:13:38.531429",
-    "usage_count": 9
+    "updated_at": "2026-12-10T19:57:01.390521",
+    "usage_count": 11
   },
   "it's absolutely freezing in here! can you ____ luka the ________ luka __ luka ? | zwiększyć temperaturę na kaloryferze": {
     "answer": "turn the radiator up",
@@ -2341,15 +2341,15 @@
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-12-09T18:08:55.493614",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:55:16.007486",
+    "usage_count": 7
   },
   "kij golfowy": {
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-12-09T18:08:55.493614",
-    "usage_count": 5
+    "updated_at": "2026-12-10T19:55:16.007486",
+    "usage_count": 7
   },
   "_____________ luka is not very popular with women. | podnoszenie ciężarów; kulturystyka": {
     "answer": "weightlifting",
@@ -2383,15 +2383,15 @@
     "answer": "goggles",
     "prompt": "gogle; okulary ochronne; okulary do pływania",
     "sentence": "Don't forget your _______\nluka\n if you're going skiing.",
-    "updated_at": "2026-11-20T17:01:43.143633",
-    "usage_count": 1
+    "updated_at": "2026-12-10T19:54:22.187307",
+    "usage_count": 3
   },
   "gogle; okulary ochronne; okulary do pływania": {
     "answer": "goggles",
     "prompt": "gogle; okulary ochronne; okulary do pływania",
     "sentence": "Don't forget your _______\nluka\n if you're going skiing.",
-    "updated_at": "2026-11-20T17:01:43.143633",
-    "usage_count": 1
+    "updated_at": "2026-12-10T19:54:22.187307",
+    "usage_count": 3
   },
   "footballers need to wear professional ______ luka . | strój sportowca": {
     "answer": "strip",
