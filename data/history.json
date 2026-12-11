@@ -17488,5 +17488,80 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-10T21:27:13.354587"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "16:48",
+    "words_total": 11,
+    "words_correct": 7,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 63.6,
+    "duration_seconds": 180.8,
+    "started_at_warsaw": "2026-12-11 22:05:04 CET",
+    "completed_at_warsaw": "2026-12-11 22:08:05 CET",
+    "finished_at": "2026-12-11T22:08:05.280141+01:00",
+    "words_details": [
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "illustrations",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gimnastyka",
+        "answer": "gymnastics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "galeria sztuki",
+        "answer": "art gallery",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zmniejszyć temperaturę na kaloryferze",
+        "answer": "turn the radiator down",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "poeta",
+        "answer": "poet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "popierać; pomagać; kibicować",
+        "answer": "support",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-11T21:08:05.280290"
   }
 ]
