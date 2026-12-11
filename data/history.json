@@ -17708,5 +17708,55 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-11T21:12:47.806778"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:58",
+    "words_total": 6,
+    "words_correct": 2,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 33.3,
+    "duration_seconds": 113.0,
+    "started_at_warsaw": "2026-12-11 22:12:54 CET",
+    "completed_at_warsaw": "2026-12-11 22:14:47 CET",
+    "finished_at": "2026-12-11T22:14:47.907524+01:00",
+    "words_details": [
+      {
+        "prompt": "brać udział (w zawodach)",
+        "answer": "enter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "play",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "buty (np. korki)",
+        "answer": "boots",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-11T21:14:47.907739"
   }
 ]

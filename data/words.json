@@ -45,15 +45,15 @@
     "answer": "play",
     "prompt": "grać (np. kogoś w filmie)",
     "sentence": "She _____\nluka\n a brilliant scientist.",
-    "updated_at": "2026-10-29T18:27:59.464514",
-    "usage_count": 3
+    "updated_at": "2026-12-11T21:13:46.626992",
+    "usage_count": 5
   },
   "grać (np. kogoś w filmie)": {
     "answer": "play",
     "prompt": "grać (np. kogoś w filmie)",
     "sentence": "She _____\nluka\n a brilliant scientist.",
-    "updated_at": "2026-10-29T18:27:59.464514",
-    "usage_count": 3
+    "updated_at": "2026-12-11T21:13:46.626992",
+    "usage_count": 5
   },
   "i've seen an interesting _____________ luka on tv recently. | reklama": {
     "answer": "advertisement",
@@ -2341,15 +2341,15 @@
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-12-10T19:55:16.007486",
-    "usage_count": 7
+    "updated_at": "2026-12-11T21:13:27.400589",
+    "usage_count": 9
   },
   "kij golfowy": {
     "answer": "club",
     "prompt": "kij golfowy",
     "sentence": "To play golf you need a ball and a ____\nluka\n.",
-    "updated_at": "2026-12-10T19:55:16.007486",
-    "usage_count": 7
+    "updated_at": "2026-12-11T21:13:27.400589",
+    "usage_count": 9
   },
   "_____________ luka is not very popular with women. | podnoszenie ciężarów; kulturystyka": {
     "answer": "weightlifting",
