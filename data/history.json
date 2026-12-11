@@ -17758,5 +17758,30 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-11T21:14:47.907739"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "21:25",
+    "words_total": 1,
+    "words_correct": 1,
+    "words_mistakes": 0,
+    "new_words_count": 0,
+    "autocorrect_count": 0,
+    "accuracy_percent": 100.0,
+    "duration_seconds": 69.3,
+    "started_at_warsaw": "2026-12-11 22:14:54 CET",
+    "completed_at_warsaw": "2026-12-11 22:16:03 CET",
+    "finished_at": "2026-12-11T22:16:03.729094+01:00",
+    "words_details": [
+      {
+        "prompt": "portfel",
+        "answer": "wallet",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-11T21:16:03.729291"
   }
 ]
