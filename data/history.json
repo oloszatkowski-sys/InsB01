@@ -17848,5 +17848,110 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-12T16:11:30.820157"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "18:23",
+    "words_total": 17,
+    "words_correct": 15,
+    "words_mistakes": 2,
+    "new_words_count": 0,
+    "autocorrect_count": 1,
+    "accuracy_percent": 88.2,
+    "duration_seconds": 183.8,
+    "started_at_warsaw": "2026-12-12 18:23:00 CET",
+    "completed_at_warsaw": "2026-12-12 18:26:04 CET",
+    "finished_at": "2026-12-12T18:26:04.656569+01:00",
+    "words_details": [
+      {
+        "prompt": "bramka",
+        "answer": "goal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "strzelać gole",
+        "answer": "score goals",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uderzać; stuknąć; dotknąć",
+        "answer": "hit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dostać niską ocenę",
+        "answer": "get a low mark",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "fotografia (dziedzina); fotografika",
+        "answer": "photography",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projektant mody",
+        "answer": "fashion designer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "artykuł",
+        "answer": "article",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ścieżka dźwiękowa",
+        "answer": "soundtrack",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozsunąć zasłony",
+        "answer": "open the curtains",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis ziemny",
+        "answer": "tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "festiwal",
+        "answer": "festival",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "___________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-12T17:26:04.656917"
   }
 ]
