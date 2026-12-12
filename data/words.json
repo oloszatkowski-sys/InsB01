@@ -1151,15 +1151,15 @@
     "answer": "definitely",
     "prompt": "zdecydowanie; definitywnie",
     "sentence": "I'm __________\nluka\n against this rule.",
-    "updated_at": "2026-11-20T15:10:30.250580",
-    "usage_count": 9
+    "updated_at": "2026-12-12T21:09:21.436696",
+    "usage_count": 11
   },
   "zdecydowanie; definitywnie": {
     "answer": "definitely",
     "prompt": "zdecydowanie; definitywnie",
     "sentence": "I'm __________\nluka\n against this rule.",
-    "updated_at": "2026-11-20T15:10:30.250580",
-    "usage_count": 9
+    "updated_at": "2026-12-12T21:09:21.436696",
+    "usage_count": 11
   },
   "are there any science fiction ______ luka ______ luka ? | film niemy": {
     "answer": "silent movie",
@@ -1193,15 +1193,15 @@
     "answer": "digital",
     "prompt": "cyfrowy",
     "sentence": "Can you prepare a _______\nluka\n version?",
-    "updated_at": "2026-11-11T15:19:04.566181",
-    "usage_count": 3
+    "updated_at": "2026-12-12T21:08:29.481446",
+    "usage_count": 5
   },
   "cyfrowy": {
     "answer": "digital",
     "prompt": "cyfrowy",
     "sentence": "Can you prepare a _______\nluka\n version?",
-    "updated_at": "2026-11-11T15:19:04.566181",
-    "usage_count": 3
+    "updated_at": "2026-12-12T21:08:29.481446",
+    "usage_count": 5
   },
   "the film was _____ luka __ luka facts. | oparty na": {
     "answer": "based on",
@@ -1277,15 +1277,15 @@
     "answer": "disaster",
     "prompt": "katastrofa",
     "sentence": "What a ________\nluka\n!",
-    "updated_at": "2026-12-10T21:26:21.033608",
-    "usage_count": 7
+    "updated_at": "2026-12-12T21:06:29.536606",
+    "usage_count": 9
   },
   "katastrofa": {
     "answer": "disaster",
     "prompt": "katastrofa",
     "sentence": "What a ________\nluka\n!",
-    "updated_at": "2026-12-10T21:26:21.033608",
-    "usage_count": 7
+    "updated_at": "2026-12-12T21:06:29.536606",
+    "usage_count": 9
   },
   "the dish she prepared was _________ luka . | doskonały": {
     "answer": "excellent",
@@ -2579,15 +2579,15 @@
     "answer": "witness",
     "prompt": "świadek",
     "sentence": "The police interviewed the _______\nluka\n to the crime.",
-    "updated_at": "2026-11-22T16:31:57.797282",
-    "usage_count": 1
+    "updated_at": "2026-12-12T21:07:41.800021",
+    "usage_count": 3
   },
   "świadek": {
     "answer": "witness",
     "prompt": "świadek",
     "sentence": "The police interviewed the _______\nluka\n to the crime.",
-    "updated_at": "2026-11-22T16:31:57.797282",
-    "usage_count": 1
+    "updated_at": "2026-12-12T21:07:41.800021",
+    "usage_count": 3
   },
   "i hope the ________ luka will be caught soon. | zbrodniarz; przestępca": {
     "answer": "criminal",

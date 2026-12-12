@@ -18078,5 +18078,125 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-12T19:54:47.090566"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "22:06",
+    "words_total": 20,
+    "words_correct": 12,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 252.8,
+    "started_at_warsaw": "2026-12-12 22:06:00 CET",
+    "completed_at_warsaw": "2026-12-12 22:10:13 CET",
+    "finished_at": "2026-12-12T22:10:13.240307+01:00",
+    "words_details": [
+      {
+        "prompt": "katastrofa",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "katastrofa",
+        "answer": "disaster",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "okulary",
+        "answer": "glasses",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "brązowy",
+        "answer": "brown",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "skirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "długi",
+        "answer": "long",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szczupły",
+        "answer": "slim",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktor grający główną rolę",
+        "answer": "lead actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "świadek",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "świadek",
+        "answer": "witness",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "film animowany",
+        "answer": "animated film",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "buty sportowe; adidasy",
+        "answer": "trainers",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "katastrofa",
+        "answer": "disaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "digital",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "dżinsy",
+        "answer": "jeans",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złodziej sklepowy",
+        "answer": "shoplifter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zdecydowanie; definitywnie",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "digital",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zdecydowanie; definitywnie",
+        "answer": "definitely",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-12T21:10:13.240570"
   }
 ]
