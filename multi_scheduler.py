@@ -35,6 +35,17 @@ LEGACY_MULTI_STATE_FILE = DATA_DIR / "multi_schedule_state.json"
 
 DAY_NAMES_PL = ["Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota", "Niedziela"]
 
+
+def _is_daily_user(user: Dict[str, Any]) -> bool:
+    """Zwraca True, jeśli uczeń ma wykonywać sesje codziennie (0 dni wolnych w tygodniu)."""
+    if user.get("no_off_days") is False or user.get("every_day") is False:
+        return False
+    if user.get("no_off_days", False) or user.get("every_day", False) or user.get("off_days_per_week") == 0:
+        return True
+    u_id = str(user.get("id", "")).strip()
+    nick = str(user.get("nickname", "")).strip().lower()
+    return u_id == "user_1" or nick == "oleslaw 010"
+
 class MultiScheduler:
     """Zunifikowany, świadomy strefy czasowej (Europe/Warsaw) harmonogram sesji wielu użytkowników."""
 
@@ -84,9 +95,25 @@ class MultiScheduler:
                         active_users = self.users_mgr.get_active_users()
                         user_nick_map = {u.get("id"): u.get("nickname") for u in active_users if u.get("id") and u.get("nickname")}
                         user_id_by_login = {u.get("login"): u.get("id") for u in active_users if u.get("login") and u.get("id")}
+                        no_off_day_uids = {
+                            (u.get("id") or u.get("login"))
+                            for u in active_users
+                            if _is_daily_user(u)
+                        }
+                        today_weekday = today_warsaw().weekday()
+                        eve_start_cfg = time_to_minutes(self.config.get("random_window_start", "15:37"))
+                        eve_end_cfg = time_to_minutes(self.config.get("random_window_end", "22:39"))
+                        if eve_end_cfg <= eve_start_cfg + 60:
+                            eve_end_cfg = eve_start_cfg + 422
+                        min_gap_cfg = int(self.config.get("min_user_gap_minutes", 45))
                         changed = False
-                        for d in data.get("days", {}).values():
-                            for s in d.get("slots", []):
+                        for day_idx_str, d in data.get("days", {}).items():
+                            try:
+                                day_idx_num = int(day_idx_str)
+                            except ValueError:
+                                day_idx_num = -1
+                            day_slots = d.get("slots", [])
+                            for s in day_slots:
                                 u_id = s.get("user_id") or user_id_by_login.get(s.get("login"))
                                 if u_id:
                                     s["user_id"] = u_id
@@ -99,6 +126,27 @@ class MultiScheduler:
                                 if s.get("login") and not s["login"].endswith("####"):
                                     s["login"] = mask_login(s["login"])
                                     changed = True
+                                # Jeśli uczeń ma włączony tryb codzienny (no_off_days), usuwamy ewentualny dzień wolny dla dziś i przyszłych dni:
+                                if u_id in no_off_day_uids and s.get("is_off_day") and day_idx_num >= today_weekday:
+                                    other_mins = [
+                                        other.get("scheduled_minutes", 0)
+                                        for other in day_slots
+                                        if other is not s and not other.get("is_off_day")
+                                    ]
+                                    time_seed = f"time_daily_fix_{d.get('date', '')}_{u_id}_{week_key}"
+                                    time_rng = random.Random(time_seed)
+                                    chosen_min = time_rng.randint(eve_start_cfg, eve_end_cfg)
+                                    for _ in range(30):
+                                        if all(abs(chosen_min - m) >= min_gap_cfg for m in other_mins):
+                                            break
+                                        chosen_min = time_rng.randint(eve_start_cfg, eve_end_cfg)
+                                    s["is_off_day"] = False
+                                    s["scheduled_minutes"] = chosen_min
+                                    s["scheduled_time"] = minutes_to_time(chosen_min)
+                                    s["status"] = "Oczekuje"
+                                    s["completed"] = False
+                                    s["countdown_sent"] = False
+                                    changed = True
 
                         # Automatyczne dołączanie nowo dodanych uczniów do istniejącego harmonogramu tygodnia:
                         existing_uids = {s.get("user_id") for d in data.get("days", {}).values() for s in d.get("slots", []) if s.get("user_id")}
@@ -107,14 +155,15 @@ class MultiScheduler:
                             for u in missing_users:
                                 u_id = u.get("id") or u.get("login")
                                 nick = u.get("nickname", "Uczeń")
-                                login = u.get("login", "")
+                                login = mask_login(u.get("login", ""))
+                                user_daily = u_id in no_off_day_uids
                                 for day_idx_str, d in data.get("days", {}).items():
                                     day_idx = int(day_idx_str)
                                     day_date_str = d.get("date", "")
                                     slot_id = f"{day_date_str}_{u_id}"
-                                    if any(s.get("login") == login for s in d.get("slots", [])):
+                                    if any(s.get("user_id") == u_id or s.get("login") == login for s in d.get("slots", [])):
                                         continue
-                                    if day_idx == 6:
+                                    if day_idx == 6 and not user_daily:
                                         new_slot = {
                                             "slot_id": slot_id,
                                             "user_id": u_id,
@@ -143,8 +192,10 @@ class MultiScheduler:
                                             chosen_min = 1308  # 21:48 (Czwartek)
                                         elif day_idx == 4:
                                             chosen_min = 1230  # 20:30 (Piątek)
-                                        else:
+                                        elif day_idx == 5:
                                             chosen_min = 1307  # 21:47 (Sobota)
+                                        else:
+                                            chosen_min = 1150  # 19:10 (Niedziela)
 
                                         new_slot = {
                                             "slot_id": slot_id,
@@ -194,12 +245,17 @@ class MultiScheduler:
         min_user_gap = int(self.config.get("min_user_gap_minutes", 45))
 
         # Obliczamy dni wolne w tygodniu dla każdego ucznia (Anty-Detekcja):
-        # - 50% szansy na 1 odpuszczoną sesję w tygodniu
-        # - 15% szansy na 2 odpuszczone sesje w tygodniu
-        # - 35% szansy na 0 odpuszczonych (pełny tydzień)
+        # - Dla uczniów z flagą no_off_days=True: ZAWSZE 0 dni wolnych (codziennie 7/7)
+        # - Dla pozostałych:
+        #   - 50% szansy na 1 odpuszczoną sesję w tygodniu
+        #   - 15% szansy na 2 odpuszczone sesje w tygodniu
+        #   - 35% szansy na 0 odpuszczonych (pełny tydzień)
         user_off_days_map: Dict[str, set] = {}
         for u in users:
             u_id = u.get("id") or u.get("login")
+            if _is_daily_user(u):
+                user_off_days_map[u_id] = set()
+                continue
             miss_seed = f"miss_prob_{week_key}_{u_id}"
             miss_rng = random.Random(miss_seed)
             roll = miss_rng.uniform(0, 100)
@@ -247,7 +303,7 @@ class MultiScheduler:
             for u in off_today:
                 u_id = u.get("id") or u.get("login")
                 nick = u.get("nickname", "Uczeń")
-                login = u.get("login", "")
+                login = mask_login(u.get("login", ""))
                 slot_id = f"{day_date_str}_{u_id}"
                 day_slots.append({
                     "slot_id": slot_id,
@@ -281,7 +337,7 @@ class MultiScheduler:
             if morn_user:
                 u_id = morn_user.get("id") or morn_user.get("login")
                 nick = morn_user.get("nickname", "Uczeń")
-                login = morn_user.get("login", "")
+                login = mask_login(morn_user.get("login", ""))
                 slot_id = f"{day_date_str}_{u_id}"
 
                 time_seed = f"time_morn_{day_date_str}_{u_id}_{week_key}"
@@ -315,7 +371,7 @@ class MultiScheduler:
                 for e_idx, u in enumerate(eve_users):
                     u_id = u.get("id") or u.get("login")
                     nick = u.get("nickname", "Uczeń")
-                    login = u.get("login", "")
+                    login = mask_login(u.get("login", ""))
                     slot_id = f"{day_date_str}_{u_id}"
 
                     sector_start = eve_start + e_idx * sub_window

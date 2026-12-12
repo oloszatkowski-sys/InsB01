@@ -32,7 +32,8 @@ class UsersManager:
                     "password": "",
                     "active": True,
                     "created_at": "2026-10-20",
-                    "track_in_ntfy": True
+                    "track_in_ntfy": True,
+                    "no_off_days": True
                 },
                 {
                     "id": "user_2",
