@@ -17953,5 +17953,130 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-12T17:26:04.656917"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "20:47",
+    "words_total": 21,
+    "words_correct": 11,
+    "words_mistakes": 10,
+    "new_words_count": 0,
+    "autocorrect_count": 5,
+    "accuracy_percent": 52.4,
+    "duration_seconds": 259.9,
+    "started_at_warsaw": "2026-12-12 20:50:27 CET",
+    "completed_at_warsaw": "2026-12-12 20:54:47 CET",
+    "finished_at": "2026-12-12T20:54:47.090317+01:00",
+    "words_details": [
+      {
+        "prompt": "piłkarz",
+        "answer": "footballer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis ziemny",
+        "answer": "tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "play",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gimnastyka",
+        "answer": "gymnastics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "scena (miejsce)",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "scena (miejsce)",
+        "answer": "stage",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "malarz",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "malarz",
+        "answer": "painter",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "rozsunąć zasłony",
+        "answer": "open the curtains",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ekran",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ekran",
+        "answer": "screen",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "malarz",
+        "answer": "painter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "powieść",
+        "answer": "novel",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "scena (miejsce)",
+        "answer": "stage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "siatka, kosz (w koszykówce)",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatka, kosz (w koszykówce)",
+        "answer": "net",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-12T19:54:47.090566"
   }
 ]

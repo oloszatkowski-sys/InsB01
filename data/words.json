@@ -171,15 +171,15 @@
     "answer": "screen",
     "prompt": "ekran",
     "sentence": "The kids couldn't take their eyes off the ______\nluka\n.",
-    "updated_at": "2026-11-14T20:48:33.662820",
-    "usage_count": 17
+    "updated_at": "2026-12-12T19:52:39.501893",
+    "usage_count": 19
   },
   "ekran": {
     "answer": "screen",
     "prompt": "ekran",
     "sentence": "The kids couldn't take their eyes off the ______\nluka\n.",
-    "updated_at": "2026-11-14T20:48:33.662820",
-    "usage_count": 17
+    "updated_at": "2026-12-12T19:52:39.501893",
+    "usage_count": 19
   },
   "it's a well-known play _______ luka __ luka william shakespeare. | został napisany przez": {
     "answer": "it's written by",
@@ -493,15 +493,15 @@
     "answer": "design",
     "prompt": "projekt; konstrukcja",
     "sentence": "I saw your ______\nluka\n. I think it's great!",
-    "updated_at": "2026-11-15T12:03:38.922055",
-    "usage_count": 7
+    "updated_at": "2026-12-12T19:53:30.344104",
+    "usage_count": 9
   },
   "projekt; konstrukcja": {
     "answer": "design",
     "prompt": "projekt; konstrukcja",
     "sentence": "I saw your ______\nluka\n. I think it's great!",
-    "updated_at": "2026-11-15T12:03:38.922055",
-    "usage_count": 7
+    "updated_at": "2026-12-12T19:53:30.344104",
+    "usage_count": 9
   },
   "can you play any musical __________ luka ? | instrument; przyrząd": {
     "answer": "instrument",
@@ -871,15 +871,15 @@
     "answer": "painter",
     "prompt": "malarz",
     "sentence": "Picasso was a famous _______\nluka\n.",
-    "updated_at": "2026-10-30T15:53:52.798822",
-    "usage_count": 1
+    "updated_at": "2026-12-12T19:52:05.574084",
+    "usage_count": 3
   },
   "malarz": {
     "answer": "painter",
     "prompt": "malarz",
     "sentence": "Picasso was a famous _______\nluka\n.",
-    "updated_at": "2026-10-30T15:53:52.798822",
-    "usage_count": 1
+    "updated_at": "2026-12-12T19:52:05.574084",
+    "usage_count": 3
   },
   "i've decided to throw a ______ luka ____ luka to sell my child's old toys and clothes. | wyprzedaż garażowa": {
     "answer": "garage sale",
@@ -1011,15 +1011,15 @@
     "answer": "stage",
     "prompt": "scena (miejsce)",
     "sentence": "The _____\nluka\n is prepared for the actors.",
-    "updated_at": "2026-11-01T18:04:44.759619",
-    "usage_count": 1
+    "updated_at": "2026-12-12T19:51:46.086278",
+    "usage_count": 3
   },
   "scena (miejsce)": {
     "answer": "stage",
     "prompt": "scena (miejsce)",
     "sentence": "The _____\nluka\n is prepared for the actors.",
-    "updated_at": "2026-11-01T18:04:44.759619",
-    "usage_count": 1
+    "updated_at": "2026-12-12T19:51:46.086278",
+    "usage_count": 3
   },
   "____ luka the ________ luka ____ luka , it's so hot in here. | zmniejszyć temperaturę na kaloryferze": {
     "answer": "turn the radiator down",
@@ -2411,15 +2411,15 @@
     "answer": "net",
     "prompt": "siatka, kosz (w koszykówce)",
     "sentence": "We need a ___\nluka\n to play volleyball.",
-    "updated_at": "2026-11-21T20:50:34.855510",
-    "usage_count": 3
+    "updated_at": "2026-12-12T19:53:56.120989",
+    "usage_count": 5
   },
   "siatka, kosz (w koszykówce)": {
     "answer": "net",
     "prompt": "siatka, kosz (w koszykówce)",
     "sentence": "We need a ___\nluka\n to play volleyball.",
-    "updated_at": "2026-11-21T20:50:34.855510",
-    "usage_count": 3
+    "updated_at": "2026-12-12T19:53:56.120989",
+    "usage_count": 5
   },
   "the police should _____ luka criminals. | gonić": {
     "answer": "chase",
