@@ -18198,5 +18198,90 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-12T21:10:13.240570"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "16:28",
+    "words_total": 13,
+    "words_correct": 5,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 38.5,
+    "duration_seconds": 192.4,
+    "started_at_warsaw": "2026-12-13 20:15:55 CET",
+    "completed_at_warsaw": "2026-12-13 20:19:07 CET",
+    "finished_at": "2026-12-13T20:19:07.472101+01:00",
+    "words_details": [
+      {
+        "prompt": "bieganie",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "rakieta",
+        "answer": "racket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "deska",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "deska",
+        "answer": "board",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "short story",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "deska",
+        "answer": "board",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "subskrybować; wykupić abonament",
+        "answer": "subscribe",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kopać; kopnąć",
+        "answer": "kick",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-13T19:19:07.472295"
   }
 ]
