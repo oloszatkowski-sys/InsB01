@@ -18283,5 +18283,65 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-13T19:19:07.472295"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:56",
+    "words_total": 8,
+    "words_correct": 4,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 50.0,
+    "duration_seconds": 141.8,
+    "started_at_warsaw": "2026-12-13 20:19:14 CET",
+    "completed_at_warsaw": "2026-12-13 20:21:36 CET",
+    "finished_at": "2026-12-13T20:21:36.060140+01:00",
+    "words_details": [
+      {
+        "prompt": "siatkówka plażowa",
+        "answer": "beach volleyball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wiwatować; robić owację",
+        "answer": "cheer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "squash",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gogle; okulary ochronne; okulary do pływania",
+        "answer": "goggles",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-13T19:21:36.060300"
   }
 ]

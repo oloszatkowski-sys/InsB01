@@ -1725,15 +1725,15 @@
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-11T21:05:35.367427",
-    "usage_count": 11
+    "updated_at": "2026-12-13T19:20:24.398462",
+    "usage_count": 13
   },
   "ubrudzić się błotem": {
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-11T21:05:35.367427",
-    "usage_count": 11
+    "updated_at": "2026-12-13T19:20:24.398462",
+    "usage_count": 13
   },
   "i'm sure you won't ____ luka the match. you're great! | przegrać": {
     "answer": "lose",
@@ -2383,15 +2383,15 @@
     "answer": "goggles",
     "prompt": "gogle; okulary ochronne; okulary do pływania",
     "sentence": "Don't forget your _______\nluka\n if you're going skiing.",
-    "updated_at": "2026-12-11T21:09:08.726869",
-    "usage_count": 5
+    "updated_at": "2026-12-13T19:20:43.514802",
+    "usage_count": 7
   },
   "gogle; okulary ochronne; okulary do pływania": {
     "answer": "goggles",
     "prompt": "gogle; okulary ochronne; okulary do pływania",
     "sentence": "Don't forget your _______\nluka\n if you're going skiing.",
-    "updated_at": "2026-12-11T21:09:08.726869",
-    "usage_count": 5
+    "updated_at": "2026-12-13T19:20:43.514802",
+    "usage_count": 7
   },
   "footballers need to wear professional ______ luka . | strój sportowca": {
     "answer": "strip",
