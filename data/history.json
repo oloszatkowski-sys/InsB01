@@ -18478,5 +18478,85 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-13T19:25:38.146933"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:41",
+    "words_total": 12,
+    "words_correct": 8,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 66.7,
+    "duration_seconds": 180.9,
+    "started_at_warsaw": "2026-12-13 21:41:00 CET",
+    "completed_at_warsaw": "2026-12-13 21:44:01 CET",
+    "finished_at": "2026-12-13T21:44:01.663260+01:00",
+    "words_details": [
+      {
+        "prompt": "wiwatować; robić owację",
+        "answer": "cheer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysportowany",
+        "answer": "athletic",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wiersz",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wiersz",
+        "answer": "poem",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kanał; kanał telewizyjny",
+        "answer": "channel",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pisać",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pisać",
+        "answer": "write",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "główny bohater",
+        "answer": "main character",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-13T20:44:01.663451"
   }
 ]

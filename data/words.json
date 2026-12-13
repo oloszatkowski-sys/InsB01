@@ -955,29 +955,29 @@
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-12-09T18:08:37.509985",
-    "usage_count": 5
+    "updated_at": "2026-12-13T20:42:32.572752",
+    "usage_count": 7
   },
   "wiersz": {
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-12-09T18:08:37.509985",
-    "usage_count": 5
+    "updated_at": "2026-12-13T20:42:32.572752",
+    "usage_count": 7
   },
   "i hate _______ luka e-mails, but i have to. | pisać": {
     "answer": "write",
     "prompt": "pisać",
     "sentence": "I hate _______\nluka\n e-mails, but I have to.",
-    "updated_at": "2026-10-31T20:11:10.573364",
-    "usage_count": 3
+    "updated_at": "2026-12-13T20:42:56.812283",
+    "usage_count": 5
   },
   "pisać": {
     "answer": "write",
     "prompt": "pisać",
     "sentence": "I hate _______\nluka\n e-mails, but I have to.",
-    "updated_at": "2026-10-31T20:11:10.573364",
-    "usage_count": 3
+    "updated_at": "2026-12-13T20:42:56.812283",
+    "usage_count": 5
   },
   "who _______ luka that picture? it's lovely. | malować": {
     "answer": "paint",
