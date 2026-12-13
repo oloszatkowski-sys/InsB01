@@ -2019,15 +2019,15 @@
     "answer": "burglar",
     "prompt": "włamywacz",
     "sentence": "A _______\nluka\n entered quietly into their house.",
-    "updated_at": "2026-11-18T17:13:11.201586",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:23:25.176984",
+    "usage_count": 3
   },
   "włamywacz": {
     "answer": "burglar",
     "prompt": "włamywacz",
     "sentence": "A _______\nluka\n entered quietly into their house.",
-    "updated_at": "2026-11-18T17:13:11.201586",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:23:25.176984",
+    "usage_count": 3
   },
   "he has ____ luka __ luka ______ luka for shoplifting. | iść do więzienia": {
     "answer": "go to prison",
@@ -3405,15 +3405,15 @@
     "answer": "ponytail",
     "prompt": "kucyk",
     "sentence": "I don't like my hair loose. I prefer a ________\nluka\n.",
-    "updated_at": "2026-12-05T15:12:42.845304",
-    "usage_count": 5
+    "updated_at": "2026-12-13T19:22:11.037133",
+    "usage_count": 7
   },
   "kucyk": {
     "answer": "ponytail",
     "prompt": "kucyk",
     "sentence": "I don't like my hair loose. I prefer a ________\nluka\n.",
-    "updated_at": "2026-12-05T15:12:42.845304",
-    "usage_count": 5
+    "updated_at": "2026-12-13T19:22:11.037133",
+    "usage_count": 7
   },
   "these ___________ luka will look better with that dress. | akcesoria": {
     "answer": "accessories",
@@ -3447,29 +3447,29 @@
     "answer": "medium height",
     "prompt": "średniego wzrostu",
     "sentence": "I'd say that Sara is ______\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-05T15:15:23.744311",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:22:58.544524",
+    "usage_count": 3
   },
   "średniego wzrostu": {
     "answer": "medium height",
     "prompt": "średniego wzrostu",
     "sentence": "I'd say that Sara is ______\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-05T15:15:23.744311",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:22:58.544524",
+    "usage_count": 3
   },
   "my _________ luka film is 'action team'. | ulubiony": {
     "answer": "favourite",
     "prompt": "ulubiony",
     "sentence": "My _________\nluka\n film is 'Action Team'.",
-    "updated_at": "2026-12-05T15:15:44.729327",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:25:11.184026",
+    "usage_count": 3
   },
   "ulubiony": {
     "answer": "favourite",
     "prompt": "ulubiony",
     "sentence": "My _________\nluka\n film is 'Action Team'.",
-    "updated_at": "2026-12-05T15:15:44.729327",
-    "usage_count": 1
+    "updated_at": "2026-12-13T19:25:11.184026",
+    "usage_count": 3
   },
   "we're going to watch a ________ luka ____ luka on our date. | romantyczny film": {
     "answer": "romantic film",
