@@ -18773,5 +18773,60 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-14T21:19:25.635178"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "19:46",
+    "words_total": 7,
+    "words_correct": 7,
+    "words_mistakes": 0,
+    "new_words_count": 0,
+    "autocorrect_count": 0,
+    "accuracy_percent": 100.0,
+    "duration_seconds": 138.2,
+    "started_at_warsaw": "2026-12-14 22:19:31 CET",
+    "completed_at_warsaw": "2026-12-14 22:21:49 CET",
+    "finished_at": "2026-12-14T22:21:49.513757+01:00",
+    "words_details": [
+      {
+        "prompt": "deska",
+        "answer": "board",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jazda na łyżwach",
+        "answer": "ice-skating",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bieganie",
+        "answer": "running",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "koncert",
+        "answer": "concert",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "squash (rodzaj sportu)",
+        "answer": "squash",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "strona internetowa",
+        "answer": "website",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-14T21:21:49.513983"
   }
 ]
