@@ -241,15 +241,15 @@
     "answer": "portrait",
     "prompt": "portret",
     "sentence": "He hung the ________\nluka\n on the wall.",
-    "updated_at": "2026-10-19T20:22:59.099787",
-    "usage_count": 1
+    "updated_at": "2026-12-14T21:17:05.138203",
+    "usage_count": 3
   },
   "portret": {
     "answer": "portrait",
     "prompt": "portret",
     "sentence": "He hung the ________\nluka\n on the wall.",
-    "updated_at": "2026-10-19T20:22:59.099787",
-    "usage_count": 1
+    "updated_at": "2026-12-14T21:17:05.138203",
+    "usage_count": 3
   },
   "we were _______ luka and dancing all night. | śpiewać": {
     "answer": "sing",
@@ -801,15 +801,15 @@
     "answer": "soundtrack",
     "prompt": "ścieżka dźwiękowa",
     "sentence": "The film was totally lame - except for the __________\nluka\n! Yes, the music was really cool.",
-    "updated_at": "2026-11-26T18:19:44.919536",
-    "usage_count": 5
+    "updated_at": "2026-12-14T21:16:47.044826",
+    "usage_count": 7
   },
   "ścieżka dźwiękowa": {
     "answer": "soundtrack",
     "prompt": "ścieżka dźwiękowa",
     "sentence": "The film was totally lame - except for the __________\nluka\n! Yes, the music was really cool.",
-    "updated_at": "2026-11-26T18:19:44.919536",
-    "usage_count": 5
+    "updated_at": "2026-12-14T21:16:47.044826",
+    "usage_count": 7
   },
   "i gave the _______ luka to my mother and she really likes it. | rysunek": {
     "answer": "drawing",
@@ -927,15 +927,15 @@
     "answer": "painting",
     "prompt": "obraz",
     "sentence": "On the wall there is a beautiful ________\nluka\n.",
-    "updated_at": "2026-11-14T20:27:08.473006",
-    "usage_count": 9
+    "updated_at": "2026-12-14T21:17:48.744876",
+    "usage_count": 11
   },
   "obraz": {
     "answer": "painting",
     "prompt": "obraz",
     "sentence": "On the wall there is a beautiful ________\nluka\n.",
-    "updated_at": "2026-11-14T20:27:08.473006",
-    "usage_count": 9
+    "updated_at": "2026-12-14T21:17:48.744876",
+    "usage_count": 11
   },
   "he ___ luka ____ luka after he took over his father's firm. | stać się bogatym, wzbogacić się": {
     "answer": "get rich",
@@ -1935,15 +1935,15 @@
     "answer": "runner",
     "prompt": "biegacz",
     "sentence": "Mike is a fast ______\nluka\n, but Jack seems fitter.",
-    "updated_at": "2026-11-20T21:02:25.032375",
-    "usage_count": 3
+    "updated_at": "2026-12-14T21:18:27.558571",
+    "usage_count": 5
   },
   "biegacz": {
     "answer": "runner",
     "prompt": "biegacz",
     "sentence": "Mike is a fast ______\nluka\n, but Jack seems fitter.",
-    "updated_at": "2026-11-20T21:02:25.032375",
-    "usage_count": 3
+    "updated_at": "2026-12-14T21:18:27.558571",
+    "usage_count": 5
   },
   "the _______ luka was doing his best to win the race. | rowerzysta; kolarz": {
     "answer": "cyclist",
