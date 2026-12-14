@@ -18828,5 +18828,50 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-14T21:21:49.513983"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:41",
+    "words_total": 5,
+    "words_correct": 1,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 20.0,
+    "duration_seconds": 105.8,
+    "started_at_warsaw": "2026-12-14 22:21:55 CET",
+    "completed_at_warsaw": "2026-12-14 22:23:41 CET",
+    "finished_at": "2026-12-14T22:23:41.519788+01:00",
+    "words_details": [
+      {
+        "prompt": "wiersz",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wiersz",
+        "answer": "poem",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "obsada",
+        "answer": "cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wspinaczka",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wspinaczka",
+        "answer": "climbing",
+        "status": "autokorekta"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-14T21:23:41.520020"
   }
 ]

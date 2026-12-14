@@ -86,14 +86,20 @@
           "is_off_day": false,
           "scheduled_minutes": 1301,
           "scheduled_time": "21:41",
-          "status": "Oczekuje",
-          "completed": false,
-          "countdown_sent": false,
-          "started_at": null,
-          "completed_at": null,
-          "duration_seconds": null,
-          "accuracy_percent": null,
-          "error": null
+          "status": "Ukończono",
+          "completed": true,
+          "countdown_sent": true,
+          "started_at": "2026-12-14 22:21:55 CET",
+          "completed_at": "2026-12-14 22:23:42 CET",
+          "duration_seconds": 105.8,
+          "accuracy_percent": 20.0,
+          "error": null,
+          "words_total": 5,
+          "words_correct": 1,
+          "words_mistakes": 4,
+          "new_words_count": 0,
+          "error_count": 0,
+          "retry_after_warsaw": null
         }
       ]
     },

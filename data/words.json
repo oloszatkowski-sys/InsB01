@@ -955,15 +955,15 @@
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-12-13T20:42:32.572752",
-    "usage_count": 7
+    "updated_at": "2026-12-14T21:22:22.705620",
+    "usage_count": 9
   },
   "wiersz": {
     "answer": "poem",
     "prompt": "wiersz",
     "sentence": "Can you read the ____\nluka\n to the class?",
-    "updated_at": "2026-12-13T20:42:32.572752",
-    "usage_count": 7
+    "updated_at": "2026-12-14T21:22:22.705620",
+    "usage_count": 9
   },
   "i hate _______ luka e-mails, but i have to. | pisać": {
     "answer": "write",
@@ -3041,15 +3041,15 @@
     "answer": "climbing",
     "prompt": "wspinaczka",
     "sentence": "He loves mountain ________\nluka\n.",
-    "updated_at": "2026-11-26T16:18:41.617906",
-    "usage_count": 1
+    "updated_at": "2026-12-14T21:22:49.594669",
+    "usage_count": 3
   },
   "wspinaczka": {
     "answer": "climbing",
     "prompt": "wspinaczka",
     "sentence": "He loves mountain ________\nluka\n.",
-    "updated_at": "2026-11-26T16:18:41.617906",
-    "usage_count": 1
+    "updated_at": "2026-12-14T21:22:49.594669",
+    "usage_count": 3
   },
   "_____________ luka isn't any more difficult than roller skating. | jazda na łyżworolkach": {
     "answer": "rollerblading",
