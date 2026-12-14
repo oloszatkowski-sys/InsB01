@@ -18558,5 +18558,85 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-13T20:44:01.663451"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "17:05",
+    "words_total": 12,
+    "words_correct": 8,
+    "words_mistakes": 4,
+    "new_words_count": 0,
+    "autocorrect_count": 2,
+    "accuracy_percent": 66.7,
+    "duration_seconds": 189.4,
+    "started_at_warsaw": "2026-12-14 22:12:06 CET",
+    "completed_at_warsaw": "2026-12-14 22:15:15 CET",
+    "finished_at": "2026-12-14T22:15:15.925431+01:00",
+    "words_details": [
+      {
+        "prompt": "czarny",
+        "answer": "black",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dres",
+        "answer": "_________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "dres",
+        "answer": "tracksuit",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "uciekać",
+        "answer": "run away",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zdecydowanie; definitywnie",
+        "answer": "definitely",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "średniego wzrostu",
+        "answer": "medium height",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ulubiony",
+        "answer": "favourite",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "świadek",
+        "answer": "witness",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "digital",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-14T21:15:15.925680"
   }
 ]
