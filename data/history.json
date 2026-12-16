@@ -19278,5 +19278,150 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-16T18:43:48.513110"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:59",
+    "words_total": 25,
+    "words_correct": 15,
+    "words_mistakes": 10,
+    "new_words_count": 0,
+    "autocorrect_count": 5,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 249.2,
+    "started_at_warsaw": "2026-12-16 22:34:16 CET",
+    "completed_at_warsaw": "2026-12-16 22:38:25 CET",
+    "finished_at": "2026-12-16T22:38:25.944725+01:00",
+    "words_details": [
+      {
+        "prompt": "bejsbol",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "drużyna",
+        "answer": "team",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "melodia",
+        "answer": "tune",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "biegacz",
+        "answer": "runner",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "draw",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "trener",
+        "answer": "coach",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obraz",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obraz",
+        "answer": "painting",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "draw",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "projektować",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "sędzia sportowy",
+        "answer": "referee",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ścieżka dźwiękowa",
+        "answer": "soundtrack",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "piłka nożna (BrE)",
+        "answer": "football",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "____________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "weightlifter",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "boks; pięściarstwo",
+        "answer": "boxing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obraz",
+        "answer": "painting",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "weightlifter",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-16T21:38:25.944957"
   }
 ]

@@ -353,15 +353,15 @@
     "answer": "star",
     "prompt": "grać główną rolę",
     "sentence": "They wanted him to ____\nluka\n in a new television show.",
-    "updated_at": "2026-12-10T19:57:32.641693",
-    "usage_count": 3
+    "updated_at": "2026-12-16T21:36:34.750647",
+    "usage_count": 5
   },
   "grać główną rolę": {
     "answer": "star",
     "prompt": "grać główną rolę",
     "sentence": "They wanted him to ____\nluka\n in a new television show.",
-    "updated_at": "2026-12-10T19:57:32.641693",
-    "usage_count": 3
+    "updated_at": "2026-12-16T21:36:34.750647",
+    "usage_count": 5
   },
   "getting this ____ luka is my dream. | rola": {
     "answer": "role",
@@ -927,15 +927,15 @@
     "answer": "painting",
     "prompt": "obraz",
     "sentence": "On the wall there is a beautiful ________\nluka\n.",
-    "updated_at": "2026-12-14T21:17:48.744876",
-    "usage_count": 11
+    "updated_at": "2026-12-16T21:36:13.590168",
+    "usage_count": 13
   },
   "obraz": {
     "answer": "painting",
     "prompt": "obraz",
     "sentence": "On the wall there is a beautiful ________\nluka\n.",
-    "updated_at": "2026-12-14T21:17:48.744876",
-    "usage_count": 11
+    "updated_at": "2026-12-16T21:36:13.590168",
+    "usage_count": 13
   },
   "he ___ luka ____ luka after he took over his father's firm. | stać się bogatym, wzbogacić się": {
     "answer": "get rich",
@@ -1697,15 +1697,15 @@
     "answer": "draw",
     "prompt": "remisować",
     "sentence": "Despite some terrible plays by their quarterback, they managed to ____\nluka\n.",
-    "updated_at": "2026-11-16T12:56:50.801488",
-    "usage_count": 3
+    "updated_at": "2026-12-16T21:35:26.895024",
+    "usage_count": 5
   },
   "remisować": {
     "answer": "draw",
     "prompt": "remisować",
     "sentence": "Despite some terrible plays by their quarterback, they managed to ____\nluka\n.",
-    "updated_at": "2026-11-16T12:56:50.801488",
-    "usage_count": 3
+    "updated_at": "2026-12-16T21:35:26.895024",
+    "usage_count": 5
   },
   "the _______ luka held up a red card. | sędzia sportowy": {
     "answer": "referee",
@@ -1907,15 +1907,15 @@
     "answer": "weightlifter",
     "prompt": "ciężarowiec; sztangista",
     "sentence": "A ____________\nluka\n must be strong.",
-    "updated_at": "2026-12-06T17:03:59.351961",
-    "usage_count": 7
+    "updated_at": "2026-12-16T21:37:50.300947",
+    "usage_count": 9
   },
   "ciężarowiec; sztangista": {
     "answer": "weightlifter",
     "prompt": "ciężarowiec; sztangista",
     "sentence": "A ____________\nluka\n must be strong.",
-    "updated_at": "2026-12-06T17:03:59.351961",
-    "usage_count": 7
+    "updated_at": "2026-12-16T21:37:50.300947",
+    "usage_count": 9
   },
   "the _____ luka congratulated his team on the victory. | trener": {
     "answer": "coach",
@@ -2481,15 +2481,15 @@
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-12-04T21:25:06.672652",
-    "usage_count": 5
+    "updated_at": "2026-12-16T21:34:45.952843",
+    "usage_count": 7
   },
   "bejsbol": {
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-12-04T21:25:06.672652",
-    "usage_count": 5
+    "updated_at": "2026-12-16T21:34:45.952843",
+    "usage_count": 7
   },
   "have you seen my swimming ______ luka ? | kąpielówki": {
     "answer": "trunks",
