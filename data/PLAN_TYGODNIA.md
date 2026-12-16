@@ -5,7 +5,7 @@
 - 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` (CET)
 - 📅 **Tydzień ISO:** `2026-W51`
 - 📊 **Status tygodnia:** Ukończono **4** z **26** sesji (Pozostało: **22**)
-- 🔄 **Ostatnia aktualizacja:** `2026-12-15 11:38:36 CET`
+- 🔄 **Ostatnia aktualizacja:** `2026-12-16 01:33:18 CET`
 
 | Dzień tygodnia | Data | Uczeń | Login | Plan (PL) | Status | Rozpoczęto | Ukończono | Wynik |
 |---|---|---|---|---|---|---|---|---|
@@ -13,14 +13,14 @@
 | Poniedziałek | `2026-12-14` | **Oleslaw 010** | `asa61####` | **17:54** | ✅ Ukończono | 2026-12-14 22:15:22 CET | 2026-12-14 22:19:26 CET | **15/23** (65.2%) |
 | Poniedziałek | `2026-12-14` | **Szlucha Jagoda** | `lasa6####` | **19:46** | ✅ Ukończono | 2026-12-14 22:19:31 CET | 2026-12-14 22:21:50 CET | **7/7** (100.0%) |
 | Poniedziałek | `2026-12-14` | **OliwiercioTheHacker** | `asa61####` | **21:41** | ✅ Ukończono | 2026-12-14 22:21:55 CET | 2026-12-14 22:23:42 CET | **1/5** (20.0%) |
-| 👉 **Wtorek (DZIŚ)** | `2026-12-15` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Wolne** | 🏖️ Dzień wolny | - | - | - |
-| 👉 **Wtorek (DZIŚ)** | `2026-12-15` | **OliwiercioTheHacker** | `asa61####` | **17:50** | ⏳ Oczekuje | - | - | - |
-| 👉 **Wtorek (DZIŚ)** | `2026-12-15` | **Oleslaw 010** | `asa61####` | **19:45** | ⏳ Oczekuje | - | - | - |
-| 👉 **Wtorek (DZIŚ)** | `2026-12-15` | **Szlucha Jagoda** | `lasa6####` | **21:02** | ⏳ Oczekuje | - | - | - |
-| Środa | `2026-12-16` | **OliwiercioTheHacker** | `asa61####` | **15:45** | ⏳ Oczekuje | - | - | - |
-| Środa | `2026-12-16` | **Szlucha Jagoda** | `lasa6####` | **18:51** | ⏳ Oczekuje | - | - | - |
-| Środa | `2026-12-16` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:39** | ⏳ Oczekuje | - | - | - |
-| Środa | `2026-12-16` | **Oleslaw 010** | `asa61####` | **21:59** | ⏳ Oczekuje | - | - | - |
+| Wtorek | `2026-12-15` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Wolne** | 🏖️ Dzień wolny | - | - | - |
+| Wtorek | `2026-12-15` | **OliwiercioTheHacker** | `asa61####` | **17:50** | ⏳ Oczekuje | - | - | - |
+| Wtorek | `2026-12-15` | **Oleslaw 010** | `asa61####` | **19:45** | ⏳ Oczekuje | - | - | - |
+| Wtorek | `2026-12-15` | **Szlucha Jagoda** | `lasa6####` | **21:02** | ⏳ Oczekuje | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-16` | **OliwiercioTheHacker** | `asa61####` | **15:45** | ⏳ Oczekuje | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-16` | **Szlucha Jagoda** | `lasa6####` | **18:51** | ⏳ Oczekuje | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-16` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:39** | ⏳ Oczekuje | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-16` | **Oleslaw 010** | `asa61####` | **21:59** | ⏳ Oczekuje | - | - | - |
 | Czwartek | `2026-12-17` | **Szlucha Jagoda** | `lasa6####` | **15:54** | ⏳ Oczekuje | - | - | - |
 | Czwartek | `2026-12-17` | **OliwiercioTheHacker** | `asa61####` | **18:45** | ⏳ Oczekuje | - | - | - |
 | Czwartek | `2026-12-17` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:26** | ⏳ Oczekuje | - | - | - |
