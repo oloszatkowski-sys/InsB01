@@ -5,7 +5,7 @@
 - 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` (CET)
 - 📅 **Tydzień ISO:** `2026-W51`
 - 📊 **Status tygodnia:** Ukończono **4** z **26** sesji (Pozostało: **22**)
-- 🔄 **Ostatnia aktualizacja:** `2026-12-16 01:33:18 CET`
+- 🔄 **Ostatnia aktualizacja:** `2026-12-16 07:23:08 CET`
 
 | Dzień tygodnia | Data | Uczeń | Login | Plan (PL) | Status | Rozpoczęto | Ukończono | Wynik |
 |---|---|---|---|---|---|---|---|---|
