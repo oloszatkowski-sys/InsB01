@@ -3568,5 +3568,75 @@
     "sentence": "She is a __________\nluka\n _______\nluka\n in that new TV series.",
     "updated_at": "2026-12-08T17:04:31.357754",
     "usage_count": 1
+  },
+  "you may have a _____ luka after the vaccination. | gorączka": {
+    "answer": "fever",
+    "prompt": "gorączka",
+    "sentence": "You may have a _____\nluka\n after the vaccination.",
+    "updated_at": "2026-12-16T15:31:09.568952",
+    "usage_count": 1
+  },
+  "gorączka": {
+    "answer": "fever",
+    "prompt": "gorączka",
+    "sentence": "You may have a _____\nluka\n after the vaccination.",
+    "updated_at": "2026-12-16T15:31:09.568952",
+    "usage_count": 1
+  },
+  "two patients underwent _____ luka transplant. | płuca": {
+    "answer": "lungs",
+    "prompt": "płuca",
+    "sentence": "Two patients underwent _____\nluka\n transplant.",
+    "updated_at": "2026-12-16T15:31:15.974837",
+    "usage_count": 1
+  },
+  "płuca": {
+    "answer": "lungs",
+    "prompt": "płuca",
+    "sentence": "Two patients underwent _____\nluka\n transplant.",
+    "updated_at": "2026-12-16T15:31:15.974837",
+    "usage_count": 1
+  },
+  "after drinking too much, the students _____ luka __ luka . | wymiotować": {
+    "answer": "throw up",
+    "prompt": "wymiotować",
+    "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
+    "updated_at": "2026-12-16T15:31:36.435165",
+    "usage_count": 1
+  },
+  "wymiotować": {
+    "answer": "throw up",
+    "prompt": "wymiotować",
+    "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
+    "updated_at": "2026-12-16T15:31:36.435165",
+    "usage_count": 1
+  },
+  "you're bleeding. put a _______ luka on it. | plaster": {
+    "answer": "plaster",
+    "prompt": "plaster",
+    "sentence": "You're bleeding. Put a _______\nluka\n on it.",
+    "updated_at": "2026-12-16T15:31:52.551994",
+    "usage_count": 1
+  },
+  "plaster": {
+    "answer": "plaster",
+    "prompt": "plaster",
+    "sentence": "You're bleeding. Put a _______\nluka\n on it.",
+    "updated_at": "2026-12-16T15:31:52.551994",
+    "usage_count": 1
+  },
+  "meg ______ luka _____ luka my cat when i was away. | opiekować się, dbać o; zajmować się": {
+    "answer": "look after",
+    "prompt": "opiekować się, dbać o; zajmować się",
+    "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
+    "updated_at": "2026-12-16T15:32:13.997130",
+    "usage_count": 1
+  },
+  "opiekować się, dbać o; zajmować się": {
+    "answer": "look after",
+    "prompt": "opiekować się, dbać o; zajmować się",
+    "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
+    "updated_at": "2026-12-16T15:32:13.997130",
+    "usage_count": 1
   }
 }
