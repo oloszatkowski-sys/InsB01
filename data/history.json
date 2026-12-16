@@ -18993,5 +18993,130 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-16T15:32:53.384357"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "18:51",
+    "words_total": 21,
+    "words_correct": 15,
+    "words_mistakes": 6,
+    "new_words_count": 2,
+    "autocorrect_count": 2,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 226.3,
+    "started_at_warsaw": "2026-12-16 18:51:00 CET",
+    "completed_at_warsaw": "2026-12-16 18:54:46 CET",
+    "finished_at": "2026-12-16T18:54:46.921257+01:00",
+    "words_details": [
+      {
+        "prompt": "piłkarz",
+        "answer": "footballer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "short story",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "znana osoba",
+        "answer": "celebrity",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zestaw; komplet",
+        "answer": "kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pop",
+        "answer": "pop",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siatka, kosz (w koszykówce)",
+        "answer": "net",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prognoza",
+        "answer": "prediction",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "nowe"
+      },
+      {
+        "prompt": "bramka",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "short story",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bramka",
+        "answer": "goal",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "nowe"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bramka",
+        "answer": "goal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-16T17:54:46.921456"
   }
 ]
