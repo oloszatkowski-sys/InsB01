@@ -3195,15 +3195,15 @@
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-12-07T16:12:26.054765",
-    "usage_count": 5
+    "updated_at": "2026-12-16T18:40:38.029701",
+    "usage_count": 7
   },
   "czerwony": {
     "answer": "red",
     "prompt": "czerwony",
     "sentence": "He gave her a ___\nluka\n rose.",
-    "updated_at": "2026-12-07T16:12:26.054765",
-    "usage_count": 5
+    "updated_at": "2026-12-16T18:40:38.029701",
+    "usage_count": 7
   },
   "she has _____ luka dark hair. | krótki": {
     "answer": "short",
@@ -3503,15 +3503,15 @@
     "answer": "find out",
     "prompt": "odkryć, dowiedzieć się",
     "sentence": "My mum has to ____\nluka\n ___\nluka\n that I have a boyfriend.",
-    "updated_at": "2026-12-07T16:13:33.502244",
-    "usage_count": 1
+    "updated_at": "2026-12-16T18:41:11.374086",
+    "usage_count": 3
   },
   "odkryć, dowiedzieć się": {
     "answer": "find out",
     "prompt": "odkryć, dowiedzieć się",
     "sentence": "My mum has to ____\nluka\n ___\nluka\n that I have a boyfriend.",
-    "updated_at": "2026-12-07T16:13:33.502244",
-    "usage_count": 1
+    "updated_at": "2026-12-16T18:41:11.374086",
+    "usage_count": 3
   },
   "who's the ____ luka _____ luka in that new film? | aktor grający główną rolę": {
     "answer": "lead actor",
@@ -3559,15 +3559,15 @@
     "answer": "supporting actress",
     "prompt": "aktorka drugoplanowa",
     "sentence": "She is a __________\nluka\n _______\nluka\n in that new TV series.",
-    "updated_at": "2026-12-08T17:04:31.357754",
-    "usage_count": 1
+    "updated_at": "2026-12-16T18:39:42.075514",
+    "usage_count": 3
   },
   "aktorka drugoplanowa": {
     "answer": "supporting actress",
     "prompt": "aktorka drugoplanowa",
     "sentence": "She is a __________\nluka\n _______\nluka\n in that new TV series.",
-    "updated_at": "2026-12-08T17:04:31.357754",
-    "usage_count": 1
+    "updated_at": "2026-12-16T18:39:42.075514",
+    "usage_count": 3
   },
   "you may have a _____ luka after the vaccination. | gorączka": {
     "answer": "fever",
@@ -3666,5 +3666,47 @@
     "sentence": "One of our best players has ______\nluka\n _\nluka\n ______\nluka\n.",
     "updated_at": "2026-12-16T17:54:07.781420",
     "usage_count": 1
+  },
+  "will you wait for me at the _____ luka _______ luka at 8 pm? | dworzec kolejowy; stacja kolejowa": {
+    "answer": "train station",
+    "prompt": "dworzec kolejowy; stacja kolejowa",
+    "sentence": "Will you wait for me at the _____\nluka\n _______\nluka\n at 8 PM?",
+    "updated_at": "2026-12-16T18:41:51.548394",
+    "usage_count": 1
+  },
+  "dworzec kolejowy; stacja kolejowa": {
+    "answer": "train station",
+    "prompt": "dworzec kolejowy; stacja kolejowa",
+    "sentence": "Will you wait for me at the _____\nluka\n _______\nluka\n at 8 PM?",
+    "updated_at": "2026-12-16T18:41:51.548394",
+    "usage_count": 1
+  },
+  "mike and george sometimes ____ luka lessons. | ominąć, opuścić, przegapić": {
+    "answer": "miss",
+    "prompt": "ominąć, opuścić, przegapić",
+    "sentence": "Mike and George sometimes ____\nluka\n lessons.",
+    "updated_at": "2026-12-16T18:43:12.081517",
+    "usage_count": 3
+  },
+  "ominąć, opuścić, przegapić": {
+    "answer": "miss",
+    "prompt": "ominąć, opuścić, przegapić",
+    "sentence": "Mike and George sometimes ____\nluka\n lessons.",
+    "updated_at": "2026-12-16T18:43:12.081517",
+    "usage_count": 3
+  },
+  "according to the _________ luka , we have maths first. | rozkład (np. jazdy); plan (lekcji); harmonogram": {
+    "answer": "timetable",
+    "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+    "sentence": "According to the _________\nluka\n, we have Maths first.",
+    "updated_at": "2026-12-16T18:43:29.596338",
+    "usage_count": 3
+  },
+  "rozkład (np. jazdy); plan (lekcji); harmonogram": {
+    "answer": "timetable",
+    "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+    "sentence": "According to the _________\nluka\n, we have Maths first.",
+    "updated_at": "2026-12-16T18:43:29.596338",
+    "usage_count": 3
   }
 }

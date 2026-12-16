@@ -19118,5 +19118,165 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-16T17:54:46.921456"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "19:39",
+    "words_total": 28,
+    "words_correct": 15,
+    "words_mistakes": 13,
+    "new_words_count": 3,
+    "autocorrect_count": 5,
+    "accuracy_percent": 53.6,
+    "duration_seconds": 287.8,
+    "started_at_warsaw": "2026-12-16 19:39:00 CET",
+    "completed_at_warsaw": "2026-12-16 19:43:48 CET",
+    "finished_at": "2026-12-16T19:43:48.512900+01:00",
+    "words_details": [
+      {
+        "prompt": "włamywacz",
+        "answer": "burglar",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "bluza z kapturem",
+        "answer": "hoodie",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niski",
+        "answer": "short",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dres",
+        "answer": "tracksuit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "prosty",
+        "answer": "straight",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "inspirować; wzbudzać (coś w kimś)",
+        "answer": "inspire",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cyfrowy",
+        "answer": "digital",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dworzec kolejowy; stacja kolejowa",
+        "answer": "train station",
+        "status": "nowe"
+      },
+      {
+        "prompt": "dworzec kolejowy; stacja kolejowa",
+        "answer": "train station",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "biżuteria",
+        "answer": "jewellery",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ominąć, opuścić, przegapić",
+        "answer": "miss",
+        "status": "nowe"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "nowe"
+      },
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "_________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ominąć, opuścić, przegapić",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ominąć, opuścić, przegapić",
+        "answer": "miss",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ominąć, opuścić, przegapić",
+        "answer": "miss",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-16T18:43:48.513110"
   }
 ]
