@@ -1207,15 +1207,15 @@
     "answer": "based on",
     "prompt": "oparty na",
     "sentence": "The film was _____\nluka\n __\nluka\n facts.",
-    "updated_at": "2026-11-10T15:23:29.818106",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:28:54.102986",
+    "usage_count": 3
   },
   "oparty na": {
     "answer": "based on",
     "prompt": "oparty na",
     "sentence": "The film was _____\nluka\n __\nluka\n facts.",
-    "updated_at": "2026-11-10T15:23:29.818106",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:28:54.102986",
+    "usage_count": 3
   },
   "that's our newest __________ luka . | technologia": {
     "answer": "technology",
@@ -3699,15 +3699,15 @@
     "answer": "timetable",
     "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
     "sentence": "According to the _________\nluka\n, we have Maths first.",
-    "updated_at": "2026-12-16T18:43:29.596338",
-    "usage_count": 3
+    "updated_at": "2026-12-17T18:26:40.142833",
+    "usage_count": 5
   },
   "rozkład (np. jazdy); plan (lekcji); harmonogram": {
     "answer": "timetable",
     "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
     "sentence": "According to the _________\nluka\n, we have Maths first.",
-    "updated_at": "2026-12-16T18:43:29.596338",
-    "usage_count": 3
+    "updated_at": "2026-12-17T18:26:40.142833",
+    "usage_count": 5
   },
   "_____ luka the ointment for two weeks and if there is no improvement you'll have to take some pills. | stosować; aplikować": {
     "answer": "apply",
@@ -3861,6 +3861,90 @@
     "prompt": "apteczka",
     "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
     "updated_at": "2026-12-17T14:58:13.286181",
+    "usage_count": 1
+  },
+  "i'll meet you at the _______ luka . | lotnisko": {
+    "answer": "airport",
+    "prompt": "lotnisko",
+    "sentence": "I'll meet you at the _______\nluka\n.",
+    "updated_at": "2026-12-17T18:29:32.402608",
+    "usage_count": 3
+  },
+  "lotnisko": {
+    "answer": "airport",
+    "prompt": "lotnisko",
+    "sentence": "I'll meet you at the _______\nluka\n.",
+    "updated_at": "2026-12-17T18:29:32.402608",
+    "usage_count": 3
+  },
+  "we're going on a long _______ luka in the summer. | podróż; wędrówka": {
+    "answer": "journey",
+    "prompt": "podróż; wędrówka",
+    "sentence": "We're going on a long _______\nluka\n in the summer.",
+    "updated_at": "2026-12-17T18:28:04.596093",
+    "usage_count": 1
+  },
+  "podróż; wędrówka": {
+    "answer": "journey",
+    "prompt": "podróż; wędrówka",
+    "sentence": "We're going on a long _______\nluka\n in the summer.",
+    "updated_at": "2026-12-17T18:28:04.596093",
+    "usage_count": 1
+  },
+  "this laptop _____ luka a lot of money. | kosztować": {
+    "answer": "cost",
+    "prompt": "kosztować",
+    "sentence": "This laptop _____\nluka\n a lot of money.",
+    "updated_at": "2026-12-17T18:28:23.620091",
+    "usage_count": 1
+  },
+  "kosztować": {
+    "answer": "cost",
+    "prompt": "kosztować",
+    "sentence": "This laptop _____\nluka\n a lot of money.",
+    "updated_at": "2026-12-17T18:28:23.620091",
+    "usage_count": 1
+  },
+  "to get there just __ luka ________ luka __ luka . | iść prosto": {
+    "answer": "go straight on",
+    "prompt": "iść prosto",
+    "sentence": "To get there just __\nluka\n ________\nluka\n __\nluka\n.",
+    "updated_at": "2026-12-17T18:29:21.929215",
+    "usage_count": 1
+  },
+  "iść prosto": {
+    "answer": "go straight on",
+    "prompt": "iść prosto",
+    "sentence": "To get there just __\nluka\n ________\nluka\n __\nluka\n.",
+    "updated_at": "2026-12-17T18:29:21.929215",
+    "usage_count": 1
+  },
+  "kyle, ____ luka _____ luka here. | skręcić w prawo": {
+    "answer": "turn right",
+    "prompt": "skręcić w prawo",
+    "sentence": "Kyle, ____\nluka\n _____\nluka\n here.",
+    "updated_at": "2026-12-17T18:30:49.066633",
+    "usage_count": 3
+  },
+  "skręcić w prawo": {
+    "answer": "turn right",
+    "prompt": "skręcić w prawo",
+    "sentence": "Kyle, ____\nluka\n _____\nluka\n here.",
+    "updated_at": "2026-12-17T18:30:49.066633",
+    "usage_count": 3
+  },
+  "____ luka ___ luka any clues. | szukać czegoś": {
+    "answer": "look for",
+    "prompt": "szukać czegoś",
+    "sentence": "____\nluka\n ___\nluka\n any clues.",
+    "updated_at": "2026-12-17T18:30:10.373411",
+    "usage_count": 1
+  },
+  "szukać czegoś": {
+    "answer": "look for",
+    "prompt": "szukać czegoś",
+    "sentence": "____\nluka\n ___\nluka\n any clues.",
+    "updated_at": "2026-12-17T18:30:10.373411",
     "usage_count": 1
   }
 }

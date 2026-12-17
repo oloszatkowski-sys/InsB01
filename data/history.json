@@ -19738,5 +19738,170 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-17T18:19:48.985580"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "19:26",
+    "words_total": 29,
+    "words_correct": 15,
+    "words_mistakes": 14,
+    "new_words_count": 6,
+    "autocorrect_count": 4,
+    "accuracy_percent": 51.7,
+    "duration_seconds": 305.1,
+    "started_at_warsaw": "2026-12-17 19:26:00 CET",
+    "completed_at_warsaw": "2026-12-17 19:31:05 CET",
+    "finished_at": "2026-12-17T19:31:05.736977+01:00",
+    "words_details": [
+      {
+        "prompt": "czerwony",
+        "answer": "red",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "_________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "aktorka drugoplanowa",
+        "answer": "supporting actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "dworzec kolejowy; stacja kolejowa",
+        "answer": "train station",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ominąć, opuścić, przegapić",
+        "answer": "miss",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "odkryć, dowiedzieć się",
+        "answer": "find out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktorka grająca główną rolę",
+        "answer": "lead actress",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "reżyser",
+        "answer": "director",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "nowe"
+      },
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "journey",
+        "status": "nowe"
+      },
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "journey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kosztować",
+        "answer": "cost",
+        "status": "nowe"
+      },
+      {
+        "prompt": "kosztować",
+        "answer": "cost",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "based on",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "based on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "iść prosto",
+        "answer": "go straight on",
+        "status": "nowe"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcić w prawo",
+        "answer": "turn right",
+        "status": "nowe"
+      },
+      {
+        "prompt": "iść prosto",
+        "answer": "go straight on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szukać czegoś",
+        "answer": "look for",
+        "status": "nowe"
+      },
+      {
+        "prompt": "skręcić w prawo",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szukać czegoś",
+        "answer": "look for",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcić w prawo",
+        "answer": "turn right",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "skręcić w prawo",
+        "answer": "turn right",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-17T18:31:05.737230"
   }
 ]
