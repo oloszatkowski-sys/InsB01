@@ -19903,5 +19903,130 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-17T18:31:05.737230"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "22:24",
+    "words_total": 21,
+    "words_correct": 15,
+    "words_mistakes": 6,
+    "new_words_count": 0,
+    "autocorrect_count": 3,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 218.6,
+    "started_at_warsaw": "2026-12-17 22:24:01 CET",
+    "completed_at_warsaw": "2026-12-17 22:27:39 CET",
+    "finished_at": "2026-12-17T22:27:39.750595+01:00",
+    "words_details": [
+      {
+        "prompt": "remisować",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "draw",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "portret",
+        "answer": "portrait",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "obraz",
+        "answer": "painting",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pływanie",
+        "answer": "swimming",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "narty",
+        "answer": "skis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ciężarowiec; sztangista",
+        "answer": "weightlifter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grupa",
+        "answer": "group",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "draw",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-17T21:27:39.750833"
   }
 ]

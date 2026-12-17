@@ -1697,15 +1697,15 @@
     "answer": "draw",
     "prompt": "remisować",
     "sentence": "Despite some terrible plays by their quarterback, they managed to ____\nluka\n.",
-    "updated_at": "2026-12-16T21:35:26.895024",
-    "usage_count": 5
+    "updated_at": "2026-12-17T21:24:25.911298",
+    "usage_count": 7
   },
   "remisować": {
     "answer": "draw",
     "prompt": "remisować",
     "sentence": "Despite some terrible plays by their quarterback, they managed to ____\nluka\n.",
-    "updated_at": "2026-12-16T21:35:26.895024",
-    "usage_count": 5
+    "updated_at": "2026-12-17T21:24:25.911298",
+    "usage_count": 7
   },
   "the _______ luka held up a red card. | sędzia sportowy": {
     "answer": "referee",
@@ -2481,15 +2481,15 @@
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-12-16T21:34:45.952843",
-    "usage_count": 7
+    "updated_at": "2026-12-17T21:25:13.312170",
+    "usage_count": 9
   },
   "bejsbol": {
     "answer": "baseball",
     "prompt": "bejsbol",
     "sentence": "American people are crazy about ________\nluka\n.",
-    "updated_at": "2026-12-16T21:34:45.952843",
-    "usage_count": 7
+    "updated_at": "2026-12-17T21:25:13.312170",
+    "usage_count": 9
   },
   "have you seen my swimming ______ luka ? | kąpielówki": {
     "answer": "trunks",
@@ -3615,15 +3615,15 @@
     "answer": "plaster",
     "prompt": "plaster",
     "sentence": "You're bleeding. Put a _______\nluka\n on it.",
-    "updated_at": "2026-12-17T18:15:28.394716",
-    "usage_count": 3
+    "updated_at": "2026-12-17T21:26:56.739603",
+    "usage_count": 5
   },
   "plaster": {
     "answer": "plaster",
     "prompt": "plaster",
     "sentence": "You're bleeding. Put a _______\nluka\n on it.",
-    "updated_at": "2026-12-17T18:15:28.394716",
-    "usage_count": 3
+    "updated_at": "2026-12-17T21:26:56.739603",
+    "usage_count": 5
   },
   "meg ______ luka _____ luka my cat when i was away. | opiekować się, dbać o; zajmować się": {
     "answer": "look after",
