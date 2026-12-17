@@ -19423,5 +19423,165 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-16T21:38:25.944957"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "15:54",
+    "words_total": 28,
+    "words_correct": 15,
+    "words_mistakes": 13,
+    "new_words_count": 11,
+    "autocorrect_count": 1,
+    "accuracy_percent": 53.6,
+    "duration_seconds": 294.9,
+    "started_at_warsaw": "2026-12-17 15:54:00 CET",
+    "completed_at_warsaw": "2026-12-17 15:58:55 CET",
+    "finished_at": "2026-12-17T15:58:55.469390+01:00",
+    "words_details": [
+      {
+        "prompt": "pozycja; położenie",
+        "answer": "position",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "nowe"
+      },
+      {
+        "prompt": "zranić się w kolano",
+        "answer": "hurt your knee",
+        "status": "nowe"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "nowe"
+      },
+      {
+        "prompt": "gips",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "zranić się w kolano",
+        "answer": "hurt your knee",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "nowe"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "nowe"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "nowe"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "nowe"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bramka",
+        "answer": "goal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "cut yourself",
+        "status": "nowe"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "cut yourself",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "nowe"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "nowe"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "nowe"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-17T14:58:55.469583"
   }
 ]

@@ -3708,5 +3708,159 @@
     "sentence": "According to the _________\nluka\n, we have Maths first.",
     "updated_at": "2026-12-16T18:43:29.596338",
     "usage_count": 3
+  },
+  "_____ luka the ointment for two weeks and if there is no improvement you'll have to take some pills. | stosować; aplikować": {
+    "answer": "apply",
+    "prompt": "stosować; aplikować",
+    "sentence": "_____\nluka\n the ointment for two weeks and if there is no improvement you'll have to take some pills.",
+    "updated_at": "2026-12-17T14:54:27.124282",
+    "usage_count": 1
+  },
+  "stosować; aplikować": {
+    "answer": "apply",
+    "prompt": "stosować; aplikować",
+    "sentence": "_____\nluka\n the ointment for two weeks and if there is no improvement you'll have to take some pills.",
+    "updated_at": "2026-12-17T14:54:27.124282",
+    "usage_count": 1
+  },
+  "i ____ luka my ____ luka quite badly. | zranić się w kolano": {
+    "answer": "hurt your knee",
+    "prompt": "zranić się w kolano",
+    "sentence": "I ____\nluka\n my ____\nluka\n quite badly.",
+    "updated_at": "2026-12-17T14:54:35.825476",
+    "usage_count": 1
+  },
+  "zranić się w kolano": {
+    "answer": "hurt your knee",
+    "prompt": "zranić się w kolano",
+    "sentence": "I ____\nluka\n my ____\nluka\n quite badly.",
+    "updated_at": "2026-12-17T14:54:35.825476",
+    "usage_count": 1
+  },
+  "i broke my leg and i have to wear a _______ luka ____ luka now. | gips": {
+    "answer": "plaster cast",
+    "prompt": "gips",
+    "sentence": "I broke my leg and I have to wear a _______\nluka\n ____\nluka\n now.",
+    "updated_at": "2026-12-17T14:55:28.106496",
+    "usage_count": 3
+  },
+  "gips": {
+    "answer": "plaster cast",
+    "prompt": "gips",
+    "sentence": "I broke my leg and I have to wear a _______\nluka\n ____\nluka\n now.",
+    "updated_at": "2026-12-17T14:55:28.106496",
+    "usage_count": 3
+  },
+  "my sister _______ luka a very restrictive ____ luka . it's not healthy. | przestrzegać diety": {
+    "answer": "follow a diet",
+    "prompt": "przestrzegać diety",
+    "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
+    "updated_at": "2026-12-17T14:55:17.744056",
+    "usage_count": 1
+  },
+  "przestrzegać diety": {
+    "answer": "follow a diet",
+    "prompt": "przestrzegać diety",
+    "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
+    "updated_at": "2026-12-17T14:55:17.744056",
+    "usage_count": 1
+  },
+  "really bad ___ luka ______ luka ended his season. | uraz nogi": {
+    "answer": "leg injury",
+    "prompt": "uraz nogi",
+    "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
+    "updated_at": "2026-12-17T14:56:01.508388",
+    "usage_count": 1
+  },
+  "uraz nogi": {
+    "answer": "leg injury",
+    "prompt": "uraz nogi",
+    "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
+    "updated_at": "2026-12-17T14:56:01.508388",
+    "usage_count": 1
+  },
+  "you have to take a ____ luka every nine hours. | tabletka": {
+    "answer": "pill",
+    "prompt": "tabletka",
+    "sentence": "You have to take a ____\nluka\n every nine hours.",
+    "updated_at": "2026-12-17T14:56:27.756888",
+    "usage_count": 1
+  },
+  "tabletka": {
+    "answer": "pill",
+    "prompt": "tabletka",
+    "sentence": "You have to take a ____\nluka\n every nine hours.",
+    "updated_at": "2026-12-17T14:56:27.756888",
+    "usage_count": 1
+  },
+  "i have a ______ luka ____ luka in my right arm. | złamać kość": {
+    "answer": "break a bone",
+    "prompt": "złamać kość",
+    "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
+    "updated_at": "2026-12-17T14:56:50.339143",
+    "usage_count": 1
+  },
+  "złamać kość": {
+    "answer": "break a bone",
+    "prompt": "złamać kość",
+    "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
+    "updated_at": "2026-12-17T14:56:50.339143",
+    "usage_count": 1
+  },
+  "be careful! don't ___ luka ________ luka with the knife! | skaleczyć się": {
+    "answer": "cut yourself",
+    "prompt": "skaleczyć się",
+    "sentence": "Be careful! Don't ___\nluka\n ________\nluka\n with the knife!",
+    "updated_at": "2026-12-17T14:57:17.011722",
+    "usage_count": 1
+  },
+  "skaleczyć się": {
+    "answer": "cut yourself",
+    "prompt": "skaleczyć się",
+    "sentence": "Be careful! Don't ___\nluka\n ________\nluka\n with the knife!",
+    "updated_at": "2026-12-17T14:57:17.011722",
+    "usage_count": 1
+  },
+  "when the ________ luka won't stop, contact the hospital. | krwawienie; krwotok": {
+    "answer": "bleeding",
+    "prompt": "krwawienie; krwotok",
+    "sentence": "When the ________\nluka\n won't stop, contact the hospital.",
+    "updated_at": "2026-12-17T14:57:39.997814",
+    "usage_count": 1
+  },
+  "krwawienie; krwotok": {
+    "answer": "bleeding",
+    "prompt": "krwawienie; krwotok",
+    "sentence": "When the ________\nluka\n won't stop, contact the hospital.",
+    "updated_at": "2026-12-17T14:57:39.997814",
+    "usage_count": 1
+  },
+  "the doctor prescribed a _____ luka _____ luka to help ease the patient's cough. | syrop na kaszel": {
+    "answer": "cough syrup",
+    "prompt": "syrop na kaszel",
+    "sentence": "The doctor prescribed a _____\nluka\n _____\nluka\n to help ease the patient's cough.",
+    "updated_at": "2026-12-17T14:57:58.732795",
+    "usage_count": 1
+  },
+  "syrop na kaszel": {
+    "answer": "cough syrup",
+    "prompt": "syrop na kaszel",
+    "sentence": "The doctor prescribed a _____\nluka\n _____\nluka\n to help ease the patient's cough.",
+    "updated_at": "2026-12-17T14:57:58.732795",
+    "usage_count": 1
+  },
+  "is it necessary to have a _____ luka ___ luka ___ luka in your car in england? | apteczka": {
+    "answer": "first aid kit",
+    "prompt": "apteczka",
+    "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
+    "updated_at": "2026-12-17T14:58:13.286181",
+    "usage_count": 1
+  },
+  "apteczka": {
+    "answer": "first aid kit",
+    "prompt": "apteczka",
+    "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
+    "updated_at": "2026-12-17T14:58:13.286181",
+    "usage_count": 1
   }
 }
