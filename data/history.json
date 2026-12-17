@@ -19583,5 +19583,160 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-17T14:58:55.469583"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "18:45",
+    "words_total": 27,
+    "words_correct": 15,
+    "words_mistakes": 12,
+    "new_words_count": 0,
+    "autocorrect_count": 6,
+    "accuracy_percent": 55.6,
+    "duration_seconds": 300.6,
+    "started_at_warsaw": "2026-12-17 19:14:48 CET",
+    "completed_at_warsaw": "2026-12-17 19:19:48 CET",
+    "finished_at": "2026-12-17T19:19:48.985347+01:00",
+    "words_details": [
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "instrument; przyrząd",
+        "answer": "__________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "instrument; przyrząd",
+        "answer": "instrument",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "widownia; publiczność",
+        "answer": "audience",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "scena (np. z filmu)",
+        "answer": "scene",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "instrument; przyrząd",
+        "answer": "instrument",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-17T18:19:48.985580"
   }
 ]

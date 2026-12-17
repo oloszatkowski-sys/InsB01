@@ -507,15 +507,15 @@
     "answer": "instrument",
     "prompt": "instrument; przyrząd",
     "sentence": "Can you play any musical __________\nluka\n?",
-    "updated_at": "2026-11-11T20:05:49.017321",
-    "usage_count": 7
+    "updated_at": "2026-12-17T18:18:00.952655",
+    "usage_count": 9
   },
   "instrument; przyrząd": {
     "answer": "instrument",
     "prompt": "instrument; przyrząd",
     "sentence": "Can you play any musical __________\nluka\n?",
-    "updated_at": "2026-11-11T20:05:49.017321",
-    "usage_count": 7
+    "updated_at": "2026-12-17T18:18:00.952655",
+    "usage_count": 9
   },
   "i ____ luka ___ luka ________ luka every morning, right after i wake up. | rozsunąć zasłony": {
     "answer": "open the curtains",
@@ -3601,43 +3601,43 @@
     "answer": "throw up",
     "prompt": "wymiotować",
     "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
-    "updated_at": "2026-12-16T15:31:36.435165",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:16:28.994573",
+    "usage_count": 3
   },
   "wymiotować": {
     "answer": "throw up",
     "prompt": "wymiotować",
     "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
-    "updated_at": "2026-12-16T15:31:36.435165",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:16:28.994573",
+    "usage_count": 3
   },
   "you're bleeding. put a _______ luka on it. | plaster": {
     "answer": "plaster",
     "prompt": "plaster",
     "sentence": "You're bleeding. Put a _______\nluka\n on it.",
-    "updated_at": "2026-12-16T15:31:52.551994",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:15:28.394716",
+    "usage_count": 3
   },
   "plaster": {
     "answer": "plaster",
     "prompt": "plaster",
     "sentence": "You're bleeding. Put a _______\nluka\n on it.",
-    "updated_at": "2026-12-16T15:31:52.551994",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:15:28.394716",
+    "usage_count": 3
   },
   "meg ______ luka _____ luka my cat when i was away. | opiekować się, dbać o; zajmować się": {
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-16T15:32:13.997130",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:15:49.151458",
+    "usage_count": 3
   },
   "opiekować się, dbać o; zajmować się": {
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-16T15:32:13.997130",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:15:49.151458",
+    "usage_count": 3
   },
   "danny wants to study ________ luka but he has no idea how difficult it is. | medycyna; lek; lekarstwo": {
     "answer": "medicine",
@@ -3657,15 +3657,15 @@
     "answer": "pull a muscle",
     "prompt": "naciągnąć mięsień",
     "sentence": "One of our best players has ______\nluka\n _\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-16T17:54:07.781420",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:17:17.369042",
+    "usage_count": 3
   },
   "naciągnąć mięsień": {
     "answer": "pull a muscle",
     "prompt": "naciągnąć mięsień",
     "sentence": "One of our best players has ______\nluka\n _\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-16T17:54:07.781420",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:17:17.369042",
+    "usage_count": 3
   },
   "will you wait for me at the _____ luka _______ luka at 8 pm? | dworzec kolejowy; stacja kolejowa": {
     "answer": "train station",
@@ -3769,15 +3769,15 @@
     "answer": "leg injury",
     "prompt": "uraz nogi",
     "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
-    "updated_at": "2026-12-17T14:56:01.508388",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:18:49.671868",
+    "usage_count": 3
   },
   "uraz nogi": {
     "answer": "leg injury",
     "prompt": "uraz nogi",
     "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
-    "updated_at": "2026-12-17T14:56:01.508388",
-    "usage_count": 1
+    "updated_at": "2026-12-17T18:18:49.671868",
+    "usage_count": 3
   },
   "you have to take a ____ luka every nine hours. | tabletka": {
     "answer": "pill",
