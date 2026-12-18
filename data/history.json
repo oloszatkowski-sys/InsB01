@@ -20178,5 +20178,180 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-18T15:21:38.008422"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "19:00",
+    "words_total": 31,
+    "words_correct": 15,
+    "words_mistakes": 16,
+    "new_words_count": 0,
+    "autocorrect_count": 8,
+    "accuracy_percent": 48.4,
+    "duration_seconds": 337.4,
+    "started_at_warsaw": "2026-12-18 19:00:00 CET",
+    "completed_at_warsaw": "2026-12-18 19:05:38 CET",
+    "finished_at": "2026-12-18T19:05:38.260614+01:00",
+    "words_details": [
+      {
+        "prompt": "apteczka",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wziąć aspirynę",
+        "answer": "take an aspirin",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boks; pięściarstwo",
+        "answer": "boxing",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "nurkowanie; skoki do wody",
+        "answer": "diving",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opowiadanie",
+        "answer": "short story",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bolesny",
+        "answer": "painful",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-18T18:05:38.260813"
   }
 ]

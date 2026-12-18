@@ -1725,15 +1725,15 @@
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-13T19:20:24.398462",
-    "usage_count": 13
+    "updated_at": "2026-12-18T18:02:06.210276",
+    "usage_count": 15
   },
   "ubrudzić się błotem": {
     "answer": "get muddy",
     "prompt": "ubrudzić się błotem",
     "sentence": "You can often ___\nluka\n _____\nluka\n on an obstacle course.",
-    "updated_at": "2026-12-13T19:20:24.398462",
-    "usage_count": 13
+    "updated_at": "2026-12-18T18:02:06.210276",
+    "usage_count": 15
   },
   "i'm sure you won't ____ luka the match. you're great! | przegrać": {
     "answer": "lose",
@@ -1753,15 +1753,15 @@
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-12-11T21:06:06.568270",
-    "usage_count": 7
+    "updated_at": "2026-12-18T18:01:14.108954",
+    "usage_count": 9
   },
   "konkurować": {
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-12-11T21:06:06.568270",
-    "usage_count": 7
+    "updated_at": "2026-12-18T18:01:14.108954",
+    "usage_count": 9
   },
   "i've got my tennis __________ luka at the weekend. i must win! | zawody; turniej": {
     "answer": "tournament",
@@ -2467,15 +2467,15 @@
     "answer": "diving",
     "prompt": "nurkowanie; skoki do wody",
     "sentence": "Luke's crazy about ______\nluka\n. It's his favourite sport.",
-    "updated_at": "2026-11-29T16:47:42.770800",
-    "usage_count": 5
+    "updated_at": "2026-12-18T18:03:36.876191",
+    "usage_count": 7
   },
   "nurkowanie; skoki do wody": {
     "answer": "diving",
     "prompt": "nurkowanie; skoki do wody",
     "sentence": "Luke's crazy about ______\nluka\n. It's his favourite sport.",
-    "updated_at": "2026-11-29T16:47:42.770800",
-    "usage_count": 5
+    "updated_at": "2026-12-18T18:03:36.876191",
+    "usage_count": 7
   },
   "american people are crazy about ________ luka . | bejsbol": {
     "answer": "baseball",
@@ -3573,15 +3573,15 @@
     "answer": "fever",
     "prompt": "gorączka",
     "sentence": "You may have a _____\nluka\n after the vaccination.",
-    "updated_at": "2026-12-16T15:31:09.568952",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:03:10.402057",
+    "usage_count": 3
   },
   "gorączka": {
     "answer": "fever",
     "prompt": "gorączka",
     "sentence": "You may have a _____\nluka\n after the vaccination.",
-    "updated_at": "2026-12-16T15:31:09.568952",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:03:10.402057",
+    "usage_count": 3
   },
   "two patients underwent _____ luka transplant. | płuca": {
     "answer": "lungs",
@@ -3601,15 +3601,15 @@
     "answer": "throw up",
     "prompt": "wymiotować",
     "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
-    "updated_at": "2026-12-17T18:16:28.994573",
-    "usage_count": 3
+    "updated_at": "2026-12-18T18:04:05.526634",
+    "usage_count": 5
   },
   "wymiotować": {
     "answer": "throw up",
     "prompt": "wymiotować",
     "sentence": "After drinking too much, the students _____\nluka\n __\nluka\n.",
-    "updated_at": "2026-12-17T18:16:28.994573",
-    "usage_count": 3
+    "updated_at": "2026-12-18T18:04:05.526634",
+    "usage_count": 5
   },
   "you're bleeding. put a _______ luka on it. | plaster": {
     "answer": "plaster",
@@ -3797,15 +3797,15 @@
     "answer": "break a bone",
     "prompt": "złamać kość",
     "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
-    "updated_at": "2026-12-17T14:56:50.339143",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:02:39.196989",
+    "usage_count": 3
   },
   "złamać kość": {
     "answer": "break a bone",
     "prompt": "złamać kość",
     "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
-    "updated_at": "2026-12-17T14:56:50.339143",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:02:39.196989",
+    "usage_count": 3
   },
   "be careful! don't ___ luka ________ luka with the knife! | skaleczyć się": {
     "answer": "cut yourself",
@@ -3839,29 +3839,29 @@
     "answer": "cough syrup",
     "prompt": "syrop na kaszel",
     "sentence": "The doctor prescribed a _____\nluka\n _____\nluka\n to help ease the patient's cough.",
-    "updated_at": "2026-12-17T14:57:58.732795",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:04:28.039769",
+    "usage_count": 3
   },
   "syrop na kaszel": {
     "answer": "cough syrup",
     "prompt": "syrop na kaszel",
     "sentence": "The doctor prescribed a _____\nluka\n _____\nluka\n to help ease the patient's cough.",
-    "updated_at": "2026-12-17T14:57:58.732795",
-    "usage_count": 1
+    "updated_at": "2026-12-18T18:04:28.039769",
+    "usage_count": 3
   },
   "is it necessary to have a _____ luka ___ luka ___ luka in your car in england? | apteczka": {
     "answer": "first aid kit",
     "prompt": "apteczka",
     "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
-    "updated_at": "2026-12-18T15:18:50.243025",
-    "usage_count": 3
+    "updated_at": "2026-12-18T18:00:30.705051",
+    "usage_count": 5
   },
   "apteczka": {
     "answer": "first aid kit",
     "prompt": "apteczka",
     "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
-    "updated_at": "2026-12-18T15:18:50.243025",
-    "usage_count": 3
+    "updated_at": "2026-12-18T18:00:30.705051",
+    "usage_count": 5
   },
   "i'll meet you at the _______ luka . | lotnisko": {
     "answer": "airport",
