@@ -20463,5 +20463,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-18T18:12:32.658429"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "22:35",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 2,
+    "autocorrect_count": 3,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 248.1,
+    "started_at_warsaw": "2026-12-18 22:35:01 CET",
+    "completed_at_warsaw": "2026-12-18 22:39:09 CET",
+    "finished_at": "2026-12-18T22:39:09.714625+01:00",
+    "words_details": [
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "journey",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "iść prosto",
+        "answer": "go straight on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wyskakiwać",
+        "answer": "jump out",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kosztować",
+        "answer": "cost",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zbrodniarz; przestępca",
+        "answer": "criminal",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcić w prawo",
+        "answer": "turn right",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "jasny",
+        "answer": "fair",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "thriller",
+        "answer": "thriller",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "szukać czegoś",
+        "answer": "look for",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rozkład (np. jazdy); plan (lekcji); harmonogram",
+        "answer": "timetable",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "akcesoria",
+        "answer": "accessories",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "nowe"
+      },
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "journey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "spódnica",
+        "answer": "skirt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kasa biletowa",
+        "answer": "ticket office",
+        "status": "nowe"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kasa biletowa",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kasa biletowa",
+        "answer": "ticket office",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kasa biletowa",
+        "answer": "ticket office",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-18T21:39:09.714810"
   }
 ]

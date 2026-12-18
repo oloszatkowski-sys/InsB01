@@ -3867,29 +3867,29 @@
     "answer": "airport",
     "prompt": "lotnisko",
     "sentence": "I'll meet you at the _______\nluka\n.",
-    "updated_at": "2026-12-17T18:29:32.402608",
-    "usage_count": 3
+    "updated_at": "2026-12-18T21:35:47.041809",
+    "usage_count": 5
   },
   "lotnisko": {
     "answer": "airport",
     "prompt": "lotnisko",
     "sentence": "I'll meet you at the _______\nluka\n.",
-    "updated_at": "2026-12-17T18:29:32.402608",
-    "usage_count": 3
+    "updated_at": "2026-12-18T21:35:47.041809",
+    "usage_count": 5
   },
   "we're going on a long _______ luka in the summer. | podróż; wędrówka": {
     "answer": "journey",
     "prompt": "podróż; wędrówka",
     "sentence": "We're going on a long _______\nluka\n in the summer.",
-    "updated_at": "2026-12-17T18:28:04.596093",
-    "usage_count": 1
+    "updated_at": "2026-12-18T21:35:30.264051",
+    "usage_count": 3
   },
   "podróż; wędrówka": {
     "answer": "journey",
     "prompt": "podróż; wędrówka",
     "sentence": "We're going on a long _______\nluka\n in the summer.",
-    "updated_at": "2026-12-17T18:28:04.596093",
-    "usage_count": 1
+    "updated_at": "2026-12-18T21:35:30.264051",
+    "usage_count": 3
   },
   "this laptop _____ luka a lot of money. | kosztować": {
     "answer": "cost",
@@ -4030,5 +4030,33 @@
     "sentence": "Not all infections respond to ___________\nluka\n.",
     "updated_at": "2026-12-18T18:12:02.439383",
     "usage_count": 1
+  },
+  "the train leaves from ________ luka 3. | peron": {
+    "answer": "platform",
+    "prompt": "peron",
+    "sentence": "The train leaves from ________\nluka\n 3.",
+    "updated_at": "2026-12-18T21:37:37.596259",
+    "usage_count": 1
+  },
+  "peron": {
+    "answer": "platform",
+    "prompt": "peron",
+    "sentence": "The train leaves from ________\nluka\n 3.",
+    "updated_at": "2026-12-18T21:37:37.596259",
+    "usage_count": 1
+  },
+  "mark went to the ______ luka ______ luka . | kasa biletowa": {
+    "answer": "ticket office",
+    "prompt": "kasa biletowa",
+    "sentence": "Mark went to the ______\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-18T21:38:50.641136",
+    "usage_count": 3
+  },
+  "kasa biletowa": {
+    "answer": "ticket office",
+    "prompt": "kasa biletowa",
+    "sentence": "Mark went to the ______\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-18T21:38:50.641136",
+    "usage_count": 3
   }
 }
