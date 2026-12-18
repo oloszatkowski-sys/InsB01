@@ -3769,15 +3769,15 @@
     "answer": "leg injury",
     "prompt": "uraz nogi",
     "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
-    "updated_at": "2026-12-17T18:18:49.671868",
-    "usage_count": 3
+    "updated_at": "2026-12-18T15:17:29.107027",
+    "usage_count": 5
   },
   "uraz nogi": {
     "answer": "leg injury",
     "prompt": "uraz nogi",
     "sentence": "Really bad ___\nluka\n ______\nluka\n ended his season.",
-    "updated_at": "2026-12-17T18:18:49.671868",
-    "usage_count": 3
+    "updated_at": "2026-12-18T15:17:29.107027",
+    "usage_count": 5
   },
   "you have to take a ____ luka every nine hours. | tabletka": {
     "answer": "pill",
@@ -3853,15 +3853,15 @@
     "answer": "first aid kit",
     "prompt": "apteczka",
     "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
-    "updated_at": "2026-12-17T14:58:13.286181",
-    "usage_count": 1
+    "updated_at": "2026-12-18T15:18:50.243025",
+    "usage_count": 3
   },
   "apteczka": {
     "answer": "first aid kit",
     "prompt": "apteczka",
     "sentence": "Is it necessary to have a _____\nluka\n ___\nluka\n ___\nluka\n in your car in England?",
-    "updated_at": "2026-12-17T14:58:13.286181",
-    "usage_count": 1
+    "updated_at": "2026-12-18T15:18:50.243025",
+    "usage_count": 3
   },
   "i'll meet you at the _______ luka . | lotnisko": {
     "answer": "airport",
@@ -3946,5 +3946,75 @@
     "sentence": "____\nluka\n ___\nluka\n any clues.",
     "updated_at": "2026-12-17T18:30:10.373411",
     "usage_count": 1
+  },
+  "it was really _______ luka when he broke up with me. | bolesny": {
+    "answer": "painful",
+    "prompt": "bolesny",
+    "sentence": "It was really _______\nluka\n when he broke up with me.",
+    "updated_at": "2026-12-18T15:18:59.390118",
+    "usage_count": 1
+  },
+  "bolesny": {
+    "answer": "painful",
+    "prompt": "bolesny",
+    "sentence": "It was really _______\nluka\n when he broke up with me.",
+    "updated_at": "2026-12-18T15:18:59.390118",
+    "usage_count": 1
+  },
+  "i must go to the chemist's to get some _______ luka . | bandaż": {
+    "answer": "bandage",
+    "prompt": "bandaż",
+    "sentence": "I must go to the chemist's to get some _______\nluka\n.",
+    "updated_at": "2026-12-18T15:19:29.402526",
+    "usage_count": 1
+  },
+  "bandaż": {
+    "answer": "bandage",
+    "prompt": "bandaż",
+    "sentence": "I must go to the chemist's to get some _______\nluka\n.",
+    "updated_at": "2026-12-18T15:19:29.402526",
+    "usage_count": 1
+  },
+  "i ____ luka __ luka _______ luka an hour ago, but the headache didn't go away. | wziąć aspirynę": {
+    "answer": "take an aspirin",
+    "prompt": "wziąć aspirynę",
+    "sentence": "I ____\nluka\n __\nluka\n _______\nluka\n an hour ago, but the headache didn't go away.",
+    "updated_at": "2026-12-18T15:19:47.342628",
+    "usage_count": 1
+  },
+  "wziąć aspirynę": {
+    "answer": "take an aspirin",
+    "prompt": "wziąć aspirynę",
+    "sentence": "I ____\nluka\n __\nluka\n _______\nluka\n an hour ago, but the headache didn't go away.",
+    "updated_at": "2026-12-18T15:19:47.342628",
+    "usage_count": 1
+  },
+  "if you want to ____ luka ___ luka , you must exercise daily. | utrzymywać formę": {
+    "answer": "keep fit",
+    "prompt": "utrzymywać formę",
+    "sentence": "If you want to ____\nluka\n ___\nluka\n, you must exercise daily.",
+    "updated_at": "2026-12-18T15:20:19.297179",
+    "usage_count": 1
+  },
+  "utrzymywać formę": {
+    "answer": "keep fit",
+    "prompt": "utrzymywać formę",
+    "sentence": "If you want to ____\nluka\n ___\nluka\n, you must exercise daily.",
+    "updated_at": "2026-12-18T15:20:19.297179",
+    "usage_count": 1
+  },
+  "have you got a fever? here's the ___________ luka , check it. | termometr": {
+    "answer": "thermometer",
+    "prompt": "termometr",
+    "sentence": "Have you got a fever? Here's the ___________\nluka\n, check it.",
+    "updated_at": "2026-12-18T15:21:05.080146",
+    "usage_count": 3
+  },
+  "termometr": {
+    "answer": "thermometer",
+    "prompt": "termometr",
+    "sentence": "Have you got a fever? Here's the ___________\nluka\n, check it.",
+    "updated_at": "2026-12-18T15:21:05.080146",
+    "usage_count": 3
   }
 }

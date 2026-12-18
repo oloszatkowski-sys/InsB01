@@ -20028,5 +20028,155 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-17T21:27:39.750833"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "16:17",
+    "words_total": 26,
+    "words_correct": 15,
+    "words_mistakes": 11,
+    "new_words_count": 5,
+    "autocorrect_count": 3,
+    "accuracy_percent": 57.7,
+    "duration_seconds": 277.2,
+    "started_at_warsaw": "2026-12-18 16:17:00 CET",
+    "completed_at_warsaw": "2026-12-18 16:21:38 CET",
+    "finished_at": "2026-12-18T16:21:38.008130+01:00",
+    "words_details": [
+      {
+        "prompt": "uraz nogi",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "reality show",
+        "answer": "reality show",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "remisować",
+        "answer": "draw",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "rugby",
+        "answer": "rugby",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bejsbol",
+        "answer": "baseball",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "bolesny",
+        "answer": "painful",
+        "status": "nowe"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "nowe"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wziąć aspirynę",
+        "answer": "take an aspirin",
+        "status": "nowe"
+      },
+      {
+        "prompt": "wziąć aspirynę",
+        "answer": "take an aspirin",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "łączyć; przyłączać (się); dołączyć",
+        "answer": "join",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "utrzymywać formę",
+        "answer": "keep fit",
+        "status": "nowe"
+      },
+      {
+        "prompt": "utrzymywać formę",
+        "answer": "keep fit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "nowe"
+      },
+      {
+        "prompt": "bolesny",
+        "answer": "painful",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "___________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-18T15:21:38.008422"
   }
 ]
