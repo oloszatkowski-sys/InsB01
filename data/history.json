@@ -20353,5 +20353,115 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-18T18:05:38.260813"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:09",
+    "words_total": 18,
+    "words_correct": 15,
+    "words_mistakes": 3,
+    "new_words_count": 1,
+    "autocorrect_count": 1,
+    "accuracy_percent": 83.3,
+    "duration_seconds": 211.8,
+    "started_at_warsaw": "2026-12-18 19:09:00 CET",
+    "completed_at_warsaw": "2026-12-18 19:12:32 CET",
+    "finished_at": "2026-12-18T19:12:32.658226+01:00",
+    "words_details": [
+      {
+        "prompt": "instrument; przyrząd",
+        "answer": "instrument",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bolesny",
+        "answer": "painful",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pisać",
+        "answer": "write",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uraz nogi",
+        "answer": "leg injury",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wziąć aspirynę",
+        "answer": "take an aspirin",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tenis stołowy",
+        "answer": "table tennis",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "utrzymywać formę",
+        "answer": "keep fit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "antybiotyki",
+        "answer": "antibiotics",
+        "status": "nowe"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "antybiotyki",
+        "answer": "antibiotics",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-18T18:12:32.658429"
   }
 ]
