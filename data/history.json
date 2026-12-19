@@ -20878,5 +20878,145 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-19T17:42:07.500978"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "21:59",
+    "words_total": 24,
+    "words_correct": 15,
+    "words_mistakes": 9,
+    "new_words_count": 3,
+    "autocorrect_count": 3,
+    "accuracy_percent": 62.5,
+    "duration_seconds": 252.9,
+    "started_at_warsaw": "2026-12-19 21:59:00 CET",
+    "completed_at_warsaw": "2026-12-19 22:03:13 CET",
+    "finished_at": "2026-12-19T22:03:13.669893+01:00",
+    "words_details": [
+      {
+        "prompt": "cierpieć na/z powodu",
+        "answer": "suffer from",
+        "status": "nowe"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "cierpieć na/z powodu",
+        "answer": "suffer from",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "nowe"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "powracać do zdrowia",
+        "answer": "recover",
+        "status": "nowe"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bolesny",
+        "answer": "painful",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "___________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "powracać do zdrowia",
+        "answer": "recover",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-19T21:03:13.670119"
   }
 ]

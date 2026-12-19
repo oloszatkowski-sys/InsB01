@@ -3755,15 +3755,15 @@
     "answer": "follow a diet",
     "prompt": "przestrzegać diety",
     "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
-    "updated_at": "2026-12-17T14:55:17.744056",
-    "usage_count": 1
+    "updated_at": "2026-12-19T20:59:51.306471",
+    "usage_count": 3
   },
   "przestrzegać diety": {
     "answer": "follow a diet",
     "prompt": "przestrzegać diety",
     "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
-    "updated_at": "2026-12-17T14:55:17.744056",
-    "usage_count": 1
+    "updated_at": "2026-12-19T20:59:51.306471",
+    "usage_count": 3
   },
   "really bad ___ luka ______ luka ended his season. | uraz nogi": {
     "answer": "leg injury",
@@ -3783,15 +3783,15 @@
     "answer": "pill",
     "prompt": "tabletka",
     "sentence": "You have to take a ____\nluka\n every nine hours.",
-    "updated_at": "2026-12-17T14:56:27.756888",
-    "usage_count": 1
+    "updated_at": "2026-12-19T21:00:35.948063",
+    "usage_count": 3
   },
   "tabletka": {
     "answer": "pill",
     "prompt": "tabletka",
     "sentence": "You have to take a ____\nluka\n every nine hours.",
-    "updated_at": "2026-12-17T14:56:27.756888",
-    "usage_count": 1
+    "updated_at": "2026-12-19T21:00:35.948063",
+    "usage_count": 3
   },
   "i have a ______ luka ____ luka in my right arm. | złamać kość": {
     "answer": "break a bone",
@@ -4007,15 +4007,15 @@
     "answer": "thermometer",
     "prompt": "termometr",
     "sentence": "Have you got a fever? Here's the ___________\nluka\n, check it.",
-    "updated_at": "2026-12-18T15:21:05.080146",
-    "usage_count": 3
+    "updated_at": "2026-12-19T21:02:42.256249",
+    "usage_count": 5
   },
   "termometr": {
     "answer": "thermometer",
     "prompt": "termometr",
     "sentence": "Have you got a fever? Here's the ___________\nluka\n, check it.",
-    "updated_at": "2026-12-18T15:21:05.080146",
-    "usage_count": 3
+    "updated_at": "2026-12-19T21:02:42.256249",
+    "usage_count": 5
   },
   "not all infections respond to ___________ luka . | antybiotyki": {
     "answer": "antibiotics",
@@ -4113,6 +4113,48 @@
     "prompt": "recepta",
     "sentence": "The doctor gave me a ____________\nluka\n.",
     "updated_at": "2026-12-19T17:39:39.687511",
+    "usage_count": 1
+  },
+  "he _______ luka ____ luka asthma. | cierpieć na/z powodu": {
+    "answer": "suffer from",
+    "prompt": "cierpieć na/z powodu",
+    "sentence": "He _______\nluka\n ____\nluka\n asthma.",
+    "updated_at": "2026-12-19T20:59:18.848792",
+    "usage_count": 1
+  },
+  "cierpieć na/z powodu": {
+    "answer": "suffer from",
+    "prompt": "cierpieć na/z powodu",
+    "sentence": "He _______\nluka\n ____\nluka\n asthma.",
+    "updated_at": "2026-12-19T20:59:18.848792",
+    "usage_count": 1
+  },
+  "if you're feeling ______ luka again, why don't you see a doctor? | niezdrowy; chory": {
+    "answer": "unwell",
+    "prompt": "niezdrowy; chory",
+    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
+    "updated_at": "2026-12-19T21:01:05.952025",
+    "usage_count": 1
+  },
+  "niezdrowy; chory": {
+    "answer": "unwell",
+    "prompt": "niezdrowy; chory",
+    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
+    "updated_at": "2026-12-19T21:01:05.952025",
+    "usage_count": 1
+  },
+  "you will _______ luka in no time, i promise. | powracać do zdrowia": {
+    "answer": "recover",
+    "prompt": "powracać do zdrowia",
+    "sentence": "You will _______\nluka\n in no time, I promise.",
+    "updated_at": "2026-12-19T21:01:20.511776",
+    "usage_count": 1
+  },
+  "powracać do zdrowia": {
+    "answer": "recover",
+    "prompt": "powracać do zdrowia",
+    "sentence": "You will _______\nluka\n in no time, I promise.",
+    "updated_at": "2026-12-19T21:01:20.511776",
     "usage_count": 1
   }
 }
