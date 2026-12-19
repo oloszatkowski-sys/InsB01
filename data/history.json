@@ -20598,5 +20598,150 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-18T21:39:09.714810"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "16:47",
+    "words_total": 25,
+    "words_correct": 15,
+    "words_mistakes": 10,
+    "new_words_count": 0,
+    "autocorrect_count": 5,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 284.1,
+    "started_at_warsaw": "2026-12-19 18:29:37 CET",
+    "completed_at_warsaw": "2026-12-19 18:34:21 CET",
+    "finished_at": "2026-12-19T18:34:21.797049+01:00",
+    "words_details": [
+      {
+        "prompt": "gips",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wymiotować",
+        "answer": "throw up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ilustracje",
+        "answer": "illustrations",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ubrudzić się błotem",
+        "answer": "get muddy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "science fiction; fantastyka naukowa",
+        "answer": "science fiction",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "cut yourself",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "jazda na deskorolce",
+        "answer": "skateboarding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "apteczka",
+        "answer": "first aid kit",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zranić się w kolano",
+        "answer": "hurt your knee",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "cut yourself",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-19T17:34:21.797253"
   }
 ]

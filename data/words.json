@@ -1753,15 +1753,15 @@
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-12-18T18:01:14.108954",
-    "usage_count": 9
+    "updated_at": "2026-12-19T17:31:03.364155",
+    "usage_count": 11
   },
   "konkurować": {
     "answer": "compete",
     "prompt": "konkurować",
     "sentence": "They always _______\nluka\n with each other.",
-    "updated_at": "2026-12-18T18:01:14.108954",
-    "usage_count": 9
+    "updated_at": "2026-12-19T17:31:03.364155",
+    "usage_count": 11
   },
   "i've got my tennis __________ luka at the weekend. i must win! | zawody; turniej": {
     "answer": "tournament",
@@ -3573,15 +3573,15 @@
     "answer": "fever",
     "prompt": "gorączka",
     "sentence": "You may have a _____\nluka\n after the vaccination.",
-    "updated_at": "2026-12-18T18:03:10.402057",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:31:43.758318",
+    "usage_count": 5
   },
   "gorączka": {
     "answer": "fever",
     "prompt": "gorączka",
     "sentence": "You may have a _____\nluka\n after the vaccination.",
-    "updated_at": "2026-12-18T18:03:10.402057",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:31:43.758318",
+    "usage_count": 5
   },
   "two patients underwent _____ luka transplant. | płuca": {
     "answer": "lungs",
@@ -3713,15 +3713,15 @@
     "answer": "apply",
     "prompt": "stosować; aplikować",
     "sentence": "_____\nluka\n the ointment for two weeks and if there is no improvement you'll have to take some pills.",
-    "updated_at": "2026-12-17T14:54:27.124282",
-    "usage_count": 1
+    "updated_at": "2026-12-19T17:32:48.424958",
+    "usage_count": 3
   },
   "stosować; aplikować": {
     "answer": "apply",
     "prompt": "stosować; aplikować",
     "sentence": "_____\nluka\n the ointment for two weeks and if there is no improvement you'll have to take some pills.",
-    "updated_at": "2026-12-17T14:54:27.124282",
-    "usage_count": 1
+    "updated_at": "2026-12-19T17:32:48.424958",
+    "usage_count": 3
   },
   "i ____ luka my ____ luka quite badly. | zranić się w kolano": {
     "answer": "hurt your knee",
@@ -3741,15 +3741,15 @@
     "answer": "plaster cast",
     "prompt": "gips",
     "sentence": "I broke my leg and I have to wear a _______\nluka\n ____\nluka\n now.",
-    "updated_at": "2026-12-17T14:55:28.106496",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:30:13.188388",
+    "usage_count": 5
   },
   "gips": {
     "answer": "plaster cast",
     "prompt": "gips",
     "sentence": "I broke my leg and I have to wear a _______\nluka\n ____\nluka\n now.",
-    "updated_at": "2026-12-17T14:55:28.106496",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:30:13.188388",
+    "usage_count": 5
   },
   "my sister _______ luka a very restrictive ____ luka . it's not healthy. | przestrzegać diety": {
     "answer": "follow a diet",
@@ -3811,15 +3811,15 @@
     "answer": "cut yourself",
     "prompt": "skaleczyć się",
     "sentence": "Be careful! Don't ___\nluka\n ________\nluka\n with the knife!",
-    "updated_at": "2026-12-17T14:57:17.011722",
-    "usage_count": 1
+    "updated_at": "2026-12-19T17:33:19.024870",
+    "usage_count": 3
   },
   "skaleczyć się": {
     "answer": "cut yourself",
     "prompt": "skaleczyć się",
     "sentence": "Be careful! Don't ___\nluka\n ________\nluka\n with the knife!",
-    "updated_at": "2026-12-17T14:57:17.011722",
-    "usage_count": 1
+    "updated_at": "2026-12-19T17:33:19.024870",
+    "usage_count": 3
   },
   "when the ________ luka won't stop, contact the hospital. | krwawienie; krwotok": {
     "answer": "bleeding",
