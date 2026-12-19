@@ -20743,5 +20743,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-19T17:34:21.797253"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "18:38",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 4,
+    "autocorrect_count": 2,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 247.0,
+    "started_at_warsaw": "2026-12-19 18:38:00 CET",
+    "completed_at_warsaw": "2026-12-19 18:42:07 CET",
+    "finished_at": "2026-12-19T18:42:07.500737+01:00",
+    "words_details": [
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "medycyna; lek; lekarstwo",
+        "answer": "medicine",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skaleczyć się",
+        "answer": "cut yourself",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból brzucha",
+        "answer": "stomach ache",
+        "status": "nowe"
+      },
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "nowe"
+      },
+      {
+        "prompt": "krwotok z nosa",
+        "answer": "nosebleed",
+        "status": "nowe"
+      },
+      {
+        "prompt": "krwotok z nosa",
+        "answer": "nosebleed",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gips",
+        "answer": "plaster cast",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "recepta",
+        "answer": "prescription",
+        "status": "nowe"
+      },
+      {
+        "prompt": "ból brzucha",
+        "answer": "stomach ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "recepta",
+        "answer": "prescription",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kij golfowy",
+        "answer": "club",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "syrop na kaszel",
+        "answer": "cough syrup",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "stosować; aplikować",
+        "answer": "apply",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zranić się w kolano",
+        "answer": "hurt your knee",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-19T17:42:07.500978"
   }
 ]

@@ -3797,15 +3797,15 @@
     "answer": "break a bone",
     "prompt": "złamać kość",
     "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
-    "updated_at": "2026-12-18T18:02:39.196989",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:40:16.680798",
+    "usage_count": 5
   },
   "złamać kość": {
     "answer": "break a bone",
     "prompt": "złamać kość",
     "sentence": "I have a ______\nluka\n ____\nluka\n in my right arm.",
-    "updated_at": "2026-12-18T18:02:39.196989",
-    "usage_count": 3
+    "updated_at": "2026-12-19T17:40:16.680798",
+    "usage_count": 5
   },
   "be careful! don't ___ luka ________ luka with the knife! | skaleczyć się": {
     "answer": "cut yourself",
@@ -4058,5 +4058,61 @@
     "sentence": "Mark went to the ______\nluka\n ______\nluka\n.",
     "updated_at": "2026-12-18T21:38:50.641136",
     "usage_count": 3
+  },
+  "if you eat all this chocolate, you'll get a _______ luka ____ luka . | ból brzucha": {
+    "answer": "stomach ache",
+    "prompt": "ból brzucha",
+    "sentence": "If you eat all this chocolate, you'll get a _______\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-19T17:38:50.847567",
+    "usage_count": 1
+  },
+  "ból brzucha": {
+    "answer": "stomach ache",
+    "prompt": "ból brzucha",
+    "sentence": "If you eat all this chocolate, you'll get a _______\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-19T17:38:50.847567",
+    "usage_count": 1
+  },
+  "i can't stand it! it's too much ____ luka ! | ból": {
+    "answer": "pain",
+    "prompt": "ból",
+    "sentence": "I can't stand it! It's too much ____\nluka\n!",
+    "updated_at": "2026-12-19T17:41:37.913643",
+    "usage_count": 3
+  },
+  "ból": {
+    "answer": "pain",
+    "prompt": "ból",
+    "sentence": "I can't stand it! It's too much ____\nluka\n!",
+    "updated_at": "2026-12-19T17:41:37.913643",
+    "usage_count": 3
+  },
+  "rare side effects include high blood pressure and _________ luka . | krwotok z nosa": {
+    "answer": "nosebleed",
+    "prompt": "krwotok z nosa",
+    "sentence": "Rare side effects include high blood pressure and _________\nluka\n.",
+    "updated_at": "2026-12-19T17:39:10.197987",
+    "usage_count": 1
+  },
+  "krwotok z nosa": {
+    "answer": "nosebleed",
+    "prompt": "krwotok z nosa",
+    "sentence": "Rare side effects include high blood pressure and _________\nluka\n.",
+    "updated_at": "2026-12-19T17:39:10.197987",
+    "usage_count": 1
+  },
+  "the doctor gave me a ____________ luka . | recepta": {
+    "answer": "prescription",
+    "prompt": "recepta",
+    "sentence": "The doctor gave me a ____________\nluka\n.",
+    "updated_at": "2026-12-19T17:39:39.687511",
+    "usage_count": 1
+  },
+  "recepta": {
+    "answer": "prescription",
+    "prompt": "recepta",
+    "sentence": "The doctor gave me a ____________\nluka\n.",
+    "updated_at": "2026-12-19T17:39:39.687511",
+    "usage_count": 1
   }
 }
