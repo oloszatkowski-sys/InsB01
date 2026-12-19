@@ -3825,15 +3825,15 @@
     "answer": "bleeding",
     "prompt": "krwawienie; krwotok",
     "sentence": "When the ________\nluka\n won't stop, contact the hospital.",
-    "updated_at": "2026-12-17T14:57:39.997814",
-    "usage_count": 1
+    "updated_at": "2026-12-19T21:04:27.035844",
+    "usage_count": 3
   },
   "krwawienie; krwotok": {
     "answer": "bleeding",
     "prompt": "krwawienie; krwotok",
     "sentence": "When the ________\nluka\n won't stop, contact the hospital.",
-    "updated_at": "2026-12-17T14:57:39.997814",
-    "usage_count": 1
+    "updated_at": "2026-12-19T21:04:27.035844",
+    "usage_count": 3
   },
   "the doctor prescribed a _____ luka _____ luka to help ease the patient's cough. | syrop na kaszel": {
     "answer": "cough syrup",
@@ -4119,42 +4119,56 @@
     "answer": "suffer from",
     "prompt": "cierpieć na/z powodu",
     "sentence": "He _______\nluka\n ____\nluka\n asthma.",
-    "updated_at": "2026-12-19T20:59:18.848792",
+    "updated_at": "2026-12-19T21:04:57.934391",
     "usage_count": 1
   },
   "cierpieć na/z powodu": {
     "answer": "suffer from",
     "prompt": "cierpieć na/z powodu",
     "sentence": "He _______\nluka\n ____\nluka\n asthma.",
-    "updated_at": "2026-12-19T20:59:18.848792",
-    "usage_count": 1
-  },
-  "if you're feeling ______ luka again, why don't you see a doctor? | niezdrowy; chory": {
-    "answer": "unwell",
-    "prompt": "niezdrowy; chory",
-    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
-    "updated_at": "2026-12-19T21:01:05.952025",
-    "usage_count": 1
-  },
-  "niezdrowy; chory": {
-    "answer": "unwell",
-    "prompt": "niezdrowy; chory",
-    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
-    "updated_at": "2026-12-19T21:01:05.952025",
+    "updated_at": "2026-12-19T21:04:57.934391",
     "usage_count": 1
   },
   "you will _______ luka in no time, i promise. | powracać do zdrowia": {
     "answer": "recover",
     "prompt": "powracać do zdrowia",
     "sentence": "You will _______\nluka\n in no time, I promise.",
-    "updated_at": "2026-12-19T21:01:20.511776",
+    "updated_at": "2026-12-19T21:05:27.624655",
     "usage_count": 1
   },
   "powracać do zdrowia": {
     "answer": "recover",
     "prompt": "powracać do zdrowia",
     "sentence": "You will _______\nluka\n in no time, I promise.",
-    "updated_at": "2026-12-19T21:01:20.511776",
+    "updated_at": "2026-12-19T21:05:27.624655",
+    "usage_count": 1
+  },
+  "if you're feeling ______ luka again, why don't you see a doctor? | niezdrowy; chory": {
+    "answer": "unwell",
+    "prompt": "niezdrowy; chory",
+    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
+    "updated_at": "2026-12-19T21:05:43.673499",
+    "usage_count": 1
+  },
+  "niezdrowy; chory": {
+    "answer": "unwell",
+    "prompt": "niezdrowy; chory",
+    "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
+    "updated_at": "2026-12-19T21:05:43.673499",
+    "usage_count": 1
+  },
+  "the _____ luka spreads so fast and so many people show its symptoms. | wirus": {
+    "answer": "virus",
+    "prompt": "wirus",
+    "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
+    "updated_at": "2026-12-19T21:06:57.890140",
+    "usage_count": 1
+  },
+  "wirus": {
+    "answer": "virus",
+    "prompt": "wirus",
+    "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
+    "updated_at": "2026-12-19T21:06:57.890140",
     "usage_count": 1
   }
 }

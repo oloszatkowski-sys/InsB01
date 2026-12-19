@@ -20884,51 +20884,56 @@
     "nickname": "Oleslaw 010",
     "masked_login": "asa61####",
     "scheduled_time": "21:59",
-    "words_total": 24,
+    "words_total": 21,
     "words_correct": 15,
-    "words_mistakes": 9,
-    "new_words_count": 3,
-    "autocorrect_count": 3,
-    "accuracy_percent": 62.5,
-    "duration_seconds": 252.9,
-    "started_at_warsaw": "2026-12-19 21:59:00 CET",
-    "completed_at_warsaw": "2026-12-19 22:03:13 CET",
-    "finished_at": "2026-12-19T22:03:13.669893+01:00",
+    "words_mistakes": 6,
+    "new_words_count": 4,
+    "autocorrect_count": 1,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 226.3,
+    "started_at_warsaw": "2026-12-19 22:03:57 CET",
+    "completed_at_warsaw": "2026-12-19 22:07:43 CET",
+    "finished_at": "2026-12-19T22:07:43.844771+01:00",
     "words_details": [
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zranić się w kolano",
+        "answer": "hurt your knee",
+        "status": "poprawnie"
+      },
       {
         "prompt": "cierpieć na/z powodu",
         "answer": "suffer from",
         "status": "nowe"
       },
       {
-        "prompt": "płuca",
-        "answer": "lungs",
+        "prompt": "gips",
+        "answer": "plaster cast",
         "status": "poprawnie"
-      },
-      {
-        "prompt": "przestrzegać diety",
-        "answer": "_______",
-        "status": "celowy_blad"
       },
       {
         "prompt": "przestrzegać diety",
         "answer": "follow a diet",
-        "status": "autokorekta"
-      },
-      {
-        "prompt": "medycyna; lek; lekarstwo",
-        "answer": "medicine",
         "status": "poprawnie"
       },
       {
-        "prompt": "stosować; aplikować",
-        "answer": "apply",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "tabletka",
-        "answer": "____",
-        "status": "celowy_blad"
+        "prompt": "powracać do zdrowia",
+        "answer": "recover",
+        "status": "nowe"
       },
       {
         "prompt": "cierpieć na/z powodu",
@@ -20936,13 +20941,48 @@
         "status": "poprawnie"
       },
       {
-        "prompt": "tabletka",
-        "answer": "pill",
-        "status": "autokorekta"
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "nowe"
       },
       {
-        "prompt": "syrop na kaszel",
-        "answer": "cough syrup",
+        "prompt": "powracać do zdrowia",
+        "answer": "recover",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "recepta",
+        "answer": "prescription",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból brzucha",
+        "answer": "stomach ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwotok z nosa",
+        "answer": "nosebleed",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "nowe"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
         "status": "poprawnie"
       },
       {
@@ -20951,72 +20991,17 @@
         "status": "poprawnie"
       },
       {
-        "prompt": "niezdrowy; chory",
-        "answer": "unwell",
-        "status": "nowe"
-      },
-      {
-        "prompt": "niezdrowy; chory",
-        "answer": "unwell",
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
         "status": "poprawnie"
       },
       {
-        "prompt": "powracać do zdrowia",
-        "answer": "recover",
-        "status": "nowe"
-      },
-      {
-        "prompt": "tabletka",
-        "answer": "pill",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "opiekować się, dbać o; zajmować się",
-        "answer": "look after",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "bolesny",
-        "answer": "painful",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "bandaż",
-        "answer": "bandage",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "apteczka",
-        "answer": "first aid kit",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "termometr",
-        "answer": "___________",
-        "status": "celowy_blad"
-      },
-      {
-        "prompt": "powracać do zdrowia",
-        "answer": "recover",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "termometr",
-        "answer": "thermometer",
-        "status": "autokorekta"
-      },
-      {
-        "prompt": "przestrzegać diety",
-        "answer": "follow a diet",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "termometr",
-        "answer": "thermometer",
+        "prompt": "wirus",
+        "answer": "virus",
         "status": "poprawnie"
       }
     ],
     "green_audit": null,
-    "timestamp": "2026-12-19T21:03:13.670119"
+    "timestamp": "2026-12-19T21:07:43.845092"
   }
 ]
