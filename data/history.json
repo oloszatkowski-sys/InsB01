@@ -21003,5 +21003,160 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-19T21:07:43.845092"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:01",
+    "words_total": 27,
+    "words_correct": 15,
+    "words_mistakes": 12,
+    "new_words_count": 4,
+    "autocorrect_count": 4,
+    "accuracy_percent": 55.6,
+    "duration_seconds": 274.4,
+    "started_at_warsaw": "2026-12-20 18:38:12 CET",
+    "completed_at_warsaw": "2026-12-20 18:42:46 CET",
+    "finished_at": "2026-12-20T18:42:46.820371+01:00",
+    "words_details": [
+      {
+        "prompt": "powracać do zdrowia",
+        "answer": "recover",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwawienie; krwotok",
+        "answer": "bleeding",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cierpieć na/z powodu",
+        "answer": "suffer from",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "deska",
+        "answer": "board",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "_______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "płuca",
+        "answer": "lungs",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "przestrzegać diety",
+        "answer": "follow a diet",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kichać",
+        "answer": "sneeze",
+        "status": "nowe"
+      },
+      {
+        "prompt": "opiekować się, dbać o; zajmować się",
+        "answer": "look after",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zakażenie; infekcja",
+        "answer": "infection",
+        "status": "nowe"
+      },
+      {
+        "prompt": "zakażenie; infekcja",
+        "answer": "infection",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcony staw skokowy",
+        "answer": "sprained ankle",
+        "status": "nowe"
+      },
+      {
+        "prompt": "skręcony staw skokowy",
+        "answer": "sprained ankle",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar",
+        "answer": "runny nose",
+        "status": "nowe"
+      },
+      {
+        "prompt": "tabletka",
+        "answer": "pill",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar",
+        "answer": "runny nose",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kichać",
+        "answer": "sneeze",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-20T17:42:46.820606"
   }
 ]

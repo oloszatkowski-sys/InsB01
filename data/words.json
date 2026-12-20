@@ -3587,15 +3587,15 @@
     "answer": "lungs",
     "prompt": "płuca",
     "sentence": "Two patients underwent _____\nluka\n transplant.",
-    "updated_at": "2026-12-16T15:31:15.974837",
-    "usage_count": 1
+    "updated_at": "2026-12-20T17:39:18.242135",
+    "usage_count": 3
   },
   "płuca": {
     "answer": "lungs",
     "prompt": "płuca",
     "sentence": "Two patients underwent _____\nluka\n transplant.",
-    "updated_at": "2026-12-16T15:31:15.974837",
-    "usage_count": 1
+    "updated_at": "2026-12-20T17:39:18.242135",
+    "usage_count": 3
   },
   "after drinking too much, the students _____ luka __ luka . | wymiotować": {
     "answer": "throw up",
@@ -3629,15 +3629,15 @@
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-17T18:15:49.151458",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:39:44.216985",
+    "usage_count": 5
   },
   "opiekować się, dbać o; zajmować się": {
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-17T18:15:49.151458",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:39:44.216985",
+    "usage_count": 5
   },
   "danny wants to study ________ luka but he has no idea how difficult it is. | medycyna; lek; lekarstwo": {
     "answer": "medicine",
@@ -3755,15 +3755,15 @@
     "answer": "follow a diet",
     "prompt": "przestrzegać diety",
     "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
-    "updated_at": "2026-12-19T20:59:51.306471",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:40:23.362154",
+    "usage_count": 5
   },
   "przestrzegać diety": {
     "answer": "follow a diet",
     "prompt": "przestrzegać diety",
     "sentence": "My sister _______\nluka\n a very restrictive ____\nluka\n. It's not healthy.",
-    "updated_at": "2026-12-19T20:59:51.306471",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:40:23.362154",
+    "usage_count": 5
   },
   "really bad ___ luka ______ luka ended his season. | uraz nogi": {
     "answer": "leg injury",
@@ -3783,15 +3783,15 @@
     "answer": "pill",
     "prompt": "tabletka",
     "sentence": "You have to take a ____\nluka\n every nine hours.",
-    "updated_at": "2026-12-19T21:00:35.948063",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:40:54.001180",
+    "usage_count": 5
   },
   "tabletka": {
     "answer": "pill",
     "prompt": "tabletka",
     "sentence": "You have to take a ____\nluka\n every nine hours.",
-    "updated_at": "2026-12-19T21:00:35.948063",
-    "usage_count": 3
+    "updated_at": "2026-12-20T17:40:54.001180",
+    "usage_count": 5
   },
   "i have a ______ luka ____ luka in my right arm. | złamać kość": {
     "answer": "break a bone",
@@ -4169,6 +4169,62 @@
     "prompt": "wirus",
     "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
     "updated_at": "2026-12-19T21:06:57.890140",
+    "usage_count": 1
+  },
+  "i ______ luka a lot and i've got a headache. | kichać": {
+    "answer": "sneeze",
+    "prompt": "kichać",
+    "sentence": "I ______\nluka\n a lot and I've got a headache.",
+    "updated_at": "2026-12-20T17:41:11.855036",
+    "usage_count": 1
+  },
+  "kichać": {
+    "answer": "sneeze",
+    "prompt": "kichać",
+    "sentence": "I ______\nluka\n a lot and I've got a headache.",
+    "updated_at": "2026-12-20T17:41:11.855036",
+    "usage_count": 1
+  },
+  "i'm afraid it's a serious _________ luka and i'll have to take antibiotics again. | zakażenie; infekcja": {
+    "answer": "infection",
+    "prompt": "zakażenie; infekcja",
+    "sentence": "I'm afraid it's a serious _________\nluka\n and I'll have to take antibiotics again.",
+    "updated_at": "2026-12-20T17:41:29.561076",
+    "usage_count": 1
+  },
+  "zakażenie; infekcja": {
+    "answer": "infection",
+    "prompt": "zakażenie; infekcja",
+    "sentence": "I'm afraid it's a serious _________\nluka\n and I'll have to take antibiotics again.",
+    "updated_at": "2026-12-20T17:41:29.561076",
+    "usage_count": 1
+  },
+  "anna, go help you brother. you know he has a ________ luka _____ luka . | skręcony staw skokowy": {
+    "answer": "sprained ankle",
+    "prompt": "skręcony staw skokowy",
+    "sentence": "Anna, go help you brother. You know he has a ________\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T17:41:51.838658",
+    "usage_count": 1
+  },
+  "skręcony staw skokowy": {
+    "answer": "sprained ankle",
+    "prompt": "skręcony staw skokowy",
+    "sentence": "Anna, go help you brother. You know he has a ________\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T17:41:51.838658",
+    "usage_count": 1
+  },
+  "it's nothing serious, just a _____ luka ____ luka . | katar": {
+    "answer": "runny nose",
+    "prompt": "katar",
+    "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T17:42:11.858493",
+    "usage_count": 1
+  },
+  "katar": {
+    "answer": "runny nose",
+    "prompt": "katar",
+    "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T17:42:11.858493",
     "usage_count": 1
   }
 }
