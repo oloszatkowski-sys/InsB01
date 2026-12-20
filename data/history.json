@@ -21434,41 +21434,26 @@
     "nickname": "Szlucha Jagoda",
     "masked_login": "lasa6####",
     "scheduled_time": "21:57",
-    "words_total": 27,
+    "words_total": 35,
     "words_correct": 15,
-    "words_mistakes": 12,
-    "new_words_count": 8,
-    "autocorrect_count": 2,
-    "accuracy_percent": 55.6,
-    "duration_seconds": 282.3,
-    "started_at_warsaw": "2026-12-20 21:57:03 CET",
-    "completed_at_warsaw": "2026-12-20 22:01:45 CET",
-    "finished_at": "2026-12-20T22:01:45.404923+01:00",
+    "words_mistakes": 20,
+    "new_words_count": 12,
+    "autocorrect_count": 4,
+    "accuracy_percent": 42.9,
+    "duration_seconds": 340.4,
+    "started_at_warsaw": "2026-12-20 22:02:25 CET",
+    "completed_at_warsaw": "2026-12-20 22:08:06 CET",
+    "finished_at": "2026-12-20T22:08:06.015252+01:00",
     "words_details": [
       {
-        "prompt": "konkurować",
-        "answer": "_______",
-        "status": "celowy_blad"
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "nowe"
       },
       {
-        "prompt": "konkurować",
-        "answer": "compete",
-        "status": "autokorekta"
-      },
-      {
-        "prompt": "cierpieć na/z powodu",
-        "answer": "suffer from",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "powracać do zdrowia",
-        "answer": "recover",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "występować",
-        "answer": "perform",
-        "status": "poprawnie"
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "nowe"
       },
       {
         "prompt": "trądzik",
@@ -21476,53 +21461,18 @@
         "status": "nowe"
       },
       {
-        "prompt": "wysoka temperatura",
-        "answer": "high temperature",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "przeziębić się",
-        "answer": "_____",
+        "prompt": "badanie kontrolne",
+        "answer": "________",
         "status": "celowy_blad"
-      },
-      {
-        "prompt": "przeziębić się",
-        "answer": "catch a cold",
-        "status": "autokorekta"
-      },
-      {
-        "prompt": "konkurować",
-        "answer": "compete",
-        "status": "poprawnie"
       },
       {
         "prompt": "badanie kontrolne",
         "answer": "check-up",
-        "status": "nowe"
+        "status": "autokorekta"
       },
       {
         "prompt": "trądzik",
         "answer": "acne",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "grypa",
-        "answer": "flu",
-        "status": "nowe"
-      },
-      {
-        "prompt": "badanie kontrolne",
-        "answer": "check-up",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "katar sienny",
-        "answer": "hay fever",
-        "status": "nowe"
-      },
-      {
-        "prompt": "grypa",
-        "answer": "flu",
         "status": "poprawnie"
       },
       {
@@ -21536,9 +21486,124 @@
         "status": "poprawnie"
       },
       {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "nowe"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "poprawnie"
+      },
+      {
         "prompt": "złamanie kości",
         "answer": "broken bone",
         "status": "nowe"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "złamanie kości",
+        "answer": "broken bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "nowe"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar sienny",
+        "answer": "hay fever",
+        "status": "nowe"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kaszel",
+        "answer": "cough",
+        "status": "nowe"
+      },
+      {
+        "prompt": "kaszel",
+        "answer": "cough",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wyzdrowieć",
+        "answer": "get better",
+        "status": "nowe"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból pleców",
+        "answer": "back pain",
+        "status": "nowe"
+      },
+      {
+        "prompt": "ból pleców",
+        "answer": "back pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "astma",
+        "answer": "asthma",
+        "status": "nowe"
+      },
+      {
+        "prompt": "astma",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "astma",
+        "answer": "asthma",
+        "status": "autokorekta"
       },
       {
         "prompt": "katar sienny",
@@ -21546,42 +21611,17 @@
         "status": "poprawnie"
       },
       {
-        "prompt": "mieć zawroty głowy",
-        "answer": "feel dizzy",
-        "status": "nowe"
-      },
-      {
-        "prompt": "złamanie kości",
-        "answer": "broken bone",
+        "prompt": "wyzdrowieć",
+        "answer": "get better",
         "status": "poprawnie"
       },
       {
-        "prompt": "gips",
-        "answer": "plaster cast",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "boleć",
-        "answer": "ache",
-        "status": "nowe"
-      },
-      {
-        "prompt": "boleć",
-        "answer": "ache",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "mieć zawroty głowy",
-        "answer": "feel dizzy",
-        "status": "poprawnie"
-      },
-      {
-        "prompt": "przeziębić się",
-        "answer": "catch a cold",
+        "prompt": "astma",
+        "answer": "asthma",
         "status": "poprawnie"
       }
     ],
     "green_audit": null,
-    "timestamp": "2026-12-20T21:01:45.405201"
+    "timestamp": "2026-12-20T21:08:06.015578"
   }
 ]

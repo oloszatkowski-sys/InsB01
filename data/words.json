@@ -4339,116 +4339,172 @@
     "updated_at": "2026-12-20T19:11:20.186867",
     "usage_count": 1
   },
+  "if you aren't feeling well, go to the doctor for a ________ luka . | badanie kontrolne": {
+    "answer": "check-up",
+    "prompt": "badanie kontrolne",
+    "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
+    "updated_at": "2026-12-20T21:03:23.717692",
+    "usage_count": 3
+  },
+  "badanie kontrolne": {
+    "answer": "check-up",
+    "prompt": "badanie kontrolne",
+    "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
+    "updated_at": "2026-12-20T21:03:23.717692",
+    "usage_count": 3
+  },
+  "every time i stand up too fast i ____ luka _____ luka . | mieć zawroty głowy": {
+    "answer": "feel dizzy",
+    "prompt": "mieć zawroty głowy",
+    "sentence": "Every time I stand up too fast I ____\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T21:05:03.210452",
+    "usage_count": 3
+  },
+  "mieć zawroty głowy": {
+    "answer": "feel dizzy",
+    "prompt": "mieć zawroty głowy",
+    "sentence": "Every time I stand up too fast I ____\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T21:05:03.210452",
+    "usage_count": 3
+  },
   "almost every teenager fights with ____ luka . | trądzik": {
     "answer": "acne",
     "prompt": "trądzik",
     "sentence": "Almost every teenager fights with ____\nluka\n.",
-    "updated_at": "2026-12-20T20:58:16.502014",
+    "updated_at": "2026-12-20T21:03:02.107404",
     "usage_count": 1
   },
   "trądzik": {
     "answer": "acne",
     "prompt": "trądzik",
     "sentence": "Almost every teenager fights with ____\nluka\n.",
-    "updated_at": "2026-12-20T20:58:16.502014",
-    "usage_count": 1
-  },
-  "if you aren't feeling well, go to the doctor for a ________ luka . | badanie kontrolne": {
-    "answer": "check-up",
-    "prompt": "badanie kontrolne",
-    "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
-    "updated_at": "2026-12-20T20:59:07.302625",
-    "usage_count": 1
-  },
-  "badanie kontrolne": {
-    "answer": "check-up",
-    "prompt": "badanie kontrolne",
-    "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
-    "updated_at": "2026-12-20T20:59:07.302625",
-    "usage_count": 1
-  },
-  "is it ___ luka or just a cold? | grypa": {
-    "answer": "flu",
-    "prompt": "grypa",
-    "sentence": "Is it ___\nluka\n or just a cold?",
-    "updated_at": "2026-12-20T20:59:26.402858",
-    "usage_count": 1
-  },
-  "grypa": {
-    "answer": "flu",
-    "prompt": "grypa",
-    "sentence": "Is it ___\nluka\n or just a cold?",
-    "updated_at": "2026-12-20T20:59:26.402858",
-    "usage_count": 1
-  },
-  "she uses hundreds of tissues daily because of ___ luka _____ luka . | katar sienny": {
-    "answer": "hay fever",
-    "prompt": "katar sienny",
-    "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T20:59:42.648870",
-    "usage_count": 1
-  },
-  "katar sienny": {
-    "answer": "hay fever",
-    "prompt": "katar sienny",
-    "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T20:59:42.648870",
+    "updated_at": "2026-12-20T21:03:02.107404",
     "usage_count": 1
   },
   "why are you crying? did you ____ luka yourself? | zranić się": {
     "answer": "hurt",
     "prompt": "zranić się",
     "sentence": "Why are you crying? Did you ____\nluka\n yourself?",
-    "updated_at": "2026-12-20T21:00:02.560541",
+    "updated_at": "2026-12-20T21:03:41.366567",
     "usage_count": 1
   },
   "zranić się": {
     "answer": "hurt",
     "prompt": "zranić się",
     "sentence": "Why are you crying? Did you ____\nluka\n yourself?",
-    "updated_at": "2026-12-20T21:00:02.560541",
+    "updated_at": "2026-12-20T21:03:41.366567",
     "usage_count": 1
+  },
+  "is it ___ luka or just a cold? | grypa": {
+    "answer": "flu",
+    "prompt": "grypa",
+    "sentence": "Is it ___\nluka\n or just a cold?",
+    "updated_at": "2026-12-20T21:04:54.208047",
+    "usage_count": 3
+  },
+  "grypa": {
+    "answer": "flu",
+    "prompt": "grypa",
+    "sentence": "Is it ___\nluka\n or just a cold?",
+    "updated_at": "2026-12-20T21:04:54.208047",
+    "usage_count": 3
   },
   "you need to stay still - your ____ luka is ______ luka ! | złamanie kości": {
     "answer": "broken bone",
     "prompt": "złamanie kości",
     "sentence": "You need to stay still - your ____\nluka\n is ______\nluka\n!",
-    "updated_at": "2026-12-20T21:00:20.797002",
+    "updated_at": "2026-12-20T21:04:48.332907",
     "usage_count": 1
   },
   "złamanie kości": {
     "answer": "broken bone",
     "prompt": "złamanie kości",
     "sentence": "You need to stay still - your ____\nluka\n is ______\nluka\n!",
-    "updated_at": "2026-12-20T21:00:20.797002",
-    "usage_count": 1
-  },
-  "every time i stand up too fast i ____ luka _____ luka . | mieć zawroty głowy": {
-    "answer": "feel dizzy",
-    "prompt": "mieć zawroty głowy",
-    "sentence": "Every time I stand up too fast I ____\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T21:00:42.179578",
-    "usage_count": 1
-  },
-  "mieć zawroty głowy": {
-    "answer": "feel dizzy",
-    "prompt": "mieć zawroty głowy",
-    "sentence": "Every time I stand up too fast I ____\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T21:00:42.179578",
+    "updated_at": "2026-12-20T21:04:48.332907",
     "usage_count": 1
   },
   "my ankle _____ luka when i try to move it. | boleć": {
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-20T21:01:08.541760",
+    "updated_at": "2026-12-20T21:05:23.349082",
     "usage_count": 1
   },
   "boleć": {
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-20T21:01:08.541760",
+    "updated_at": "2026-12-20T21:05:23.349082",
     "usage_count": 1
+  },
+  "she uses hundreds of tissues daily because of ___ luka _____ luka . | katar sienny": {
+    "answer": "hay fever",
+    "prompt": "katar sienny",
+    "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T21:05:38.114161",
+    "usage_count": 1
+  },
+  "katar sienny": {
+    "answer": "hay fever",
+    "prompt": "katar sienny",
+    "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
+    "updated_at": "2026-12-20T21:05:38.114161",
+    "usage_count": 1
+  },
+  "i had a terrible _____ luka last month. | kaszel": {
+    "answer": "cough",
+    "prompt": "kaszel",
+    "sentence": "I had a terrible _____\nluka\n last month.",
+    "updated_at": "2026-12-20T21:06:17.927269",
+    "usage_count": 1
+  },
+  "kaszel": {
+    "answer": "cough",
+    "prompt": "kaszel",
+    "sentence": "I had a terrible _____\nluka\n last month.",
+    "updated_at": "2026-12-20T21:06:17.927269",
+    "usage_count": 1
+  },
+  "if you don't take your medicine, you'll never ___ luka ______ luka . | wyzdrowieć": {
+    "answer": "get better",
+    "prompt": "wyzdrowieć",
+    "sentence": "If you don't take your medicine, you'll never ___\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-20T21:06:38.168094",
+    "usage_count": 1
+  },
+  "wyzdrowieć": {
+    "answer": "get better",
+    "prompt": "wyzdrowieć",
+    "sentence": "If you don't take your medicine, you'll never ___\nluka\n ______\nluka\n.",
+    "updated_at": "2026-12-20T21:06:38.168094",
+    "usage_count": 1
+  },
+  "there are many ways to relieve ____ luka ____ luka . | ból pleców": {
+    "answer": "back pain",
+    "prompt": "ból pleców",
+    "sentence": "There are many ways to relieve ____\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T21:06:56.766700",
+    "usage_count": 1
+  },
+  "ból pleców": {
+    "answer": "back pain",
+    "prompt": "ból pleców",
+    "sentence": "There are many ways to relieve ____\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T21:06:56.766700",
+    "usage_count": 1
+  },
+  "he has ______ luka so he has trouble breathing. | astma": {
+    "answer": "asthma",
+    "prompt": "astma",
+    "sentence": "He has ______\nluka\n so he has trouble breathing.",
+    "updated_at": "2026-12-20T21:07:26.782282",
+    "usage_count": 3
+  },
+  "astma": {
+    "answer": "asthma",
+    "prompt": "astma",
+    "sentence": "He has ______\nluka\n so he has trouble breathing.",
+    "updated_at": "2026-12-20T21:07:26.782282",
+    "usage_count": 3
   }
 }
