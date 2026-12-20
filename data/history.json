@@ -21158,5 +21158,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-20T17:42:46.820606"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:31",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 4,
+    "autocorrect_count": 2,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 240.9,
+    "started_at_warsaw": "2026-12-20 18:42:54 CET",
+    "completed_at_warsaw": "2026-12-20 18:46:55 CET",
+    "finished_at": "2026-12-20T18:46:55.197783+01:00",
+    "words_details": [
+      {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "nowe"
+      },
+      {
+        "prompt": "recepta",
+        "answer": "prescription",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "ból gardła",
+        "answer": "sore throat",
+        "status": "nowe"
+      },
+      {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "nowe"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "termometr",
+        "answer": "thermometer",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cierpieć na/z powodu",
+        "answer": "suffer from",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoka temperatura",
+        "answer": "high temperature",
+        "status": "nowe"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wysoka temperatura",
+        "answer": "high temperature",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bandaż",
+        "answer": "bandage",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "play",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "plaster",
+        "answer": "plaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kichać",
+        "answer": "sneeze",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "antybiotyki",
+        "answer": "antibiotics",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamać kość",
+        "answer": "break a bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból gardła",
+        "answer": "sore throat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-20T17:46:55.198017"
   }
 ]

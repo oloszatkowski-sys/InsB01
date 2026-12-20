@@ -4161,15 +4161,15 @@
     "answer": "virus",
     "prompt": "wirus",
     "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
-    "updated_at": "2026-12-19T21:06:57.890140",
-    "usage_count": 1
+    "updated_at": "2026-12-20T17:43:40.384807",
+    "usage_count": 3
   },
   "wirus": {
     "answer": "virus",
     "prompt": "wirus",
     "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
-    "updated_at": "2026-12-19T21:06:57.890140",
-    "usage_count": 1
+    "updated_at": "2026-12-20T17:43:40.384807",
+    "usage_count": 3
   },
   "i ______ luka a lot and i've got a headache. | kichać": {
     "answer": "sneeze",
@@ -4225,6 +4225,62 @@
     "prompt": "katar",
     "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
     "updated_at": "2026-12-20T17:42:11.858493",
+    "usage_count": 1
+  },
+  "wear a warm hat unless you want to _____ luka _ luka ____ luka . | przeziębić się": {
+    "answer": "catch a cold",
+    "prompt": "przeziębić się",
+    "sentence": "Wear a warm hat unless you want to _____\nluka\n _\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T17:43:11.109424",
+    "usage_count": 1
+  },
+  "przeziębić się": {
+    "answer": "catch a cold",
+    "prompt": "przeziębić się",
+    "sentence": "Wear a warm hat unless you want to _____\nluka\n _\nluka\n ____\nluka\n.",
+    "updated_at": "2026-12-20T17:43:11.109424",
+    "usage_count": 1
+  },
+  "i've got a runny nose and a ____ luka ______ luka today. | ból gardła": {
+    "answer": "sore throat",
+    "prompt": "ból gardła",
+    "sentence": "I've got a runny nose and a ____\nluka\n ______\nluka\n today.",
+    "updated_at": "2026-12-20T17:43:46.894638",
+    "usage_count": 1
+  },
+  "ból gardła": {
+    "answer": "sore throat",
+    "prompt": "ból gardła",
+    "sentence": "I've got a runny nose and a ____\nluka\n ______\nluka\n today.",
+    "updated_at": "2026-12-20T17:43:46.894638",
+    "usage_count": 1
+  },
+  "you have a lot of _____ luka on your face. maybe it's an allergy? | pryszcze, krosty": {
+    "answer": "spots",
+    "prompt": "pryszcze, krosty",
+    "sentence": "You have a lot of _____\nluka\n on your face. Maybe it's an allergy?",
+    "updated_at": "2026-12-20T17:46:38.598784",
+    "usage_count": 3
+  },
+  "pryszcze, krosty": {
+    "answer": "spots",
+    "prompt": "pryszcze, krosty",
+    "sentence": "You have a lot of _____\nluka\n on your face. Maybe it's an allergy?",
+    "updated_at": "2026-12-20T17:46:38.598784",
+    "usage_count": 3
+  },
+  "if you have ____ luka ___________ luka you should stay in bed or see the doctor. | wysoka temperatura": {
+    "answer": "high temperature",
+    "prompt": "wysoka temperatura",
+    "sentence": "If you have ____\nluka\n ___________\nluka\n you should stay in bed or see the doctor.",
+    "updated_at": "2026-12-20T17:44:46.427115",
+    "usage_count": 1
+  },
+  "wysoka temperatura": {
+    "answer": "high temperature",
+    "prompt": "wysoka temperatura",
+    "sentence": "If you have ____\nluka\n ___________\nluka\n you should stay in bed or see the doctor.",
+    "updated_at": "2026-12-20T17:44:46.427115",
     "usage_count": 1
   }
 }
