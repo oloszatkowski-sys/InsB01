@@ -1207,15 +1207,15 @@
     "answer": "based on",
     "prompt": "oparty na",
     "sentence": "The film was _____\nluka\n __\nluka\n facts.",
-    "updated_at": "2026-12-17T18:28:54.102986",
-    "usage_count": 3
+    "updated_at": "2026-12-20T19:09:58.714485",
+    "usage_count": 5
   },
   "oparty na": {
     "answer": "based on",
     "prompt": "oparty na",
     "sentence": "The film was _____\nluka\n __\nluka\n facts.",
-    "updated_at": "2026-12-17T18:28:54.102986",
-    "usage_count": 3
+    "updated_at": "2026-12-20T19:09:58.714485",
+    "usage_count": 5
   },
   "that's our newest __________ luka . | technologia": {
     "answer": "technology",
@@ -4035,15 +4035,15 @@
     "answer": "platform",
     "prompt": "peron",
     "sentence": "The train leaves from ________\nluka\n 3.",
-    "updated_at": "2026-12-18T21:37:37.596259",
-    "usage_count": 1
+    "updated_at": "2026-12-20T19:09:29.564902",
+    "usage_count": 3
   },
   "peron": {
     "answer": "platform",
     "prompt": "peron",
     "sentence": "The train leaves from ________\nluka\n 3.",
-    "updated_at": "2026-12-18T21:37:37.596259",
-    "usage_count": 1
+    "updated_at": "2026-12-20T19:09:29.564902",
+    "usage_count": 3
   },
   "mark went to the ______ luka ______ luka . | kasa biletowa": {
     "answer": "ticket office",
@@ -4281,6 +4281,62 @@
     "prompt": "wysoka temperatura",
     "sentence": "If you have ____\nluka\n ___________\nluka\n you should stay in bed or see the doctor.",
     "updated_at": "2026-12-20T17:44:46.427115",
+    "usage_count": 1
+  },
+  "we have to ____ luka ____ luka here to get to the supermarket. | skręcić w lewo": {
+    "answer": "turn left",
+    "prompt": "skręcić w lewo",
+    "sentence": "We have to ____\nluka\n ____\nluka\n here to get to the supermarket.",
+    "updated_at": "2026-12-20T19:10:20.049573",
+    "usage_count": 1
+  },
+  "skręcić w lewo": {
+    "answer": "turn left",
+    "prompt": "skręcić w lewo",
+    "sentence": "We have to ____\nluka\n ____\nluka\n here to get to the supermarket.",
+    "updated_at": "2026-12-20T19:10:20.049573",
+    "usage_count": 1
+  },
+  "i'd like a ______ luka ______ luka to oxford, please. | bilet powrotny, bilet w dwie strony": {
+    "answer": "return ticket",
+    "prompt": "bilet powrotny, bilet w dwie strony",
+    "sentence": "I'd like a ______\nluka\n ______\nluka\n to Oxford, please.",
+    "updated_at": "2026-12-20T19:10:38.471647",
+    "usage_count": 1
+  },
+  "bilet powrotny, bilet w dwie strony": {
+    "answer": "return ticket",
+    "prompt": "bilet powrotny, bilet w dwie strony",
+    "sentence": "I'd like a ______\nluka\n ______\nluka\n to Oxford, please.",
+    "updated_at": "2026-12-20T19:10:38.471647",
+    "usage_count": 1
+  },
+  "i'd like four ______ luka _______ luka to warsaw. | bilet w jedną stronę": {
+    "answer": "single ticket",
+    "prompt": "bilet w jedną stronę",
+    "sentence": "I'd like four ______\nluka\n _______\nluka\n to Warsaw.",
+    "updated_at": "2026-12-20T19:10:59.143748",
+    "usage_count": 1
+  },
+  "bilet w jedną stronę": {
+    "answer": "single ticket",
+    "prompt": "bilet w jedną stronę",
+    "sentence": "I'd like four ______\nluka\n _______\nluka\n to Warsaw.",
+    "updated_at": "2026-12-20T19:10:59.143748",
+    "usage_count": 1
+  },
+  "we're going to sweden by _____ luka . | prom": {
+    "answer": "ferry",
+    "prompt": "prom",
+    "sentence": "We're going to Sweden by _____\nluka\n.",
+    "updated_at": "2026-12-20T19:11:20.186867",
+    "usage_count": 1
+  },
+  "prom": {
+    "answer": "ferry",
+    "prompt": "prom",
+    "sentence": "We're going to Sweden by _____\nluka\n.",
+    "updated_at": "2026-12-20T19:11:20.186867",
     "usage_count": 1
   }
 }

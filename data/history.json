@@ -21293,5 +21293,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-20T17:46:55.198017"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "20:08",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 4,
+    "autocorrect_count": 2,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 252.8,
+    "started_at_warsaw": "2026-12-20 20:08:00 CET",
+    "completed_at_warsaw": "2026-12-20 20:12:13 CET",
+    "finished_at": "2026-12-20T20:12:13.419259+01:00",
+    "words_details": [
+      {
+        "prompt": "recenzja",
+        "answer": "review",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "podróż; wędrówka",
+        "answer": "journey",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kasa biletowa",
+        "answer": "ticket office",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katastrofa",
+        "answer": "disaster",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać główną rolę",
+        "answer": "star",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "lotnisko",
+        "answer": "airport",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "peron",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "opowieść; historia",
+        "answer": "story",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "based on",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kreskówka",
+        "answer": "cartoon",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcić w lewo",
+        "answer": "turn left",
+        "status": "nowe"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bilet powrotny, bilet w dwie strony",
+        "answer": "return ticket",
+        "status": "nowe"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "based on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bilet w jedną stronę",
+        "answer": "single ticket",
+        "status": "nowe"
+      },
+      {
+        "prompt": "bilet powrotny, bilet w dwie strony",
+        "answer": "return ticket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prom",
+        "answer": "ferry",
+        "status": "nowe"
+      },
+      {
+        "prompt": "skręcić w lewo",
+        "answer": "turn left",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "aktor drugoplanowy",
+        "answer": "supporting actor",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bilet w jedną stronę",
+        "answer": "single ticket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prom",
+        "answer": "ferry",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-20T19:12:13.419506"
   }
 ]
