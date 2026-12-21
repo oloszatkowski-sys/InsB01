@@ -21623,5 +21623,140 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-20T21:08:06.015578"
+  },
+  {
+    "success": true,
+    "nickname": "Oleslaw 010",
+    "masked_login": "asa61####",
+    "scheduled_time": "17:14",
+    "words_total": 23,
+    "words_correct": 15,
+    "words_mistakes": 8,
+    "new_words_count": 0,
+    "autocorrect_count": 4,
+    "accuracy_percent": 65.2,
+    "duration_seconds": 252.5,
+    "started_at_warsaw": "2026-12-21 17:14:00 CET",
+    "completed_at_warsaw": "2026-12-21 17:18:13 CET",
+    "finished_at": "2026-12-21T17:18:13.059785+01:00",
+    "words_details": [
+      {
+        "prompt": "ból",
+        "answer": "pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "recepta",
+        "answer": "prescription",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "skręcony staw skokowy",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "skręcony staw skokowy",
+        "answer": "sprained ankle",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoka temperatura",
+        "answer": "high temperature",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "krwotok z nosa",
+        "answer": "nosebleed",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kichać",
+        "answer": "sneeze",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar sienny",
+        "answer": "hay fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból brzucha",
+        "answer": "stomach ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zranić się",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "zranić się",
+        "answer": "hurt",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "złamanie kości",
+        "answer": "____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "skręcony staw skokowy",
+        "answer": "sprained ankle",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamanie kości",
+        "answer": "broken bone",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "złamanie kości",
+        "answer": "broken bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kaszel",
+        "answer": "cough",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "zranić się",
+        "answer": "hurt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-21T16:18:13.060145"
   }
 ]

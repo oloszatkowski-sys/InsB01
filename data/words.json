@@ -4203,15 +4203,15 @@
     "answer": "sprained ankle",
     "prompt": "skręcony staw skokowy",
     "sentence": "Anna, go help you brother. You know he has a ________\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T17:41:51.838658",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:14:57.070085",
+    "usage_count": 3
   },
   "skręcony staw skokowy": {
     "answer": "sprained ankle",
     "prompt": "skręcony staw skokowy",
     "sentence": "Anna, go help you brother. You know he has a ________\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T17:41:51.838658",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:14:57.070085",
+    "usage_count": 3
   },
   "it's nothing serious, just a _____ luka ____ luka . | katar": {
     "answer": "runny nose",
@@ -4385,15 +4385,15 @@
     "answer": "hurt",
     "prompt": "zranić się",
     "sentence": "Why are you crying? Did you ____\nluka\n yourself?",
-    "updated_at": "2026-12-20T21:03:41.366567",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:16:22.129282",
+    "usage_count": 3
   },
   "zranić się": {
     "answer": "hurt",
     "prompt": "zranić się",
     "sentence": "Why are you crying? Did you ____\nluka\n yourself?",
-    "updated_at": "2026-12-20T21:03:41.366567",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:16:22.129282",
+    "usage_count": 3
   },
   "is it ___ luka or just a cold? | grypa": {
     "answer": "flu",
@@ -4413,29 +4413,29 @@
     "answer": "broken bone",
     "prompt": "złamanie kości",
     "sentence": "You need to stay still - your ____\nluka\n is ______\nluka\n!",
-    "updated_at": "2026-12-20T21:04:48.332907",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:16:56.492029",
+    "usage_count": 3
   },
   "złamanie kości": {
     "answer": "broken bone",
     "prompt": "złamanie kości",
     "sentence": "You need to stay still - your ____\nluka\n is ______\nluka\n!",
-    "updated_at": "2026-12-20T21:04:48.332907",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:16:56.492029",
+    "usage_count": 3
   },
   "my ankle _____ luka when i try to move it. | boleć": {
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-20T21:05:23.349082",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:17:39.991000",
+    "usage_count": 3
   },
   "boleć": {
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-20T21:05:23.349082",
-    "usage_count": 1
+    "updated_at": "2026-12-21T16:17:39.991000",
+    "usage_count": 3
   },
   "she uses hundreds of tissues daily because of ___ luka _____ luka . | katar sienny": {
     "answer": "hay fever",
