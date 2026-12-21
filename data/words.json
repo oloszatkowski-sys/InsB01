@@ -493,15 +493,15 @@
     "answer": "design",
     "prompt": "projekt; konstrukcja",
     "sentence": "I saw your ______\nluka\n. I think it's great!",
-    "updated_at": "2026-12-12T19:53:30.344104",
-    "usage_count": 9
+    "updated_at": "2026-12-21T21:31:06.168427",
+    "usage_count": 11
   },
   "projekt; konstrukcja": {
     "answer": "design",
     "prompt": "projekt; konstrukcja",
     "sentence": "I saw your ______\nluka\n. I think it's great!",
-    "updated_at": "2026-12-12T19:53:30.344104",
-    "usage_count": 9
+    "updated_at": "2026-12-21T21:31:06.168427",
+    "usage_count": 11
   },
   "can you play any musical __________ luka ? | instrument; przyrząd": {
     "answer": "instrument",
@@ -4147,15 +4147,15 @@
     "answer": "unwell",
     "prompt": "niezdrowy; chory",
     "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
-    "updated_at": "2026-12-19T21:05:43.673499",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:32:33.740333",
+    "usage_count": 3
   },
   "niezdrowy; chory": {
     "answer": "unwell",
     "prompt": "niezdrowy; chory",
     "sentence": "If you're feeling ______\nluka\n again, why don't you see a doctor?",
-    "updated_at": "2026-12-19T21:05:43.673499",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:32:33.740333",
+    "usage_count": 3
   },
   "the _____ luka spreads so fast and so many people show its symptoms. | wirus": {
     "answer": "virus",
@@ -4217,29 +4217,29 @@
     "answer": "runny nose",
     "prompt": "katar",
     "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-20T17:42:11.858493",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:31:43.301650",
+    "usage_count": 3
   },
   "katar": {
     "answer": "runny nose",
     "prompt": "katar",
     "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-20T17:42:11.858493",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:31:43.301650",
+    "usage_count": 3
   },
   "wear a warm hat unless you want to _____ luka _ luka ____ luka . | przeziębić się": {
     "answer": "catch a cold",
     "prompt": "przeziębić się",
     "sentence": "Wear a warm hat unless you want to _____\nluka\n _\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-20T20:58:48.307534",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:30:47.760724",
+    "usage_count": 5
   },
   "przeziębić się": {
     "answer": "catch a cold",
     "prompt": "przeziębić się",
     "sentence": "Wear a warm hat unless you want to _____\nluka\n _\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-20T20:58:48.307534",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:30:47.760724",
+    "usage_count": 5
   },
   "i've got a runny nose and a ____ luka ______ luka today. | ból gardła": {
     "answer": "sore throat",
@@ -4259,15 +4259,15 @@
     "answer": "spots",
     "prompt": "pryszcze, krosty",
     "sentence": "You have a lot of _____\nluka\n on your face. Maybe it's an allergy?",
-    "updated_at": "2026-12-20T17:46:38.598784",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:32:49.346118",
+    "usage_count": 5
   },
   "pryszcze, krosty": {
     "answer": "spots",
     "prompt": "pryszcze, krosty",
     "sentence": "You have a lot of _____\nluka\n on your face. Maybe it's an allergy?",
-    "updated_at": "2026-12-20T17:46:38.598784",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:32:49.346118",
+    "usage_count": 5
   },
   "if you have ____ luka ___________ luka you should stay in bed or see the doctor. | wysoka temperatura": {
     "answer": "high temperature",
@@ -4441,15 +4441,15 @@
     "answer": "hay fever",
     "prompt": "katar sienny",
     "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T21:05:38.114161",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:34:03.748512",
+    "usage_count": 3
   },
   "katar sienny": {
     "answer": "hay fever",
     "prompt": "katar sienny",
     "sentence": "She uses hundreds of tissues daily because of ___\nluka\n _____\nluka\n.",
-    "updated_at": "2026-12-20T21:05:38.114161",
-    "usage_count": 1
+    "updated_at": "2026-12-21T21:34:03.748512",
+    "usage_count": 3
   },
   "i had a terrible _____ luka last month. | kaszel": {
     "answer": "cough",

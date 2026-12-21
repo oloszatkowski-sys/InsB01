@@ -21758,5 +21758,160 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-21T16:18:13.060145"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "19:51",
+    "words_total": 27,
+    "words_correct": 15,
+    "words_mistakes": 12,
+    "new_words_count": 0,
+    "autocorrect_count": 6,
+    "accuracy_percent": 55.6,
+    "duration_seconds": 269.9,
+    "started_at_warsaw": "2026-12-21 22:30:20 CET",
+    "completed_at_warsaw": "2026-12-21 22:34:50 CET",
+    "finished_at": "2026-12-21T22:34:50.568302+01:00",
+    "words_details": [
+      {
+        "prompt": "przeziębić się",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "łączyć; przyłączać (się); dołączyć",
+        "answer": "join",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar",
+        "answer": "runny nose",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból brzucha",
+        "answer": "stomach ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "katar",
+        "answer": "runny nose",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoka temperatura",
+        "answer": "high temperature",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból gardła",
+        "answer": "sore throat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar sienny",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar sienny",
+        "answer": "hay fever",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "zranić się",
+        "answer": "hurt",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "złamanie kości",
+        "answer": "broken bone",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar sienny",
+        "answer": "hay fever",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-21T21:34:50.568531"
   }
 ]
