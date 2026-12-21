@@ -3433,15 +3433,15 @@
     "answer": "carry",
     "prompt": "nieść",
     "sentence": "I can _____\nluka\n your backpack if you want.",
-    "updated_at": "2026-12-05T15:13:22.583829",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:35:55.226675",
+    "usage_count": 5
   },
   "nieść": {
     "answer": "carry",
     "prompt": "nieść",
     "sentence": "I can _____\nluka\n your backpack if you want.",
-    "updated_at": "2026-12-05T15:13:22.583829",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:35:55.226675",
+    "usage_count": 5
   },
   "i'd say that sara is ______ luka ______ luka . | średniego wzrostu": {
     "answer": "medium height",
@@ -4035,15 +4035,15 @@
     "answer": "platform",
     "prompt": "peron",
     "sentence": "The train leaves from ________\nluka\n 3.",
-    "updated_at": "2026-12-20T19:09:29.564902",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:37:00.530667",
+    "usage_count": 5
   },
   "peron": {
     "answer": "platform",
     "prompt": "peron",
     "sentence": "The train leaves from ________\nluka\n 3.",
-    "updated_at": "2026-12-20T19:09:29.564902",
-    "usage_count": 3
+    "updated_at": "2026-12-21T21:37:00.530667",
+    "usage_count": 5
   },
   "mark went to the ______ luka ______ luka . | kasa biletowa": {
     "answer": "ticket office",
@@ -4506,5 +4506,61 @@
     "sentence": "He has ______\nluka\n so he has trouble breathing.",
     "updated_at": "2026-12-20T21:07:26.782282",
     "usage_count": 3
+  },
+  "what time does it ______ luka ? | przyjeżdżać": {
+    "answer": "arrive",
+    "prompt": "przyjeżdżać",
+    "sentence": "What time does it ______\nluka\n?",
+    "updated_at": "2026-12-21T21:37:18.135751",
+    "usage_count": 1
+  },
+  "przyjeżdżać": {
+    "answer": "arrive",
+    "prompt": "przyjeżdżać",
+    "sentence": "What time does it ______\nluka\n?",
+    "updated_at": "2026-12-21T21:37:18.135751",
+    "usage_count": 1
+  },
+  "what time does the _____ luka leave? | pociąg": {
+    "answer": "train",
+    "prompt": "pociąg",
+    "sentence": "What time does the _____\nluka\n leave?",
+    "updated_at": "2026-12-21T21:38:39.801286",
+    "usage_count": 3
+  },
+  "pociąg": {
+    "answer": "train",
+    "prompt": "pociąg",
+    "sentence": "What time does the _____\nluka\n leave?",
+    "updated_at": "2026-12-21T21:38:39.801286",
+    "usage_count": 3
+  },
+  "my mum loves the sea so i bought her a ____ luka . | łódź": {
+    "answer": "boat",
+    "prompt": "łódź",
+    "sentence": "My mum loves the sea so I bought her a ____\nluka\n.",
+    "updated_at": "2026-12-21T21:38:02.412808",
+    "usage_count": 1
+  },
+  "łódź": {
+    "answer": "boat",
+    "prompt": "łódź",
+    "sentence": "My mum loves the sea so I bought her a ____\nluka\n.",
+    "updated_at": "2026-12-21T21:38:02.412808",
+    "usage_count": 1
+  },
+  "she's travelling by _____ luka . | samolot": {
+    "answer": "plane",
+    "prompt": "samolot",
+    "sentence": "She's travelling by _____\nluka\n.",
+    "updated_at": "2026-12-21T21:38:17.147089",
+    "usage_count": 1
+  },
+  "samolot": {
+    "answer": "plane",
+    "prompt": "samolot",
+    "sentence": "She's travelling by _____\nluka\n.",
+    "updated_at": "2026-12-21T21:38:17.147089",
+    "usage_count": 1
   }
 }

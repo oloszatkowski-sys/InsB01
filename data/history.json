@@ -21913,5 +21913,150 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-21T21:34:50.568531"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "21:33",
+    "words_total": 25,
+    "words_correct": 15,
+    "words_mistakes": 10,
+    "new_words_count": 4,
+    "autocorrect_count": 3,
+    "accuracy_percent": 60.0,
+    "duration_seconds": 241.3,
+    "started_at_warsaw": "2026-12-21 22:34:56 CET",
+    "completed_at_warsaw": "2026-12-21 22:38:57 CET",
+    "finished_at": "2026-12-21T22:38:57.595325+01:00",
+    "words_details": [
+      {
+        "prompt": "skręcić w lewo",
+        "answer": "turn left",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bilet powrotny, bilet w dwie strony",
+        "answer": "return ticket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "prom",
+        "answer": "ferry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "oparty na",
+        "answer": "based on",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ulubiony",
+        "answer": "favourite",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "bilet w jedną stronę",
+        "answer": "single ticket",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "średniego wzrostu",
+        "answer": "medium height",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kucyk",
+        "answer": "ponytail",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "peron",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kosztować",
+        "answer": "cost",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przyjeżdżać",
+        "answer": "arrive",
+        "status": "nowe"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "train",
+        "status": "nowe"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "łódź",
+        "answer": "boat",
+        "status": "nowe"
+      },
+      {
+        "prompt": "łódź",
+        "answer": "boat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "samolot",
+        "answer": "plane",
+        "status": "nowe"
+      },
+      {
+        "prompt": "samolot",
+        "answer": "plane",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przyjeżdżać",
+        "answer": "arrive",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "train",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "train",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-21T21:38:57.595576"
   }
 ]
