@@ -22058,5 +22058,105 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-21T21:38:57.595576"
+  },
+  {
+    "success": true,
+    "nickname": "OliwiercioTheHacker",
+    "masked_login": "asa61####",
+    "scheduled_time": "16:36",
+    "words_total": 16,
+    "words_correct": 15,
+    "words_mistakes": 1,
+    "new_words_count": 1,
+    "autocorrect_count": 0,
+    "accuracy_percent": 93.8,
+    "duration_seconds": 181.0,
+    "started_at_warsaw": "2026-12-22 16:36:00 CET",
+    "completed_at_warsaw": "2026-12-22 16:39:01 CET",
+    "finished_at": "2026-12-22T16:39:01.947865+01:00",
+    "words_details": [
+      {
+        "prompt": "katar sienny",
+        "answer": "hay fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "projekt; konstrukcja",
+        "answer": "design",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przeziębić się",
+        "answer": "catch a cold",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pryszcze, krosty",
+        "answer": "spots",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "katar",
+        "answer": "runny nose",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grać (np. kogoś w filmie)",
+        "answer": "play",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kaszel",
+        "answer": "cough",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wyzdrowieć",
+        "answer": "get better",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból pleców",
+        "answer": "back pain",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "astma",
+        "answer": "asthma",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siniak; stłuczenie",
+        "answer": "bruise",
+        "status": "nowe"
+      },
+      {
+        "prompt": "rozsunąć zasłony",
+        "answer": "open the curtains",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "siniak; stłuczenie",
+        "answer": "bruise",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-22T15:39:01.948087"
   }
 ]
