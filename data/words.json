@@ -2271,15 +2271,15 @@
     "answer": "run away",
     "prompt": "uciekać",
     "sentence": "The cat ___\nluka\n ____\nluka\n when it saw us.",
-    "updated_at": "2026-11-20T15:13:10.154786",
-    "usage_count": 1
+    "updated_at": "2026-12-22T21:06:12.768828",
+    "usage_count": 3
   },
   "uciekać": {
     "answer": "run away",
     "prompt": "uciekać",
     "sentence": "The cat ___\nluka\n ____\nluka\n when it saw us.",
-    "updated_at": "2026-11-20T15:13:10.154786",
-    "usage_count": 1
+    "updated_at": "2026-12-22T21:06:12.768828",
+    "usage_count": 3
   },
   "you need a ___ luka to play baseball. | kij (do baseballa, krykieta)": {
     "answer": "bat",
@@ -4525,15 +4525,15 @@
     "answer": "train",
     "prompt": "pociąg",
     "sentence": "What time does the _____\nluka\n leave?",
-    "updated_at": "2026-12-21T21:38:39.801286",
-    "usage_count": 3
+    "updated_at": "2026-12-22T21:02:32.984399",
+    "usage_count": 5
   },
   "pociąg": {
     "answer": "train",
     "prompt": "pociąg",
     "sentence": "What time does the _____\nluka\n leave?",
-    "updated_at": "2026-12-21T21:38:39.801286",
-    "usage_count": 3
+    "updated_at": "2026-12-22T21:02:32.984399",
+    "usage_count": 5
   },
   "my mum loves the sea so i bought her a ____ luka . | łódź": {
     "answer": "boat",
@@ -4617,6 +4617,104 @@
     "prompt": "ból głowy",
     "sentence": "I've got a ________\nluka\n and I feel tired.",
     "updated_at": "2026-12-22T19:56:33.894540",
+    "usage_count": 1
+  },
+  "visiting this ancient city was an _______ luka experience. | niezwykły": {
+    "answer": "unusual",
+    "prompt": "niezwykły",
+    "sentence": "Visiting this ancient city was an _______\nluka\n experience.",
+    "updated_at": "2026-12-22T21:03:19.858089",
+    "usage_count": 1
+  },
+  "niezwykły": {
+    "answer": "unusual",
+    "prompt": "niezwykły",
+    "sentence": "Visiting this ancient city was an _______\nluka\n experience.",
+    "updated_at": "2026-12-22T21:03:19.858089",
+    "usage_count": 1
+  },
+  "the boy was riding his _______ luka while the rest were playing tag. | hulajnoga; skuter": {
+    "answer": "scooter",
+    "prompt": "hulajnoga; skuter",
+    "sentence": "The boy was riding his _______\nluka\n while the rest were playing tag.",
+    "updated_at": "2026-12-22T21:03:27.334611",
+    "usage_count": 1
+  },
+  "hulajnoga; skuter": {
+    "answer": "scooter",
+    "prompt": "hulajnoga; skuter",
+    "sentence": "The boy was riding his _______\nluka\n while the rest were playing tag.",
+    "updated_at": "2026-12-22T21:03:27.334611",
+    "usage_count": 1
+  },
+  "luke's parents promised to buy him a _________ luka . | motocykl; motor": {
+    "answer": "motorbike",
+    "prompt": "motocykl; motor",
+    "sentence": "Luke's parents promised to buy him a _________\nluka\n.",
+    "updated_at": "2026-12-22T21:04:46.414182",
+    "usage_count": 3
+  },
+  "motocykl; motor": {
+    "answer": "motorbike",
+    "prompt": "motocykl; motor",
+    "sentence": "Luke's parents promised to buy him a _________\nluka\n.",
+    "updated_at": "2026-12-22T21:04:46.414182",
+    "usage_count": 3
+  },
+  "my cousin lives in london and often takes the ___________ luka to work. | metro (formalnie, bre)": {
+    "answer": "underground",
+    "prompt": "metro (formalnie, BrE)",
+    "sentence": "My cousin lives in London and often takes the ___________\nluka\n to work.",
+    "updated_at": "2026-12-22T21:04:18.581122",
+    "usage_count": 1
+  },
+  "metro (formalnie, bre)": {
+    "answer": "underground",
+    "prompt": "metro (formalnie, BrE)",
+    "sentence": "My cousin lives in London and often takes the ___________\nluka\n to work.",
+    "updated_at": "2026-12-22T21:04:18.581122",
+    "usage_count": 1
+  },
+  "which _________ luka is bigger - asia or africa? | kontynent": {
+    "answer": "continent",
+    "prompt": "kontynent",
+    "sentence": "Which _________\nluka\n is bigger - Asia or Africa?",
+    "updated_at": "2026-12-22T21:04:33.376345",
+    "usage_count": 1
+  },
+  "kontynent": {
+    "answer": "continent",
+    "prompt": "kontynent",
+    "sentence": "Which _________\nluka\n is bigger - Asia or Africa?",
+    "updated_at": "2026-12-22T21:04:33.376345",
+    "usage_count": 1
+  },
+  "they went to italy by _____ luka . | autokar; autobus dalekobieżny; wagon": {
+    "answer": "coach",
+    "prompt": "autokar; autobus dalekobieżny; wagon",
+    "sentence": "They went to Italy by _____\nluka\n.",
+    "updated_at": "2026-12-22T21:05:16.646663",
+    "usage_count": 1
+  },
+  "autokar; autobus dalekobieżny; wagon": {
+    "answer": "coach",
+    "prompt": "autokar; autobus dalekobieżny; wagon",
+    "sentence": "They went to Italy by _____\nluka\n.",
+    "updated_at": "2026-12-22T21:05:16.646663",
+    "usage_count": 1
+  },
+  "come on, the ____ luka is waiting. | taksówka": {
+    "answer": "taxi",
+    "prompt": "taksówka",
+    "sentence": "Come on, the ____\nluka\n is waiting.",
+    "updated_at": "2026-12-22T21:05:39.282550",
+    "usage_count": 1
+  },
+  "taksówka": {
+    "answer": "taxi",
+    "prompt": "taksówka",
+    "sentence": "Come on, the ____\nluka\n is waiting.",
+    "updated_at": "2026-12-22T21:05:39.282550",
     "usage_count": 1
   }
 }

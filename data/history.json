@@ -22433,5 +22433,165 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-22T19:57:29.115942"
+  },
+  {
+    "success": true,
+    "nickname": "Oliwka Pożeraczka Tostów",
+    "masked_login": "kl799####",
+    "scheduled_time": "22:02",
+    "words_total": 28,
+    "words_correct": 15,
+    "words_mistakes": 13,
+    "new_words_count": 7,
+    "autocorrect_count": 3,
+    "accuracy_percent": 53.6,
+    "duration_seconds": 283.5,
+    "started_at_warsaw": "2026-12-22 22:02:00 CET",
+    "completed_at_warsaw": "2026-12-22 22:06:44 CET",
+    "finished_at": "2026-12-22T22:06:44.154922+01:00",
+    "words_details": [
+      {
+        "prompt": "samolot",
+        "answer": "plane",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "train",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "nieść",
+        "answer": "carry",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "przyjeżdżać",
+        "answer": "arrive",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "łódź",
+        "answer": "boat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "peron",
+        "answer": "platform",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezwykły",
+        "answer": "unusual",
+        "status": "nowe"
+      },
+      {
+        "prompt": "hulajnoga; skuter",
+        "answer": "scooter",
+        "status": "nowe"
+      },
+      {
+        "prompt": "hulajnoga; skuter",
+        "answer": "scooter",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "motocykl; motor",
+        "answer": "motorbike",
+        "status": "nowe"
+      },
+      {
+        "prompt": "motocykl; motor",
+        "answer": "_________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "pociąg",
+        "answer": "train",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "metro (formalnie, BrE)",
+        "answer": "underground",
+        "status": "nowe"
+      },
+      {
+        "prompt": "niezwykły",
+        "answer": "unusual",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "kontynent",
+        "answer": "continent",
+        "status": "nowe"
+      },
+      {
+        "prompt": "motocykl; motor",
+        "answer": "motorbike",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "metro (formalnie, BrE)",
+        "answer": "underground",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "akcesoria",
+        "answer": "accessories",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "autokar; autobus dalekobieżny; wagon",
+        "answer": "coach",
+        "status": "nowe"
+      },
+      {
+        "prompt": "motocykl; motor",
+        "answer": "motorbike",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "taksówka",
+        "answer": "taxi",
+        "status": "nowe"
+      },
+      {
+        "prompt": "taksówka",
+        "answer": "taxi",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uciekać",
+        "answer": "___",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "autokar; autobus dalekobieżny; wagon",
+        "answer": "coach",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uciekać",
+        "answer": "run away",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "kontynent",
+        "answer": "continent",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "uciekać",
+        "answer": "run away",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-22T21:06:44.155224"
   }
 ]
