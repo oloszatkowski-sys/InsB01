@@ -3629,15 +3629,15 @@
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-20T17:39:44.216985",
-    "usage_count": 5
+    "updated_at": "2026-12-22T19:54:38.012076",
+    "usage_count": 7
   },
   "opiekować się, dbać o; zajmować się": {
     "answer": "look after",
     "prompt": "opiekować się, dbać o; zajmować się",
     "sentence": "Meg ______\nluka\n _____\nluka\n my cat when I was away.",
-    "updated_at": "2026-12-20T17:39:44.216985",
-    "usage_count": 5
+    "updated_at": "2026-12-22T19:54:38.012076",
+    "usage_count": 7
   },
   "danny wants to study ________ luka but he has no idea how difficult it is. | medycyna; lek; lekarstwo": {
     "answer": "medicine",
@@ -4217,15 +4217,15 @@
     "answer": "runny nose",
     "prompt": "katar",
     "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-21T21:31:43.301650",
-    "usage_count": 3
+    "updated_at": "2026-12-22T19:55:33.448219",
+    "usage_count": 5
   },
   "katar": {
     "answer": "runny nose",
     "prompt": "katar",
     "sentence": "It's nothing serious, just a _____\nluka\n ____\nluka\n.",
-    "updated_at": "2026-12-21T21:31:43.301650",
-    "usage_count": 3
+    "updated_at": "2026-12-22T19:55:33.448219",
+    "usage_count": 5
   },
   "wear a warm hat unless you want to _____ luka _ luka ____ luka . | przeziębić się": {
     "answer": "catch a cold",
@@ -4371,15 +4371,15 @@
     "answer": "acne",
     "prompt": "trądzik",
     "sentence": "Almost every teenager fights with ____\nluka\n.",
-    "updated_at": "2026-12-20T21:03:02.107404",
-    "usage_count": 1
+    "updated_at": "2026-12-22T19:54:05.678678",
+    "usage_count": 3
   },
   "trądzik": {
     "answer": "acne",
     "prompt": "trądzik",
     "sentence": "Almost every teenager fights with ____\nluka\n.",
-    "updated_at": "2026-12-20T21:03:02.107404",
-    "usage_count": 1
+    "updated_at": "2026-12-22T19:54:05.678678",
+    "usage_count": 3
   },
   "why are you crying? did you ____ luka yourself? | zranić się": {
     "answer": "hurt",
@@ -4427,15 +4427,15 @@
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-21T16:17:39.991000",
-    "usage_count": 3
+    "updated_at": "2026-12-22T19:56:02.223592",
+    "usage_count": 5
   },
   "boleć": {
     "answer": "ache",
     "prompt": "boleć",
     "sentence": "My ankle _____\nluka\n when I try to move it.",
-    "updated_at": "2026-12-21T16:17:39.991000",
-    "usage_count": 3
+    "updated_at": "2026-12-22T19:56:02.223592",
+    "usage_count": 5
   },
   "she uses hundreds of tissues daily because of ___ luka _____ luka . | katar sienny": {
     "answer": "hay fever",
@@ -4575,6 +4575,48 @@
     "prompt": "siniak; stłuczenie",
     "sentence": "You are all covered with _______\nluka\n. If somebody hurts, you just tell me the truth.",
     "updated_at": "2026-12-22T15:38:28.635875",
+    "usage_count": 1
+  },
+  "she saw the blood and she _______ luka . | zemdleć": {
+    "answer": "faint",
+    "prompt": "zemdleć",
+    "sentence": "She saw the blood and she _______\nluka\n.",
+    "updated_at": "2026-12-22T19:55:07.906793",
+    "usage_count": 1
+  },
+  "zemdleć": {
+    "answer": "faint",
+    "prompt": "zemdleć",
+    "sentence": "She saw the blood and she _______\nluka\n.",
+    "updated_at": "2026-12-22T19:55:07.906793",
+    "usage_count": 1
+  },
+  "tom _________ luka every day. | wykonywać ćwiczenia fizyczne": {
+    "answer": "exercise",
+    "prompt": "wykonywać ćwiczenia fizyczne",
+    "sentence": "Tom _________\nluka\n every day.",
+    "updated_at": "2026-12-22T19:56:19.169600",
+    "usage_count": 1
+  },
+  "wykonywać ćwiczenia fizyczne": {
+    "answer": "exercise",
+    "prompt": "wykonywać ćwiczenia fizyczne",
+    "sentence": "Tom _________\nluka\n every day.",
+    "updated_at": "2026-12-22T19:56:19.169600",
+    "usage_count": 1
+  },
+  "i've got a ________ luka and i feel tired. | ból głowy": {
+    "answer": "headache",
+    "prompt": "ból głowy",
+    "sentence": "I've got a ________\nluka\n and I feel tired.",
+    "updated_at": "2026-12-22T19:56:33.894540",
+    "usage_count": 1
+  },
+  "ból głowy": {
+    "answer": "headache",
+    "prompt": "ból głowy",
+    "sentence": "I've got a ________\nluka\n and I feel tired.",
+    "updated_at": "2026-12-22T19:56:33.894540",
     "usage_count": 1
   }
 }
