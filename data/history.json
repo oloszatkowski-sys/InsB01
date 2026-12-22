@@ -22158,5 +22158,130 @@
     ],
     "green_audit": null,
     "timestamp": "2026-12-22T15:39:01.948087"
+  },
+  {
+    "success": true,
+    "nickname": "Szlucha Jagoda",
+    "masked_login": "lasa6####",
+    "scheduled_time": "18:11",
+    "words_total": 21,
+    "words_correct": 15,
+    "words_mistakes": 6,
+    "new_words_count": 0,
+    "autocorrect_count": 3,
+    "accuracy_percent": 71.4,
+    "duration_seconds": 217.5,
+    "started_at_warsaw": "2026-12-22 18:11:00 CET",
+    "completed_at_warsaw": "2026-12-22 18:14:38 CET",
+    "finished_at": "2026-12-22T18:14:38.095416+01:00",
+    "words_details": [
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "________",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "boleć",
+        "answer": "ache",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "gorączka",
+        "answer": "fever",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "grypa",
+        "answer": "flu",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wysoka temperatura",
+        "answer": "high temperature",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "_____",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "konkurować",
+        "answer": "compete",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "cierpieć na/z powodu",
+        "answer": "suffer from",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "astma",
+        "answer": "asthma",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "______",
+        "status": "celowy_blad"
+      },
+      {
+        "prompt": "badanie kontrolne",
+        "answer": "check-up",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "autokorekta"
+      },
+      {
+        "prompt": "mieć zawroty głowy",
+        "answer": "feel dizzy",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "niezdrowy; chory",
+        "answer": "unwell",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wyzdrowieć",
+        "answer": "get better",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "trądzik",
+        "answer": "acne",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "ból gardła",
+        "answer": "sore throat",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "wirus",
+        "answer": "virus",
+        "status": "poprawnie"
+      },
+      {
+        "prompt": "naciągnąć mięsień",
+        "answer": "pull a muscle",
+        "status": "poprawnie"
+      }
+    ],
+    "green_audit": null,
+    "timestamp": "2026-12-22T17:14:38.095619"
   }
 ]

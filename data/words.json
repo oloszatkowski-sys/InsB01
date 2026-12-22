@@ -3657,15 +3657,15 @@
     "answer": "pull a muscle",
     "prompt": "naciągnąć mięsień",
     "sentence": "One of our best players has ______\nluka\n _\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-17T18:17:17.369042",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:13:24.556151",
+    "usage_count": 5
   },
   "naciągnąć mięsień": {
     "answer": "pull a muscle",
     "prompt": "naciągnąć mięsień",
     "sentence": "One of our best players has ______\nluka\n _\nluka\n ______\nluka\n.",
-    "updated_at": "2026-12-17T18:17:17.369042",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:13:24.556151",
+    "usage_count": 5
   },
   "will you wait for me at the _____ luka _______ luka at 8 pm? | dworzec kolejowy; stacja kolejowa": {
     "answer": "train station",
@@ -4161,15 +4161,15 @@
     "answer": "virus",
     "prompt": "wirus",
     "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
-    "updated_at": "2026-12-20T17:43:40.384807",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:12:23.785960",
+    "usage_count": 5
   },
   "wirus": {
     "answer": "virus",
     "prompt": "wirus",
     "sentence": "The _____\nluka\n spreads so fast and so many people show its symptoms.",
-    "updated_at": "2026-12-20T17:43:40.384807",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:12:23.785960",
+    "usage_count": 5
   },
   "i ______ luka a lot and i've got a headache. | kichać": {
     "answer": "sneeze",
@@ -4343,15 +4343,15 @@
     "answer": "check-up",
     "prompt": "badanie kontrolne",
     "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
-    "updated_at": "2026-12-20T21:03:23.717692",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:11:32.469941",
+    "usage_count": 5
   },
   "badanie kontrolne": {
     "answer": "check-up",
     "prompt": "badanie kontrolne",
     "sentence": "If you aren't feeling well, go to the doctor for a ________\nluka\n.",
-    "updated_at": "2026-12-20T21:03:23.717692",
-    "usage_count": 3
+    "updated_at": "2026-12-22T17:11:32.469941",
+    "usage_count": 5
   },
   "every time i stand up too fast i ____ luka _____ luka . | mieć zawroty głowy": {
     "answer": "feel dizzy",
