@@ -2,6 +2,9 @@
 
 > **Automatycznie synchronizowany plan sesji w strefie `Europe/Warsaw` z pełną ochroną anty-detekcyjną.**
 
+> 🎄 **PRZERWA ŚWIĄTECZNA — BOT WSTRZYMANY** (Przerwa świąteczna — Boże Narodzenie i Nowy Rok)
+> ⏰ **Automatyczne wznowienie działania:** `2027-01-04 01:15:00 CET`
+
 - 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` (CET)
 - 📅 **Tydzień ISO:** `2026-W52`
 - 📊 **Status tygodnia:** Ukończono **7** z **25** sesji (Pozostało: **18**)
@@ -17,26 +20,26 @@
 | Wtorek | `2026-12-22` | **Szlucha Jagoda** | `lasa6####` | **18:11** | ✅ Ukończono | 2026-12-22 18:11:00 CET | 2026-12-22 18:14:39 CET | **15/21** (71.4%) |
 | Wtorek | `2026-12-22` | **Oleslaw 010** | `asa61####` | **19:50** | ✅ Ukończono | 2026-12-22 20:53:12 CET | 2026-12-22 20:57:30 CET | **15/26** (57.7%) |
 | Wtorek | `2026-12-22` | **Oliwka Pożeraczka Tostów** | `kl799####` | **22:02** | ✅ Ukończono | 2026-12-22 22:02:00 CET | 2026-12-22 22:06:45 CET | **15/28** (53.6%) |
-| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Wolne** | 🏖️ Dzień wolny | - | - | - |
-| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Szlucha Jagoda** | `lasa6####` | **16:51** | ⏳ Oczekuje | - | - | - |
-| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Oleslaw 010** | `asa61####` | **19:28** | ⏳ Oczekuje | - | - | - |
-| 👉 **Środa (DZIŚ)** | `2026-12-23` | **OliwiercioTheHacker** | `asa61####` | **20:19** | ⏳ Oczekuje | - | - | - |
-| Czwartek | `2026-12-24` | **Oleslaw 010** | `asa61####` | **17:12** | ⏳ Oczekuje | - | - | - |
-| Czwartek | `2026-12-24` | **Szlucha Jagoda** | `lasa6####` | **18:06** | ⏳ Oczekuje | - | - | - |
-| Czwartek | `2026-12-24` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:28** | ⏳ Oczekuje | - | - | - |
-| Czwartek | `2026-12-24` | **OliwiercioTheHacker** | `asa61####` | **21:49** | ⏳ Oczekuje | - | - | - |
-| Piątek | `2026-12-25` | **Oleslaw 010** | `asa61####` | **17:19** | ⏳ Oczekuje | - | - | - |
-| Piątek | `2026-12-25` | **Szlucha Jagoda** | `lasa6####` | **17:56** | ⏳ Oczekuje | - | - | - |
-| Piątek | `2026-12-25` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:08** | ⏳ Oczekuje | - | - | - |
-| Piątek | `2026-12-25` | **OliwiercioTheHacker** | `asa61####` | **22:09** | ⏳ Oczekuje | - | - | - |
-| Sobota | `2026-12-26` | **OliwiercioTheHacker** | `asa61####` | **Wolne** | 🏖️ Dzień wolny | - | - | - |
-| Sobota | `2026-12-26` | **Oleslaw 010** | `asa61####` | **17:44** | ⏳ Oczekuje | - | - | - |
-| Sobota | `2026-12-26` | **Oliwka Pożeraczka Tostów** | `kl799####` | **19:58** | ⏳ Oczekuje | - | - | - |
-| Sobota | `2026-12-26` | **Szlucha Jagoda** | `lasa6####` | **20:41** | ⏳ Oczekuje | - | - | - |
-| Niedziela | `2026-12-27` | **Szlucha Jagoda** | `lasa6####` | **16:11** | ⏳ Oczekuje | - | - | - |
-| Niedziela | `2026-12-27` | **Oliwka Pożeraczka Tostów** | `kl799####` | **17:22** | ⏳ Oczekuje | - | - | - |
-| Niedziela | `2026-12-27` | **OliwiercioTheHacker** | `asa61####` | **20:45** | ⏳ Oczekuje | - | - | - |
-| Niedziela | `2026-12-27` | **Oleslaw 010** | `asa61####` | **21:56** | ⏳ Oczekuje | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Szlucha Jagoda** | `lasa6####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-23` | **Oleslaw 010** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| 👉 **Środa (DZIŚ)** | `2026-12-23` | **OliwiercioTheHacker** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Czwartek | `2026-12-24` | **Oleslaw 010** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Czwartek | `2026-12-24` | **Szlucha Jagoda** | `lasa6####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Czwartek | `2026-12-24` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Czwartek | `2026-12-24` | **OliwiercioTheHacker** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Piątek | `2026-12-25` | **Oleslaw 010** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Piątek | `2026-12-25` | **Szlucha Jagoda** | `lasa6####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Piątek | `2026-12-25` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Piątek | `2026-12-25` | **OliwiercioTheHacker** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Sobota | `2026-12-26` | **OliwiercioTheHacker** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Sobota | `2026-12-26` | **Oleslaw 010** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Sobota | `2026-12-26` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Sobota | `2026-12-26` | **Szlucha Jagoda** | `lasa6####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Niedziela | `2026-12-27` | **Szlucha Jagoda** | `lasa6####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Niedziela | `2026-12-27` | **Oliwka Pożeraczka Tostów** | `kl799####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Niedziela | `2026-12-27` | **OliwiercioTheHacker** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
+| Niedziela | `2026-12-27` | **Oleslaw 010** | `asa61####` | **Święta** | 🎄 Przerwa świąteczna | - | - | - |
 
 ---
 ### 📌 Informacje o harmonogramie:

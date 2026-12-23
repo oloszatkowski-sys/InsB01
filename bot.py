@@ -83,6 +83,12 @@ class InstaLingBot:
         Loguje się na konto w trybie stealth, sprawdza komunikaty nauczyciela,
         zbiera metryki i wysyła super-szczegółowy raport do kanału #wykrywanie.
         """
+        from holiday_pause import get_pause_status
+        pause_st = get_pause_status()
+        if pause_st["is_paused"]:
+            log(f"🎄 [PRZERWA ŚWIĄTECZNA] Audyt wstrzymany do {pause_st['resume_display']}.")
+            return {"success": False, "paused": True, "error": f"Bot wstrzymany do {pause_st['resume_display']}"}
+
         if not user:
             user = self.users_mgr.get_ntfy_user()
             if not user:
@@ -276,6 +282,12 @@ class InstaLingBot:
 
     def run_session(self, user: Optional[Dict[str, Any]] = None, scheduled_time: Optional[str] = None, slot_info: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
         """Uruchamia pełną sesję dla wybranego użytkownika (lub domyślnego)."""
+        from holiday_pause import get_pause_status
+        pause_st = get_pause_status()
+        if pause_st["is_paused"]:
+            log(f"🎄 [PRZERWA ŚWIĄTECZNA] Sesja zablokowana — bot wstrzymany do {pause_st['resume_display']}.")
+            return {"success": False, "paused": True, "error": f"Bot wstrzymany do {pause_st['resume_display']}"}
+
         if not user:
             user = self.users_mgr.get_ntfy_user()
             if not user:

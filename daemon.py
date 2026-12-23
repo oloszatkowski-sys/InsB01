@@ -2,6 +2,7 @@ import sys
 import time
 from config import load_config
 from multi_scheduler import MultiScheduler
+from holiday_pause import get_pause_status, complete_holiday_resume
 from logger import log
 from timezone_utils import now_warsaw, today_warsaw, format_warsaw, get_current_polish_tzname
 
@@ -21,11 +22,15 @@ def run_daemon():
     cfg = load_config()
     scheduler = MultiScheduler(cfg)
 
-    # Przy starcie publikujemy plan dnia
-    try:
-        scheduler.publish_today_plan_to_discord()
-    except Exception as e:
-        log(f"[!] Nie udało się opublikować planu startowego: {e}")
+    # Przy starcie publikujemy plan dnia (tylko jeśli nie ma przerwy świątecznej)
+    pause_st = get_pause_status()
+    if pause_st["is_paused"]:
+        log(f"🎄 [PRZERWA ŚWIĄTECZNA] Bot wstrzymany ({pause_st['reason']}). Wznowienie: {pause_st['resume_display']}.")
+    else:
+        try:
+            scheduler.publish_today_plan_to_discord()
+        except Exception as e:
+            log(f"[!] Nie udało się opublikować planu startowego: {e}")
 
     last_logged_minute = -1
     last_published_date = today_warsaw().isoformat()
@@ -36,6 +41,16 @@ def run_daemon():
             scheduler = MultiScheduler(cfg)
             today_str = today_warsaw().isoformat()
             now_pl = now_warsaw()
+
+            pause_st = get_pause_status(now=now_pl)
+            if pause_st["is_paused"]:
+                time.sleep(30)
+                continue
+            if pause_st["needs_resume_action"]:
+                complete_holiday_resume(scheduler)
+                last_published_date = today_str
+                time.sleep(10)
+                continue
 
             # Nowy dzień -> publikacja nowego planu na dziś o poranku (np. po 6:00)
             if today_str != last_published_date and now_pl.hour >= 6:

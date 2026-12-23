@@ -1,0 +1,9 @@
+{
+  "active": true,
+  "reason": "Przerwa świąteczna — Boże Narodzenie i Nowy Rok",
+  "paused_at_warsaw": "2026-12-23 15:37:24 CET",
+  "resume_at_warsaw": "2027-01-04T01:15:00+01:00",
+  "resume_display": "2027-01-04 01:15:00 CET",
+  "resumed_at_warsaw": null,
+  "resume_notified": false
+}

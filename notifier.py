@@ -1043,6 +1043,121 @@ class Notifier:
             footer_text="InstaLing Shield • Kanał Audytu Bezpieczeństwa #wykrywanie • Europe/Warsaw"
         )
 
+    # =========================================================================
+    # 7. PRZERWA ŚWIĄTECZNA — Powiadomienia o wstrzymaniu i wznowieniu bota
+    # =========================================================================
+    def send_holiday_pause_notice(self, pause_state: Dict[str, Any], users: List[Dict[str, Any]]) -> None:
+        """Wysyła eleganckie powiadomienie o wstrzymaniu bota na okres świąteczny na #sekcja i #logi-bota."""
+        reason = pause_state.get("reason", "Przerwa świąteczna — Boże Narodzenie i Nowy Rok")
+        resume_display = pause_state.get("resume_display", "2027-01-04 01:15:00 CET")
+        resume_iso = pause_state.get("resume_at_warsaw", "2027-01-04T01:15:00+01:00")
+        paused_at = pause_state.get("paused_at_warsaw", now_warsaw().strftime("%Y-%m-%d %H:%M:%S CET"))
+
+        unix_part = ""
+        try:
+            rdt = datetime.fromisoformat(resume_iso)
+            ts = int(rdt.timestamp())
+            unix_part = f" (<t:{ts}:F> • <t:{ts}:R>)"
+        except Exception:
+            pass
+
+        mentions = [get_user_mention(u) for u in users if get_user_mention(u)]
+        mentions_line = " ".join(mentions)
+        students_bullet = "\n".join([
+            f"• **{u.get('nickname', 'Uczeń')}** ({get_user_mention(u)} | `{mask_login(u.get('login', ''))}`)"
+            if get_user_mention(u)
+            else f"• **{u.get('nickname', 'Uczeń')}** (`{mask_login(u.get('login', ''))}`)"
+            for u in users
+        ])
+
+        desc = (
+            f"🎄 **Okazja:** {reason}\n"
+            f"⏸️ **Status bota:** ZATRZYMANY / WSTRZYMANY (0 sesji, 0 logowań do InstaLing)\n"
+            f"📅 **Wstrzymano od:** `{paused_at}`\n"
+            f"━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"⏰ **Dokładne automatyczne wznowienie:**\n"
+            f"🚀 **`{resume_display}`**{unix_part}\n"
+            f"*(Poniedziałek, 4 stycznia 2027 — Tydzień ISO `2027-W01`)*\n"
+            f"━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"👥 **Konta objęte przerwą:**\n"
+            f"{students_bullet}\n"
+            f"━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"✨ *Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku 2027! Bot uruchomi się ponownie sam, co do sekundy o 01:15 4 stycznia.*"
+        )
+
+        sekcja_wh = self._get_webhook("webhook_sekcja")
+        if sekcja_wh:
+            self._send_discord_embed(
+                webhook_url=sekcja_wh,
+                title="🎄 InstaLing Auto-Bot — Przerwa Świąteczna (Bot Wyłączony)",
+                description=desc,
+                color=0xC0392B,
+                content=f"🎄 {mentions_line} — Bot został wyłączony na czas Świąt Bożego Narodzenia! Wróci dokładnie **4 stycznia 2027 o 01:15**." if mentions_line else None,
+                footer_text="InstaLing Auto-Bot • Przerwa Świąteczna • Europe/Warsaw"
+            )
+
+        logs_wh = self._get_webhook("webhook_logi_bota") or self.config.get("discord_logs_webhook_url", "").strip()
+        if logs_wh and logs_wh != sekcja_wh:
+            self._send_discord_embed(
+                webhook_url=logs_wh,
+                title="⏸️ [SYSTEM] Wstrzymano działanie bota — Przerwa Świąteczna",
+                description=(
+                    f"• **Status:** WSTRZYMANY (`data/pause_state.json -> active: true`)\n"
+                    f"• **Wstrzymano:** `{paused_at}`\n"
+                    f"• **Automatyczne wznowienie:** `{resume_display}`{unix_part}\n"
+                    f"• **Zabezpieczenie chmury:** Aktywne biegi GitHub Actions anulowane, blokada na poziomie workflow i kodu bota aktywna."
+                ),
+                color=0xE67E22,
+                footer_text="InstaLing Auto-Bot • Logi Systemowe #logi-bota"
+            )
+
+    def send_holiday_resume_notice(self, pause_state: Dict[str, Any], weekly: Optional[Dict[str, Any]] = None) -> None:
+        """Wysyła powiadomienie o automatycznym wznowieniu bota po przerwie świątecznej."""
+        from users_manager import UsersManager
+        users = UsersManager().get_active_users()
+        mentions = [get_user_mention(u) for u in users if get_user_mention(u)]
+        mentions_line = " ".join(mentions)
+
+        resumed_at = pause_state.get("resumed_at_warsaw") or now_warsaw().strftime("%Y-%m-%d %H:%M:%S CET")
+        week_key = (weekly or {}).get("week_key", "2027-W01")
+
+        desc = (
+            f"✅ **Status bota:** PONOWNIE AKTYWNY (100% sprawności)\n"
+            f"🚀 **Wznowiono dokładnie o:** `{resumed_at}`\n"
+            f"🗓️ **Nowy tydzień ISO:** `{week_key}`\n"
+            f"━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"📅 Wygenerowano świeży harmonogram na cały tydzień (Poniedziałek – Niedziela).\n"
+            f"🛡️ Wszystkie konta, precyzyjny zegar bota oraz moduł anty-detekcji pracują w standardowym trybie.\n"
+            f"━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"🎉 *Witamy w Nowym Roku 2027! Sprawdź nowe godziny sesji na kanałach `#plan-na-dzis` i `#plan-tygodnia`.*"
+        )
+
+        sekcja_wh = self._get_webhook("webhook_sekcja")
+        if sekcja_wh:
+            self._send_discord_embed(
+                webhook_url=sekcja_wh,
+                title="🚀 InstaLing Auto-Bot — Wznowienie po Przerwie Świątecznej!",
+                description=desc,
+                color=0x2ECC71,
+                content=f"🚀 {mentions_line} — Przerwa świąteczna dobiegła końca! Bot wznowił działanie dokładnie o **01:15 (4 stycznia 2027)**." if mentions_line else None,
+                footer_text="InstaLing Auto-Bot • Europe/Warsaw • 100% Anty-Detekcja"
+            )
+
+        logs_wh = self._get_webhook("webhook_logi_bota") or self.config.get("discord_logs_webhook_url", "").strip()
+        if logs_wh and logs_wh != sekcja_wh:
+            self._send_discord_embed(
+                webhook_url=logs_wh,
+                title="▶️ [SYSTEM] Automatyczne wznowienie bota po przerwie świątecznej",
+                description=(
+                    f"• **Status:** AKTYWNY (`data/pause_state.json -> active: false`)\n"
+                    f"• **Godzina wznowienia:** `{resumed_at}`\n"
+                    f"• **Wygenerowany plan:** `{week_key}`\n"
+                    f"• **Zegar bota:** Gotowy na dzisiejsze okna sesji."
+                ),
+                color=0x2ECC71,
+                footer_text="InstaLing Auto-Bot • Logi Systemowe #logi-bota"
+            )
+
     def _send_discord_embed(
         self,
         webhook_url: str,

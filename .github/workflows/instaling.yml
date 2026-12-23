@@ -15,6 +15,13 @@ on:
     # Dzięki timeout-minutes: 350 i rozszerzonemu max_wait runner po wybudzeniu prowadzi ciągłą sesję!
     - cron: '*/20 13-21 * * *'
 
+    # 3. Precyzyjne wybudzenie po przerwie świątecznej: 4 stycznia 2027 o 01:15:00 CET (00:15:00 UTC)
+    # Wyzwalacze 40m i 20m przed 01:15 CET (23:35 i 23:55 UTC 3 stycznia) + zapasowy 00:15 UTC 4 stycznia
+    # gwarantują przejęcie kontroli przez wbudowany zegar bota i start dokładnie o 01:15:00 CET!
+    - cron: '35 23 3 1 *'
+    - cron: '55 23 3 1 *'
+    - cron: '15 0 4 1 *'
+
   workflow_dispatch:
     inputs:
       mode:
@@ -56,13 +63,53 @@ jobs:
           persist-credentials: true
           fetch-depth: 0
 
+      - name: Sprawdzenie przerwy świątecznej (Holiday Pause Guard)
+        id: holiday_check
+        run: |
+          python3 - << 'EOF'
+          import os
+          from holiday_pause import get_pause_status
+          from timezone_utils import format_warsaw
+
+          st = get_pause_status(resume_window_seconds=5400)
+          out_path = os.environ.get("GITHUB_OUTPUT", "")
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "")
+
+          if st["is_paused"] and not st["in_resume_window"]:
+              print(f"🎄 [PRZERWA ŚWIĄTECZNA] Bot jest wstrzymany ({st['reason']}).")
+              print(f"⏰ Automatyczne wznowienie: {st['resume_display']} (aktualny czas PL: {format_warsaw()})")
+              if out_path:
+                  with open(out_path, "a", encoding="utf-8") as f:
+                      f.write("skip_bot=true\n")
+              if summary_path:
+                  with open(summary_path, "a", encoding="utf-8") as f:
+                      f.write(
+                          "## 🎄 Przerwa Świąteczna — Bot Wstrzymany\n\n"
+                          f"- **Powód:** {st['reason']}\n"
+                          f"- **Aktualny czas PL:** `{format_warsaw()}`\n"
+                          f"- **Automatyczne wznowienie:** `{st['resume_display']}`\n"
+                      )
+          else:
+              if st["in_resume_window"]:
+                  print(f"🎄⏰ [OKNO WZNOWIENIA] Zbliża się dokładna godzina wznowienia: {st['resume_display']} — uruchamiam zegar bota!")
+              elif st["needs_resume_action"]:
+                  print(f"🚀 [WZNOWIENIE] Wybiła godzina wznowienia ({st['resume_display']}) — uruchamiam procedurę powrotu!")
+              else:
+                  print("✅ Brak aktywnej przerwy — bot działa normalnie.")
+              if out_path:
+                  with open(out_path, "a", encoding="utf-8") as f:
+                      f.write("skip_bot=false\n")
+          EOF
+
       - name: Konfiguracja Pythona
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Wczytanie bezpiecznych danych z GitHub Secrets & Aktywacja Maskowania (Zero-Leak)
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         env:
           USERS_JSON_SECRET: ${{ secrets.USERS_JSON }}
           CONFIG_JSON_SECRET: ${{ secrets.CONFIG_JSON }}
@@ -95,18 +142,22 @@ jobs:
           " 2>/dev/null || true
 
       - name: Instalacja pakietów Pythona
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         run: |
           pip install -r requirements.txt
 
       - name: Instalacja przeglądarki Chromium
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         run: |
           playwright install --with-deps chromium
 
       - name: Uruchomienie testów automatycznych (Pre-Flight Checks)
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         run: |
           python test_bot.py
 
       - name: Wykonanie bota InstaLing (Europe/Warsaw)
+        if: steps.holiday_check.outputs.skip_bot != 'true'
         env:
           INSTALING_LOGIN: ${{ secrets.INSTALING_LOGIN }}
           INSTALING_PASSWORD: ${{ secrets.INSTALING_PASSWORD }}
@@ -137,14 +188,14 @@ jobs:
           fi
 
       - name: Zapisanie zaktualizowanego harmonogramu, słówek i historii (Auto-Commit + Podsumowanie GitHub)
-        if: always()
+        if: always() && steps.holiday_check.outputs.skip_bot != 'true'
         run: |
           if [ -f PLAN_TYGODNIA.md ] && [ -n "$GITHUB_STEP_SUMMARY" ]; then
             cat PLAN_TYGODNIA.md >> "$GITHUB_STEP_SUMMARY"
           fi
           git config --global user.name "InstaLing Bot"
           git config --global user.email "bot@github-actions.internal"
-          git add -f data/weekly_schedule.json data/words.json data/history.json PLAN_TYGODNIA.md data/PLAN_TYGODNIA.md 2>/dev/null || true
+          git add -f data/weekly_schedule.json data/words.json data/history.json data/pause_state.json PLAN_TYGODNIA.md data/PLAN_TYGODNIA.md 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "Auto: Aktualizacja planu tygodnia i stanu sesji [skip ci]"
             git pull --rebase --autostash -X theirs origin main || git pull --rebase --autostash -X theirs origin master || true

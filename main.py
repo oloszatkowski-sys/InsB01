@@ -18,6 +18,7 @@ from daemon import run_daemon
 from web_server import start_web_server
 from users_manager import UsersManager, mask_login
 from multi_scheduler import MultiScheduler
+from holiday_pause import get_pause_status, wait_until_exact_resume, complete_holiday_resume
 from logger import log
 from timezone_utils import (
     now_warsaw,
@@ -49,6 +50,34 @@ def main():
     args = parser.parse_args()
     cfg = load_config()
     sched = MultiScheduler(cfg)
+
+    # TWARDA OCHRONA PRZERWY ŚWIĄTECZNEJ / WSTRZYMANIA BOTA:
+    # Blokuje wszystkie automatyczne i ręczne tryby sesji aż do dokładnej godziny wznowienia (np. 2027-01-04 01:15:00 CET)
+    if args.cron or args.run or args.morning or args.run_all or args.user or args.audit or args.plan or args.week or args.stats or args.reset_schedule:
+        pause_st = get_pause_status()
+        if pause_st["active"]:
+            if pause_st["needs_resume_action"]:
+                log(f"🚀 [PRZERWA ŚWIĄTECZNA] Wybiła godzina wznowienia ({pause_st['resume_display']})! Uruchamiam procedurę powrotu...")
+                res_info = complete_holiday_resume(sched)
+                if args.cron or args.run:
+                    now_after = now_warsaw()
+                    # Jeśli wznowienie nastąpiło w nocy (np. 01:15 CET), oddajemy kolejne okna standardowym cronom
+                    if now_after.hour < 5:
+                        log("[+] Bot został pomyślnie wznowiony o 01:15 CET. Poranne i popołudniowe sesje ruszą zgodnie z nowym planem tygodnia.")
+                        sys.exit(0)
+            elif (args.cron or args.run) and pause_st["in_resume_window"]:
+                if wait_until_exact_resume(max_wait_seconds=5400):
+                    complete_holiday_resume(sched)
+                    now_after = now_warsaw()
+                    if now_after.hour < 5:
+                        log("[+] Bot został punktualnie wznowiony o wyznaczonej godzinie! Kolejne sesje przejmie harmonogram.")
+                        sys.exit(0)
+                else:
+                    log(f"🎄 [PRZERWA ŚWIĄTECZNA] Bot wstrzymany do {pause_st['resume_display']}. Pomijam.")
+                    sys.exit(0)
+            else:
+                log(f"🎄 [PRZERWA ŚWIĄTECZNA] Bot jest wstrzymany ({pause_st['reason']}). Automatyczne wznowienie: {pause_st['resume_display']}.")
+                sys.exit(0)
 
     if args.web:
         start_web_server(port=args.port)

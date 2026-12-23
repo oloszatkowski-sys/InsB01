@@ -126,8 +126,8 @@ class MultiScheduler:
                                 if s.get("login") and not s["login"].endswith("####"):
                                     s["login"] = mask_login(s["login"])
                                     changed = True
-                                # Jeśli uczeń ma włączony tryb codzienny (no_off_days), usuwamy ewentualny dzień wolny dla dziś i przyszłych dni:
-                                if u_id in no_off_day_uids and s.get("is_off_day") and day_idx_num >= today_weekday:
+                                # Jeśli uczeń ma włączony tryb codzienny (no_off_days), usuwamy ewentualny dzień wolny dla dziś i przyszłych dni (z wyłączeniem przerwy świątecznej):
+                                if u_id in no_off_day_uids and s.get("is_off_day") and s.get("status") != "Przerwa świąteczna" and day_idx_num >= today_weekday:
                                     other_mins = [
                                         other.get("scheduled_minutes", 0)
                                         for other in day_slots
@@ -464,11 +464,24 @@ class MultiScheduler:
                     pending_slots += 1
                     total_slots += 1
 
+        from holiday_pause import get_pause_status
+        pause_st = get_pause_status()
+
         lines = [
             "# 🗓️ Harmonogram Tygodniowy InstaLing Multi-User",
             "",
             "> **Automatycznie synchronizowany plan sesji w strefie `Europe/Warsaw` z pełną ochroną anty-detekcyjną.**",
             "",
+        ]
+
+        if pause_st.get("is_paused"):
+            lines.extend([
+                f"> 🎄 **PRZERWA ŚWIĄTECZNA — BOT WSTRZYMANY** ({pause_st.get('reason', 'Święta')})",
+                f"> ⏰ **Automatyczne wznowienie działania:** `{pause_st.get('resume_display', '2027-01-04 01:15:00 CET')}`",
+                "",
+            ])
+
+        lines.extend([
             f"- 🇵🇱 **Strefa czasowa:** `Europe/Warsaw` ({data.get('tzname', 'CET')})",
             f"- 📅 **Tydzień ISO:** `{data.get('week_key', '')}`",
             f"- 📊 **Status tygodnia:** Ukończono **{completed_slots}** z **{total_slots}** sesji (Pozostało: **{pending_slots}**)",
@@ -476,7 +489,7 @@ class MultiScheduler:
             "",
             "| Dzień tygodnia | Data | Uczeń | Login | Plan (PL) | Status | Rozpoczęto | Ukończono | Wynik |",
             "|---|---|---|---|---|---|---|---|---|"
-        ]
+        ])
 
         for day_idx in range(7):
             day_obj = days.get(str(day_idx), {})
@@ -500,7 +513,10 @@ class MultiScheduler:
                 words_cor = s.get("words_correct")
 
                 if is_off:
-                    st_str = "🏖️ Dzień wolny"
+                    if s.get("status") == "Przerwa świąteczna":
+                        st_str = "🎄 Przerwa świąteczna"
+                    else:
+                        st_str = "🏖️ Dzień wolny"
                     res_str = "-"
                 elif comp:
                     st_str = "✅ Ukończono"
@@ -626,7 +642,7 @@ class MultiScheduler:
             repo_dir = str(Path(__file__).resolve().parent)
             subprocess.run(["git", "config", "--global", "user.name", "InstaLing Bot"], cwd=repo_dir, capture_output=True, timeout=10)
             subprocess.run(["git", "config", "--global", "user.email", "bot@github-actions.internal"], cwd=repo_dir, capture_output=True, timeout=10)
-            subprocess.run(["git", "add", "-f", "data/weekly_schedule.json", "data/words.json", "data/history.json", "PLAN_TYGODNIA.md", "data/PLAN_TYGODNIA.md"], cwd=repo_dir, capture_output=True, timeout=15)
+            subprocess.run(["git", "add", "-f", "data/weekly_schedule.json", "data/words.json", "data/history.json", "data/pause_state.json", "PLAN_TYGODNIA.md", "data/PLAN_TYGODNIA.md"], cwd=repo_dir, capture_output=True, timeout=15)
 
             diff_check = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=repo_dir, timeout=10)
             if diff_check.returncode != 0:
